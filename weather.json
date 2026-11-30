@@ -1,11 +1,11 @@
 {
  "v": 5,
- "asof": "2026-11-30T05:37:55Z",
+ "asof": "2026-11-30T11:40:56Z",
  "region": "BE",
  "headline": {
-  "en": "Storm warning on politics: the party leaders meet today at 14:00 but Vooruit says it will stay away without clarity on the index and a millionaires' contribution; OPEC+ kept quotas unchanged and Brent stays near €87 a barrel.",
-  "nl": "Stormweer voor de politiek: de partijvoorzitters vergaderen vandaag om 14 uur, maar Vooruit blijft weg zonder duidelijkheid over de index en een miljonairsbijdrage; OPEC+ hield de quota ongewijzigd en Brent blijft rond 87 euro per vat.",
-  "fr": "Alerte tempête sur la politique : les présidents de parti se réunissent aujourd'hui à 14 h, mais Vooruit restera absent sans clarté sur l'index et une contribution des millionnaires ; l'OPEP+ a maintenu ses quotas et le Brent reste vers 87 euros le baril."
+  "en": "Storm warning on politics: De Wever and Rousseau talked for three hours on 29 November, but Vooruit's presence at today's 14:00 meeting stays uncertain; Brent eases to about €87 a barrel.",
+  "nl": "Stormweer in de politiek: De Wever en Rousseau zaten op 29 november drie uur samen, maar of Vooruit vandaag om 14 uur aanschuift, blijft onzeker; Brent zakt naar ongeveer 87 euro per vat.",
+  "fr": "Alerte tempête en politique : De Wever et Rousseau se sont vus trois heures le 29 novembre, mais la présence de Vooruit à la réunion de 14 h ce jour reste incertaine ; le Brent recule vers environ 87 euros le baril."
  },
  "climate": {
   "geo": {
@@ -16,9 +16,9 @@
     "fr": "Un projectile a frappé la raffinerie saoudienne de Jazan le 26 novembre, un nouveau pétrolier a été touché près d'Ormuz le 25 novembre et les forces américaines ont immobilisé un pétrolier sorti d'Iran le 27 novembre : coûts énergétiques et risque cyber restent à surveiller pour les entreprises belges."
    },
    "gl": {
-    "en": "OPEC+ agreed on 29 November to keep output targets unchanged for the first quarter of 2027 and pushed its disputed capacity review to March; Brent last settled at about €87.10 a barrel on 27 November.",
-    "nl": "OPEC+ besliste op 29 november de productiedoelen voor het eerste kwartaal van 2027 ongewijzigd te laten en schoof de betwiste capaciteitsherziening door naar maart; Brent sloot laatst op ongeveer 87,10 euro per vat op 27 november.",
-    "fr": "L'OPEP+ a décidé le 29 novembre de laisser ses objectifs de production inchangés au premier trimestre 2027 et a reporté à mars sa révision contestée des capacités ; le Brent a clôturé en dernier lieu à environ 87,10 euros le baril le 27 novembre."
+    "en": "Brent eased to about €87 a barrel on 30 November and heads for its first monthly fall since June as Gulf exports hold up, although OPEC+ left its 2027 policy open on 29 November and the Houthis claimed an attack on Saudi Arabia's Jeddah port the same day.",
+    "nl": "Brent zakte op 30 november naar ongeveer 87 euro per vat en stevent af op de eerste maandelijkse daling sinds juni, omdat de export uit de Golf overeind blijft, al liet OPEC+ op 29 november zijn beleid voor 2027 open en eisten de Houthi's dezelfde dag een aanval op de Saoedische haven van Djedda op.",
+    "fr": "Le Brent a reculé vers environ 87 euros le baril le 30 novembre et se dirige vers sa première baisse mensuelle depuis juin, les exportations du Golfe tenant bon, même si l'OPEP+ a laissé sa politique 2027 en suspens le 29 novembre et que les Houthis ont revendiqué le même jour une attaque contre le port saoudien de Djeddah."
    }
   },
   "social": {
@@ -45,9 +45,9 @@
   "fiscal": {
    "lv": 2,
    "be": {
-    "en": "The party leaders' meeting of today, 30 November at 14:00, is maintained, but on 29 November Vooruit minister Depraetere repeated that Rousseau will not attend without clarity on the index and a millionaires' contribution; the PM has set the turn of the year as deadline. The Commission sees the deficit at 5.2% of GDP this year, rising to 5.7% in 2028 under unchanged policy.",
-    "nl": "Het overleg van de partijvoorzitters vandaag, 30 november om 14 uur, blijft behouden, maar Vooruit-minister Depraetere herhaalde op 29 november dat Rousseau niet komt zonder duidelijkheid over de index en een miljonairsbijdrage; de premier legt de deadline op de jaarwissel. De Commissie ziet het tekort dit jaar op 5,2% van het bbp en bij ongewijzigd beleid op 5,7% in 2028.",
-    "fr": "La réunion des présidents de parti de ce 30 novembre à 14 h est maintenue, mais la ministre Vooruit Depraetere a répété le 29 novembre que Rousseau n'y participera pas sans clarté sur l'index et une contribution des millionnaires ; le Premier ministre fixe l'échéance au Nouvel An. La Commission voit le déficit à 5,2 % du PIB cette année et à 5,7 % en 2028 à politique inchangée."
+    "en": "PM De Wever and Vooruit leader Rousseau met for three hours on 29 November, yet Vooruit still links its presence at today's 14:00 party leaders' meeting to clarity on the index and a millionaires' contribution; the PM wants a budget by the turn of the year. The Commission sees the deficit at 5.2% of GDP this year, rising to 5.7% in 2028 under unchanged policy.",
+    "nl": "Premier De Wever en Vooruit-voorzitter Rousseau zaten op 29 november drie uur samen, maar Vooruit koppelt zijn aanwezigheid op het overleg van vandaag om 14 uur nog altijd aan duidelijkheid over de index en een miljonairsbijdrage; de premier wil een begroting tegen de jaarwisseling. De Commissie ziet het tekort dit jaar op 5,2% van het bbp, oplopend tot 5,7% in 2028 bij ongewijzigd beleid.",
+    "fr": "Le Premier ministre De Wever et le président de Vooruit Rousseau se sont vus trois heures le 29 novembre, mais Vooruit lie toujours sa présence à la réunion de ce jour à 14 h à des garanties sur l'index et une contribution des millionnaires ; le Premier veut un budget d'ici la fin de l'année. La Commission voit le déficit à 5,2 % du PIB cette année et à 5,7 % en 2028 à politique inchangée."
    }
   },
   "fr": {
@@ -129,9 +129,9 @@
     "other": 0
    },
    "brief": {
-    "en": "OPEC+ kept first-quarter 2027 quotas unchanged on 29 November; Brent near €87.10 a barrel.",
-    "nl": "OPEC+ hield op 29 november de quota voor het eerste kwartaal van 2027 ongewijzigd; Brent rond 87,10 euro per vat.",
-    "fr": "L'OPEP+ a maintenu le 29 novembre ses quotas du premier trimestre 2027 ; Brent vers 87,10 euros le baril."
+    "en": "Brent eased to about €87 a barrel on 30 November; OPEC+ left its 2027 policy open.",
+    "nl": "Brent zakte op 30 november naar ongeveer 87 euro per vat; OPEC+ liet zijn beleid voor 2027 open.",
+    "fr": "Le Brent a reculé vers environ 87 euros le baril le 30 novembre ; l'OPEP+ laisse 2027 en suspens."
    },
    "thr": {
     "en": "Energy and transport costs could keep rising while Hormuz runs at half capacity, and conflicts of this kind usually bring more cyberattacks.",
@@ -158,9 +158,9 @@
     "other": 0
    },
    "brief": {
-    "en": "Party leaders meet today at 14:00; Vooruit stays away without guarantees on index and millionaires.",
-    "nl": "Partijvoorzitters vergaderen vandaag om 14 uur; Vooruit blijft weg zonder garanties over index en miljonairs.",
-    "fr": "Les présidents de parti se réunissent aujourd'hui à 14 h ; Vooruit absent sans garanties sur l'index et les millionnaires."
+    "en": "De Wever and Rousseau met for three hours; Vooruit's presence at today's 14:00 meeting remains uncertain.",
+    "nl": "De Wever en Rousseau zaten drie uur samen; Vooruit op het overleg van vandaag om 14 uur blijft onzeker.",
+    "fr": "De Wever et Rousseau se sont vus trois heures ; Vooruit à la réunion de 14 h reste incertain."
    },
    "thr": {
     "en": "If Vooruit stays away, a search for another majority or provisional twelfths could freeze public orders and the 2027 tax rules for months.",
@@ -445,33 +445,33 @@
  "l": {
   "en": {
    "econ": "Inflation eased to 5.09% in November from 5.26% in October; energy is still 33.7% dearer than a year ago while core inflation fell to 2.47% (Statbel). The health index rose 4.7% year on year. NBB business confidence fell to -14.7 in November, the lowest in 18 months, and the Commission sees growth of 0.7% this year.",
-   "labour": "Acerta estimates that about one million employees get a wage indexation in January, 4.41% for joint committee 200. Statbel counted 1,130 bankruptcies in October and the Commission sees unemployment at 6.4% this year. Industrial sites such as GSK and Vynova shed jobs.",
+   "labour": "The Group of Ten (employers and unions) meets today, 30 November, on a reform of the wage law and the index, at the government's request. January indexation raises payroll costs while an index reform could still change 2027 wage costs. Bankruptcies stood at 1,130 in October (Statbel).",
    "geo": "Attacks on Saudi energy sites and tankers near Hormuz continue, and a US naval blockade of Iranian ports remains in force. OPEC+ kept first-quarter 2027 output targets unchanged on 29 November and delayed its capacity review to March after objections from Iraq and Kazakhstan. Brent last settled at about €87.10 a barrel on 27 November; energy and cyber risk stay on the watch list.",
-   "politics": "PM De Wever's meeting of the majority's party leaders today, 30 November at 14:00, is maintained. On 29 November Vooruit minister Depraetere repeated that Rousseau will not come without clarity on the index and a millionaires' contribution, saying a deal 'will no longer depend on us'; CD&V's Mahdi wants everyone at the table and Les Engagés' Prévot calls early elections 'the worst option'. Vooruit said it would not block an alternative majority, and the PM's deadline is the turn of the year.",
+   "politics": "PM De Wever and Vooruit leader Rousseau talked for three hours on 29 November. Vooruit still says it will not attend today's 14:00 party leaders' meeting without clarity on the index and a millionaires' contribution, and VBO urged all parties to keep negotiating. A collapse would mean provisional twelfths and a long wait for 2027 rules.",
    "fiscal": "The latest table reportedly held €1.1 billion of index-related savings, of which €400 million would come from a social-partner reform. Ideas include a 12-month average of the health index and indexing benefits and civil-servant pay once a year on 1 January. The Commission sees the deficit at 5.2% of GDP this year and 5.7% in 2028, with debt at 115.8%.",
    "social": "The national strike of 23 November is over. The non-profit sector marches in Brussels on 10 December, and Skeyes unions filed a strike notice for 9 December to 9 January. Bankruptcies stood at 1,130 in October and unemployment is seen at 6.4% this year.",
    "fr": "Deputies and senators failed to agree on the 2027 social security budget on 26 November; a new reading opens at the Assemblée, with floor debate on 7 December. The Senate examines the 2027 state budget, with spending missions from 30 November and a vote on 9 December, ahead of the 17 December constitutional deadline. The government could still use article 49.3 or a special finance law.",
-   "gl": "OPEC+ kept output targets unchanged for the first quarter of 2027 on 29 November, delayed its capacity review to March and expects to set full-year 2027 quotas in June. Brent last settled at about €87.10 a barrel on 27 November. Euro area inflation was 4.0% in October (Eurostat) and the ECB kept its deposit rate at 2.50% on 29 October."
+   "gl": "Brent eased to about €87 a barrel on 30 November and is heading for its first monthly fall since June. Tanker incidents near Hormuz and Houthi attacks on Saudi sites keep a risk premium, and OPEC+ left its 2027 policy open."
   },
   "nl": {
    "econ": "De inflatie zakte in november naar 5,09%, na 5,26% in oktober; energie is nog 33,7% duurder dan een jaar geleden, terwijl de kerninflatie daalde naar 2,47% (Statbel). De gezondheidsindex lag 4,7% hoger dan een jaar eerder. Het NBB-ondernemersvertrouwen viel in november naar -14,7, het laagste in 18 maanden, en de Commissie ziet 0,7% groei dit jaar.",
-   "labour": "Acerta schat dat ongeveer een miljoen werknemers in januari een loonindexering krijgen, 4,41% voor paritair comité 200. Statbel telde 1.130 faillissementen in oktober en de Commissie ziet de werkloosheid dit jaar op 6,4%. Industriële sites zoals GSK en Vynova schrappen banen.",
+   "labour": "De Groep van Tien (werkgevers en vakbonden) vergadert vandaag, 30 november, op vraag van de regering over een hervorming van de loonwet en de index. De indexering in januari verhoogt de loonkost, terwijl een indexhervorming de loonkosten voor 2027 nog kan wijzigen. In oktober waren er 1.130 faillissementen (Statbel).",
    "geo": "Aanvallen op Saoedische energie-installaties en tankers bij Hormuz gaan door, en een Amerikaanse zeeblokkade van Iraanse havens blijft van kracht. OPEC+ hield op 29 november de productiedoelen voor het eerste kwartaal van 2027 ongewijzigd en stelde de capaciteitsherziening uit tot maart na bezwaren van Irak en Kazachstan. Brent sloot laatst op ongeveer 87,10 euro per vat op 27 november; energie- en cyberrisico blijven aandachtspunten.",
-   "politics": "Het overleg van premier De Wever met de partijvoorzitters van de meerderheid vandaag, 30 november om 14 uur, blijft behouden. Vooruit-minister Depraetere herhaalde op 29 november dat Rousseau niet komt zonder duidelijkheid over de index en een miljonairsbijdrage: een akkoord 'zal niet meer van ons afhangen'; CD&V-voorzitter Mahdi wil iedereen aan tafel en Prévot (Les Engagés) noemt vervroegde verkiezingen 'de slechtste optie'. Vooruit zei een andere meerderheid niet te blokkeren, en de deadline van de premier is de jaarwissel.",
+   "politics": "Premier De Wever en Vooruit-voorzitter Rousseau praatten op 29 november drie uur. Vooruit blijft zeggen dat het zonder duidelijkheid over de index en een miljonairsbijdrage niet naar het overleg van vandaag om 14 uur komt, en het VBO riep alle partijen op om verder te onderhandelen. Een val zou voorlopige twaalfden en lang wachten op de regels voor 2027 betekenen.",
    "fiscal": "De laatste tabel bevatte volgens VRT 1,1 miljard euro aan indexbesparingen, waarvan 400 miljoen via een hervorming door de sociale partners. Op tafel liggen een 12-maandengemiddelde van de gezondheidsindex en een jaarlijkse indexering op 1 januari van uitkeringen en ambtenarenlonen. De Commissie ziet het tekort op 5,2% van het bbp dit jaar en 5,7% in 2028, met een schuld van 115,8%.",
    "social": "De nationale staking van 23 november is voorbij. De non-profit betoogt op 10 december in Brussel, en de vakbonden bij Skeyes dienden een stakingsaanzegging in voor 9 december tot 9 januari. In oktober waren er 1.130 faillissementen en de werkloosheid wordt dit jaar op 6,4% geraamd.",
    "fr": "Afgevaardigden en senatoren raakten het op 26 november niet eens over de sociale-zekerheidsbegroting 2027; een nieuwe lezing start in de Assemblée, met een plenair debat op 7 december. De Senaat behandelt de staatsbegroting 2027, met de uitgaven vanaf 30 november en een stemming op 9 december, voor de grondwettelijke deadline van 17 december. De regering zou nog artikel 49.3 of een bijzondere financiewet kunnen inzetten.",
-   "gl": "OPEC+ hield op 29 november de productiedoelen voor het eerste kwartaal van 2027 ongewijzigd, stelde de capaciteitsherziening uit tot maart en wil de quota voor heel 2027 in juni vastleggen. Brent sloot laatst op ongeveer 87,10 euro per vat op 27 november. De inflatie in de eurozone bedroeg 4,0% in oktober (Eurostat) en de ECB hield haar depositorente op 29 oktober op 2,50%."
+   "gl": "Brent zakte op 30 november naar ongeveer 87 euro per vat en stevent af op de eerste maandelijkse daling sinds juni. Incidenten met tankers bij Hormuz en aanvallen van de Houthi's op Saoedische sites houden een risicopremie in stand, en OPEC+ liet zijn beleid voor 2027 open."
   },
   "fr": {
    "econ": "L'inflation a reculé à 5,09 % en novembre, après 5,26 % en octobre ; l'énergie reste 33,7 % plus chère qu'il y a un an, tandis que l'inflation sous-jacente est tombée à 2,47 % (Statbel). L'indice santé a progressé de 4,7 % sur un an. La confiance des chefs d'entreprise BNB est tombée à -14,7 en novembre, au plus bas depuis 18 mois, et la Commission voit 0,7 % de croissance cette année.",
-   "labour": "Acerta estime qu'environ un million de salariés seront indexés en janvier, de 4,41 % pour la commission paritaire 200. Statbel a compté 1 130 faillites en octobre et la Commission voit le chômage à 6,4 % cette année. Des sites industriels comme GSK et Vynova suppriment des emplois.",
+   "labour": "Le Groupe des Dix (employeurs et syndicats) se réunit ce 30 novembre, à la demande du gouvernement, sur une réforme de la loi salariale et de l'index. L'indexation de janvier alourdit la masse salariale, tandis qu'une réforme de l'index pourrait encore modifier les coûts salariaux 2027. On a compté 1 130 faillites en octobre (Statbel).",
    "geo": "Les attaques contre des sites énergétiques saoudiens et des pétroliers près d'Ormuz se poursuivent, et un blocus naval américain des ports iraniens reste en vigueur. L'OPEP+ a maintenu le 29 novembre ses objectifs de production du premier trimestre 2027 et reporté à mars sa révision des capacités après les objections de l'Irak et du Kazakhstan. Le Brent a clôturé en dernier lieu à environ 87,10 euros le baril le 27 novembre ; risques énergétique et cyber restent à surveiller.",
-   "politics": "La réunion du Premier ministre De Wever avec les présidents de parti de la majorité ce 30 novembre à 14 h est maintenue. Le 29 novembre, la ministre Vooruit Depraetere a répété que Rousseau ne viendra pas sans clarté sur l'index et une contribution des millionnaires, un accord « ne dépendra plus de nous » ; Sammy Mahdi (CD&V) veut voir tout le monde à table et Maxime Prévot (Les Engagés) juge des élections anticipées « la pire des options ». Vooruit a dit ne pas bloquer une majorité alternative, et l'échéance du Premier ministre est le Nouvel An.",
+   "politics": "Le Premier ministre De Wever et le président de Vooruit Rousseau ont discuté trois heures le 29 novembre. Vooruit répète qu'il ne viendra pas à la réunion de 14 h ce jour sans clarté sur l'index et une contribution des millionnaires, et la FEB a appelé tous les partis à poursuivre la négociation. Une chute signifierait des douzièmes provisoires et une longue attente des règles 2027.",
    "fiscal": "Le dernier tableau comptait selon la VRT 1,1 milliard d'euros d'économies liées à l'index, dont 400 millions via une réforme des partenaires sociaux. Sont évoquées une moyenne sur 12 mois de l'indice santé et une indexation annuelle au 1er janvier des allocations et des traitements publics. La Commission voit le déficit à 5,2 % du PIB cette année et 5,7 % en 2028, avec une dette de 115,8 %.",
    "social": "La grève nationale du 23 novembre est terminée. Le non-marchand manifeste à Bruxelles le 10 décembre, et les syndicats de skeyes ont déposé un préavis du 9 décembre au 9 janvier. On comptait 1 130 faillites en octobre et le chômage est attendu à 6,4 % cette année.",
    "fr": "Députés et sénateurs ont échoué à s'accorder sur le budget 2027 de la Sécurité sociale le 26 novembre ; une nouvelle lecture s'ouvre à l'Assemblée, en séance le 7 décembre. Le Sénat examine le budget 2027 de l'État, avec les missions de dépenses dès le 30 novembre et un vote le 9 décembre, avant l'échéance constitutionnelle du 17 décembre. Le gouvernement pourrait encore recourir au 49.3 ou à une loi spéciale.",
-   "gl": "L'OPEP+ a maintenu le 29 novembre ses objectifs de production du premier trimestre 2027, reporté à mars sa révision des capacités et compte fixer les quotas de toute l'année 2027 en juin. Le Brent a clôturé en dernier lieu à environ 87,10 euros le baril le 27 novembre. L'inflation de la zone euro était de 4,0 % en octobre (Eurostat) et la BCE a maintenu son taux de dépôt à 2,50 % le 29 octobre."
+   "gl": "Le Brent a reculé vers environ 87 euros le baril le 30 novembre et se dirige vers sa première baisse mensuelle depuis juin. Les incidents de pétroliers près d'Ormuz et les attaques des Houthis contre des sites saoudiens maintiennent une prime de risque, et l'OPEP+ laisse sa politique 2027 en suspens."
   }
  },
  "sources": [
@@ -500,20 +500,20 @@
    "u": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
   },
   {
+   "t": "Bruzz: no Vooruit at budget talks without clarity on index and millionaires' tax (29 Nov 2026)",
+   "u": "https://www.bruzz.be/actua/politiek/geen-vooruit-op-begrotingsgesprekken-zonder-duidelijkheid-over-index-en-miljonairstaks-2026-11-29"
+  },
+  {
    "t": "ECB: monetary policy decisions, deposit rate unchanged at 2.50% (29 Oct 2026)",
    "u": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html"
   },
   {
-   "t": "NosParlementaires: French 2027 budget calendar to 17 December (updated 28 Nov 2026)",
-   "u": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
+   "t": "VRT NWS: De Wever and Rousseau met for three hours, outcome unclear (liveblog, 30 Nov 2026)",
+   "u": "https://www.vrt.be/vrtnws/nl/liveblog/premierde-wever-en-rousseau-hebben-gisteren-3-uur-samengezeten-~1796023339820/"
   },
   {
-   "t": "La Libre: Monday's federal meeting maintained, Vooruit's presence uncertain (29 Nov 2026)",
-   "u": "https://www.lalibre.be/belgique/politique-belge/2026/11/29/crise-federale-la-reunion-de-lundi-est-maintenue-mais-la-presence-de-vooruit-reste-incertaine-OWEUVNBJ35HR5DW6F2VXVIAJ3U/"
-  },
-  {
-   "t": "FXEmpire: OPEC+ holds Q1 2027 output steady as Iraq dispute clouds outlook (29 Nov 2026)",
-   "u": "https://fxempire.com/forecasts/article/oil-news-opec-holds-output-steady-as-iraq-dispute-clouds-2027-outlook-1648355"
+   "t": "PiQMarkets: Brent heads for first monthly drop since June (30 Nov 2026)",
+   "u": "https://piqmarkets.com/story/brent-heads-for-first-monthly-drop-since-june-as-gulf-exports-continue"
   }
  ],
  "local": []
