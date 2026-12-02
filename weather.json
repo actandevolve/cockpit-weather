@@ -1,11 +1,11 @@
 {
  "v": 5,
- "asof": "2026-12-02T05:42:26Z",
+ "asof": "2026-12-02T11:41:56Z",
  "region": "BE",
  "headline": {
-  "en": "Storm warning on politics: party leaders meet today, 2 December, without Vooruit on Monitoring Committee figures that could push the budget effort well beyond €10 billion; Brent jumped to about €86.90 a barrel.",
-  "nl": "Stormweer in de politiek: de partijvoorzitters vergaderen vandaag, 2 december, zonder Vooruit over cijfers van het Monitoringcomité die de begrotingsinspanning ruim boven 10 miljard euro kunnen duwen; Brent sprong naar ongeveer 86,90 euro per vat.",
-  "fr": "Alerte tempête en politique : les présidents de parti se réunissent ce 2 décembre sans Vooruit sur des chiffres du Comité de monitoring qui pourraient porter l'effort budgétaire bien au-delà de 10 milliards ; le Brent a bondi vers 86,90 euros le baril."
+  "en": "Storm warning on politics: no party leaders' meeting on 2 December as budget talks move to working groups, with up to €14 billion of effort mentioned; Brent holds near €87 a barrel.",
+  "nl": "Stormweer in de politiek: geen overleg van de partijvoorzitters op 2 december, de begrotingsgesprekken gaan verder in werkgroepen, met tot 14 miljard euro inspanning genoemd; Brent blijft rond 87 euro per vat.",
+  "fr": "Alerte tempête en politique : pas de réunion des présidents de parti ce 2 décembre, les discussions budgétaires se poursuivent en groupes de travail, avec un effort évoqué jusqu'à 14 milliards ; le Brent reste vers 87 euros le baril."
  },
  "climate": {
   "geo": {
@@ -16,9 +16,9 @@
     "fr": "Selon les Gardiens de la révolution iraniens, trois pétroliers ont heurté des mines en quittant le détroit d'Ormuz le 1er décembre, après des frappes houthies sur des sites énergétiques saoudiens : coûts énergétiques et risque cyber restent à surveiller pour les entreprises belges."
    },
    "gl": {
-    "en": "Brent settled about 4.8% higher at about €86.90 a barrel on 1 December, its biggest daily gain in nearly two months, as mine strikes near Hormuz outweighed signs of ample supply.",
-    "nl": "Brent sloot op 1 december ongeveer 4,8% hoger op ongeveer 86,90 euro per vat, de grootste dagwinst in bijna twee maanden, omdat de mijnincidenten bij Hormuz zwaarder wogen dan de tekenen van ruim aanbod.",
-    "fr": "Le Brent a clôturé en hausse d'environ 4,8 % vers environ 86,90 euros le baril le 1er décembre, sa plus forte hausse quotidienne en près de deux mois, les mines près d'Ormuz pesant plus lourd que les signes d'une offre abondante."
+    "en": "Brent held at about €87.10 a barrel early on 2 December after a 4.8% jump on 1 December, as mine strikes near Hormuz outweighed signs of ample supply.",
+    "nl": "Brent bleef begin 2 december rond 87,10 euro per vat, na een sprong van 4,8% op 1 december, omdat de mijnincidenten bij Hormuz zwaarder wogen dan de tekenen van ruim aanbod.",
+    "fr": "Le Brent se maintenait vers 87,10 euros le baril tôt le 2 décembre, après un bond de 4,8 % le 1er décembre, les mines près d'Ormuz pesant plus lourd que les signes d'une offre abondante."
    }
   },
   "social": {
@@ -45,9 +45,9 @@
   "fiscal": {
    "lv": 2,
    "be": {
-    "en": "Party leaders meet today, 2 December, without Vooruit to review new Monitoring Committee figures; the initial €10 billion effort looks set to be clearly exceeded, with up to €14 billion mentioned (La Libre). The Commission sees the deficit at 5.2% of GDP this year, rising to 5.7% in 2028 under unchanged policy.",
-    "nl": "De partijvoorzitters vergaderen vandaag, 2 december, zonder Vooruit over nieuwe cijfers van het Monitoringcomité; de oorspronkelijke inspanning van 10 miljard euro zou duidelijk overschreden worden, er wordt tot 14 miljard genoemd (La Libre). De Commissie ziet het tekort dit jaar op 5,2% van het bbp, oplopend tot 5,7% in 2028 bij ongewijzigd beleid.",
-    "fr": "Les présidents de parti se réunissent ce 2 décembre sans Vooruit pour examiner les nouveaux chiffres du Comité de monitoring ; l'effort initial de 10 milliards serait nettement dépassé, on parle de jusqu'à 14 milliards (La Libre). La Commission voit le déficit à 5,2 % du PIB cette année et à 5,7 % en 2028 à politique inchangée."
+    "en": "No party leaders' meeting is planned on 2 December; talks continue in inter-cabinet working groups and De Wever aims for a deal by the end of December. A new Monitoring Committee report is expected, with an effort of up to €14 billion mentioned (La Libre); the Commission sees the deficit at 5.2% of GDP this year.",
+    "nl": "Op 2 december is er geen overleg van de partijvoorzitters; de gesprekken gaan verder in interkabinettenwerkgroepen en De Wever mikt op een akkoord tegen eind december. Een nieuw rapport van het Monitoringcomité wordt verwacht, er wordt een inspanning tot 14 miljard genoemd (La Libre); de Commissie ziet het tekort dit jaar op 5,2% van het bbp.",
+    "fr": "Pas de réunion des présidents de parti ce 2 décembre ; les discussions se poursuivent en groupes de travail intercabinets et De Wever vise un accord d'ici fin décembre. Un nouveau rapport du Comité de monitoring est attendu, on évoque un effort jusqu'à 14 milliards (La Libre) ; la Commission voit le déficit à 5,2 % du PIB cette année."
    }
   },
   "fr": {
@@ -129,9 +129,9 @@
     "other": 0
    },
    "brief": {
-    "en": "Brent jumped 4.8% to about €86.90 a barrel on 1 December; three tankers hit mines near Hormuz.",
-    "nl": "Brent steeg op 1 december 4,8% naar ongeveer 86,90 euro per vat; drie tankers liepen op mijnen bij Hormuz.",
-    "fr": "Le Brent a bondi de 4,8 % vers environ 86,90 euros le baril le 1er décembre ; trois pétroliers minés près d'Ormuz."
+    "en": "Brent holds near €87.10 a barrel on 2 December after three tankers hit mines near Hormuz.",
+    "nl": "Brent blijft op 2 december rond 87,10 euro per vat nadat drie tankers op mijnen liepen bij Hormuz.",
+    "fr": "Le Brent reste vers 87,10 euros le baril le 2 décembre après trois pétroliers minés près d'Ormuz."
    },
    "thr": {
     "en": "Energy and transport costs could rise again if attacks around Hormuz continue, and conflicts of this kind usually bring more cyberattacks.",
@@ -158,14 +158,14 @@
     "other": 0
    },
    "brief": {
-    "en": "Party leaders meet today, 2 December, without Vooruit, which demands index protection and a millionaires' contribution.",
-    "nl": "De partijvoorzitters vergaderen vandaag, 2 december, zonder Vooruit, dat indexbescherming en een miljonairsbijdrage eist.",
-    "fr": "Les présidents de parti se réunissent ce 2 décembre sans Vooruit, qui exige la protection de l'index et une contribution des millionnaires."
+    "en": "No party leaders' meeting on 2 December; budget talks move to working groups, deal targeted by end December.",
+    "nl": "Geen overleg van de partijvoorzitters op 2 december; begrotingsgesprekken gaan verder in werkgroepen, akkoord beoogd tegen eind december.",
+    "fr": "Pas de réunion des présidents de parti le 2 décembre ; discussions en groupes de travail, accord visé pour fin décembre."
    },
    "thr": {
-    "en": "Without Vooruit at the table, a government crisis or provisional twelfths could freeze public orders and the 2027 tax rules for months.",
-    "nl": "Zonder Vooruit aan tafel zouden een regeringscrisis of voorlopige twaalfden overheidsopdrachten en de fiscale regels voor 2027 maandenlang kunnen bevriezen.",
-    "fr": "Sans Vooruit à la table, une crise gouvernementale ou des douzièmes provisoires pourraient geler les commandes publiques et les règles fiscales 2027 pendant des mois."
+    "en": "If no budget deal comes by the end of December, a government crisis or provisional twelfths could freeze public orders and the 2027 tax rules for months.",
+    "nl": "Komt er tegen eind december geen begrotingsakkoord, dan zouden een regeringscrisis of voorlopige twaalfden overheidsopdrachten en de fiscale regels voor 2027 maandenlang kunnen bevriezen.",
+    "fr": "Sans accord budgétaire d'ici fin décembre, une crise gouvernementale ou des douzièmes provisoires pourraient geler les commandes publiques et les règles fiscales 2027 pendant des mois."
    },
    "opp": {
     "en": "Uncertainty on taxes and pensions could raise demand for clear advice, and firms ready with two scenarios could act first.",
@@ -187,9 +187,9 @@
     "other": 0
    },
    "brief": {
-    "en": "New Monitoring Committee figures could lift the budget effort well beyond €10 billion, up to €14 billion.",
-    "nl": "Nieuwe cijfers van het Monitoringcomité kunnen de begrotingsinspanning ruim boven 10 miljard tillen, tot 14 miljard.",
-    "fr": "Les nouveaux chiffres du Comité de monitoring pourraient porter l'effort bien au-delà de 10 milliards, jusqu'à 14 milliards."
+    "en": "A new Monitoring Committee report is expected; a budget effort of up to €14 billion is mentioned.",
+    "nl": "Een nieuw rapport van het Monitoringcomité wordt verwacht; er wordt een inspanning tot 14 miljard genoemd.",
+    "fr": "Un nouveau rapport du Comité de monitoring est attendu ; on évoque un effort jusqu'à 14 milliards."
    },
    "thr": {
     "en": "Indexation, VAT and securities-tax rules for 2027 remain unsettled, and a millionaires' contribution next to a progressive securities tax could reach business owners too.",
@@ -282,9 +282,9 @@
    "s": -1,
    "fn": "fleet",
    "ch": {
-    "en": "Statbel counted a record 633 bankruptcies in transport and storage from January to September (Logistiek.be); Brent jumped to about €86.90 a barrel on 1 December and Skeyes unions filed a strike notice for 9 December to 9 January.",
-    "nl": "Statbel telde van januari tot september een record van 633 faillissementen in vervoer en opslag (Logistiek.be); Brent sprong op 1 december naar ongeveer 86,90 euro per vat en de vakbonden bij Skeyes dienden een stakingsaanzegging in voor 9 december tot 9 januari.",
-    "fr": "Statbel a recensé un record de 633 faillites dans le transport et l'entreposage de janvier à septembre (Logistiek.be) ; le Brent a bondi vers 86,90 euros le baril le 1er décembre et les syndicats de skeyes ont déposé un préavis de grève du 9 décembre au 9 janvier."
+    "en": "Statbel counted a record 633 bankruptcies in transport and storage from January to September (Logistiek.be); Brent held near €87.10 a barrel on 2 December and Skeyes unions filed a strike notice for 9 December to 9 January.",
+    "nl": "Statbel telde van januari tot september een record van 633 faillissementen in vervoer en opslag (Logistiek.be); Brent bleef op 2 december rond 87,10 euro per vat en de vakbonden bij Skeyes dienden een stakingsaanzegging in voor 9 december tot 9 januari.",
+    "fr": "Statbel a recensé un record de 633 faillites dans le transport et l'entreposage de janvier à septembre (Logistiek.be) ; le Brent se maintenait vers 87,10 euros le baril le 2 décembre et les syndicats de skeyes ont déposé un préavis de grève du 9 décembre au 9 janvier."
    },
    "op": {
     "en": "A clear fuel and index clause in rates, backed by route data, could turn cost increases into a fair, accepted price.",
@@ -416,10 +416,6 @@
    "u": "https://www.unizo.be/berichten/pers/acht-op-de-tien-belgen-plannen-shoppinguitstap-tijdens-weekend-van-de-klant"
   },
   {
-   "t": "BDO: Belgian start-up market 2026",
-   "u": "https://www.bdo.be/en-gb/news/2026/belgian-start-up-market-gets-a-boost-from-next-gen-start-ups"
-  },
-  {
    "t": "ACV/ACLVB/ABVV: sheltered-work employees march in Brussels on 10 December (2026)",
    "u": "https://www.hetacv.be/docs/default-source/acvbie-cscbie-document/persberichten-communiqu%C3%A9s-de-presse/2026/persbericht-gemeenschappelijk-vakbondsfront-werknemers-uit-maatwerk-trekken-naar-brussel-op-10-december.pdf?sfvrsn=f1bca5cf_1"
   },
@@ -434,6 +430,10 @@
   {
    "t": "Oosterweelverbinding: night works on the Ring towards Ghent/Brussels, 4 to 6 December (30 Nov 2026)",
    "u": "https://www.oosterweelverbinding.be/nieuws/nachtwerken-op-ring-richting-gentbrussel-van-4-tot-6-december"
+  },
+  {
+   "t": "LCP: budget 2027, Lecornu starts a week of consultations (30 Nov 2026)",
+   "u": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-entame-une-semaine-de-consultations-politiques-pour-tenter"
   }
  ],
  "levels": {
@@ -450,32 +450,32 @@
   "en": {
    "econ": "Inflation eased to 5.09% in November from 5.26% in October; energy is still 33.7% dearer than a year ago while core inflation fell to 2.47% (Statbel). The health index rose 4.7% year on year. NBB business confidence fell to -14.7 in November, the lowest in 18 months, and the Commission sees growth of 0.7% this year.",
    "labour": "Five joint committees, including steel, petroleum, textiles and printing, indexed wages by 2% on 1 December, and about one million employees follow in January. An index reform discussed in the budget talks could still change 2027 wage costs. Bankruptcies stood at 1,130 in October (Statbel).",
-   "geo": "Iran's Revolutionary Guards say three tankers struck mines leaving the Strait of Hormuz on 1 December, after Houthi strikes on Saudi energy sites; a US naval blockade of Iranian ports remains. Brent settled about 4.8% higher at about €86.90 a barrel. Energy and cyber risk stay on the watch list.",
-   "politics": "Vooruit chair Rousseau stays away from the party leaders' meeting of 2 December and threatens to leave the majority unless automatic indexation is kept and millionaires pay more. De Wever has proposed limiting index savings to €500 million and a progressive securities tax per person from €750,000 (La Libre). Partners are losing patience, but no alternative majority is in sight; a collapse would mean provisional twelfths.",
-   "fiscal": "De Wever's proposals would cut the index savings to €500 million instead of €1.14 billion and make the securities-account tax progressive per person from €750,000. The Monitoring Committee's new figures, reviewed on 2 December, point to an effort clearly above the initial €10 billion, with up to €14 billion mentioned (La Libre). The Commission sees the deficit at 5.2% of GDP this year and 5.7% in 2028, with debt at 115.8%.",
+   "geo": "Iran's Revolutionary Guards say three tankers struck mines leaving the Strait of Hormuz on 1 December, after Houthi strikes on Saudi energy sites; a US naval blockade of Iranian ports remains. Brent settled about 4.8% higher on 1 December and held near €87.10 a barrel on 2 December. Energy and cyber risk stay on the watch list.",
+   "politics": "No party leaders' meeting took place on 2 December: talks move to inter-cabinet working groups, which also eases tension after Vooruit's threats to leave the majority unless automatic indexation is kept and millionaires pay more. De Wever has proposed limiting index savings to €500 million and a progressive securities tax per person from €750,000 (La Libre), and aims for a deal by the end of December. A collapse would mean provisional twelfths.",
+   "fiscal": "De Wever's proposals would cut the index savings to €500 million instead of €1.14 billion and make the securities-account tax progressive per person from €750,000. A new Monitoring Committee report, expected on 2 December, could point to an effort clearly above the initial €10 billion, with up to €14 billion mentioned (La Libre). The Commission sees the deficit at 5.2% of GDP this year and 5.7% in 2028, with debt at 115.8%.",
    "social": "The national strike of 23 November is over. The non-profit sector marches in Brussels on 10 December, and Skeyes unions filed a strike notice for 9 December to 9 January. Bankruptcies stood at 1,130 in October and unemployment is seen at 6.4% this year.",
    "fr": "PM Lecornu consults the groups from 30 November to 3 December on the 2027 budget, with the deficit capped at 5% of GDP and growth officially forecast at 1%; S&P confirmed France at A+ with a negative outlook on 27 November. The Senate adopted the revenue part on 29 November and votes on the whole text on 9 December. The government could still use article 49.3 or ordinances.",
-   "gl": "Brent settled about 4.8% higher at about €86.90 a barrel on 1 December after three tankers struck mines near Hormuz. Euro area inflation eased to 3.7% in November (Eurostat flash). Recovering Gulf exports and expected Saudi price cuts still point to ample supply."
+   "gl": "Brent settled about 4.8% higher on 1 December and held near €87.10 a barrel on 2 December after three tankers struck mines near Hormuz. Euro area inflation eased to 3.7% in November (Eurostat flash). Recovering Gulf exports and expected Saudi price cuts still point to ample supply."
   },
   "nl": {
    "econ": "De inflatie zakte in november naar 5,09%, na 5,26% in oktober; energie is nog 33,7% duurder dan een jaar geleden, terwijl de kerninflatie daalde naar 2,47% (Statbel). De gezondheidsindex lag 4,7% hoger dan een jaar eerder. Het NBB-ondernemersvertrouwen viel in november naar -14,7, het laagste in 18 maanden, en de Commissie ziet 0,7% groei dit jaar.",
    "labour": "Vijf paritaire comités, onder meer staal, petroleum, textiel en drukkerijen, indexeerden de lonen op 1 december met 2%, en in januari volgen ongeveer een miljoen werknemers. Een indexhervorming in de begrotingsgesprekken kan de loonkosten voor 2027 nog wijzigen. In oktober waren er 1.130 faillissementen (Statbel).",
-   "geo": "Volgens de Iraanse Revolutionaire Garde liepen op 1 december drie tankers op mijnen bij het verlaten van de Straat van Hormuz, na aanvallen van de Houthi's op Saoedische energiesites; de Amerikaanse zeeblokkade van Iraanse havens blijft. Brent sloot ongeveer 4,8% hoger op ongeveer 86,90 euro per vat. Energie- en cyberrisico blijven aandachtspunten.",
-   "politics": "Vooruit-voorzitter Rousseau blijft weg van het overleg van de partijvoorzitters op 2 december en dreigt de meerderheid te verlaten als de automatische indexering niet blijft en miljonairs niet meer bijdragen. De Wever stelde voor de indexbesparing te beperken tot 500 miljoen euro en een progressieve effectentaks per persoon vanaf 750.000 euro (La Libre). De partners verliezen hun geduld, maar een alternatieve meerderheid is niet in zicht; een val zou voorlopige twaalfden betekenen.",
-   "fiscal": "De voorstellen van De Wever zouden de indexbesparing beperken tot 500 miljoen euro in plaats van 1,14 miljard en de effectentaks progressief maken per persoon vanaf 750.000 euro. De nieuwe cijfers van het Monitoringcomité, besproken op 2 december, wijzen op een inspanning duidelijk boven de oorspronkelijke 10 miljard, er wordt tot 14 miljard genoemd (La Libre). De Commissie ziet het tekort dit jaar op 5,2% van het bbp en 5,7% in 2028, met een schuld van 115,8%.",
+   "geo": "Volgens de Iraanse Revolutionaire Garde liepen op 1 december drie tankers op mijnen bij het verlaten van de Straat van Hormuz, na aanvallen van de Houthi's op Saoedische energiesites; de Amerikaanse zeeblokkade van Iraanse havens blijft. Brent sloot op 1 december ongeveer 4,8% hoger en bleef op 2 december rond 87,10 euro per vat. Energie- en cyberrisico blijven aandachtspunten.",
+   "politics": "Op 2 december was er geen overleg van de partijvoorzitters: de gesprekken gaan verder in interkabinettenwerkgroepen, wat ook de spanning verlaagt na de dreiging van Vooruit om de meerderheid te verlaten als de automatische indexering niet blijft en miljonairs niet meer bijdragen. De Wever stelde voor de indexbesparing te beperken tot 500 miljoen euro en een progressieve effectentaks per persoon vanaf 750.000 euro (La Libre), en mikt op een akkoord tegen eind december. Een val zou voorlopige twaalfden betekenen.",
+   "fiscal": "De voorstellen van De Wever zouden de indexbesparing beperken tot 500 miljoen euro in plaats van 1,14 miljard en de effectentaks progressief maken per persoon vanaf 750.000 euro. Een nieuw rapport van het Monitoringcomité, verwacht op 2 december, zou kunnen wijzen op een inspanning duidelijk boven de oorspronkelijke 10 miljard, er wordt tot 14 miljard genoemd (La Libre). De Commissie ziet het tekort dit jaar op 5,2% van het bbp en 5,7% in 2028, met een schuld van 115,8%.",
    "social": "De nationale staking van 23 november is voorbij. De non-profit betoogt op 10 december in Brussel, en de vakbonden bij Skeyes dienden een stakingsaanzegging in voor 9 december tot 9 januari. In oktober waren er 1.130 faillissementen en de werkloosheid wordt dit jaar op 6,4% geraamd.",
    "fr": "Premier Lecornu raadpleegt van 30 november tot 3 december de fracties over de begroting 2027, met een tekort van maximaal 5% van het bbp en een officiële groeiraming van 1%; S&P bevestigde Frankrijk op 27 november op A+ met negatieve vooruitzichten. De Senaat keurde op 29 november het inkomstendeel goed en stemt op 9 december over de hele tekst. De regering kan nog artikel 49.3 of ordonnanties gebruiken.",
-   "gl": "Brent sloot op 1 december ongeveer 4,8% hoger op ongeveer 86,90 euro per vat nadat drie tankers op mijnen liepen bij Hormuz. De inflatie in de eurozone zakte in november naar 3,7% (snelle raming Eurostat). Herstellende export uit de Golf en verwachte Saoedische prijsverlagingen wijzen nog op ruim aanbod."
+   "gl": "Brent sloot op 1 december ongeveer 4,8% hoger en bleef op 2 december rond 87,10 euro per vat nadat drie tankers op mijnen liepen bij Hormuz. De inflatie in de eurozone zakte in november naar 3,7% (snelle raming Eurostat). Herstellende export uit de Golf en verwachte Saoedische prijsverlagingen wijzen nog op ruim aanbod."
   },
   "fr": {
    "econ": "L'inflation a reculé à 5,09 % en novembre, après 5,26 % en octobre ; l'énergie reste 33,7 % plus chère qu'il y a un an, tandis que l'inflation sous-jacente est tombée à 2,47 % (Statbel). L'indice santé a progressé de 4,7 % sur un an. La confiance des chefs d'entreprise BNB est tombée à -14,7 en novembre, au plus bas depuis 18 mois, et la Commission voit 0,7 % de croissance cette année.",
    "labour": "Cinq commissions paritaires, dont la sidérurgie, le pétrole, le textile et l'imprimerie, ont indexé les salaires de 2 % au 1er décembre, et environ un million de salariés suivent en janvier. Une réforme de l'index discutée dans le budget pourrait encore modifier les coûts salariaux 2027. On a compté 1 130 faillites en octobre (Statbel).",
-   "geo": "Selon les Gardiens de la révolution iraniens, trois pétroliers ont heurté des mines en quittant le détroit d'Ormuz le 1er décembre, après des frappes houthies sur des sites saoudiens ; le blocus naval américain des ports iraniens se poursuit. Le Brent a clôturé en hausse d'environ 4,8 % vers environ 86,90 euros le baril. Risques énergétique et cyber restent à surveiller.",
-   "politics": "Le président de Vooruit, Conner Rousseau, boude la réunion des présidents de parti du 2 décembre et menace de quitter la majorité si l'indexation automatique n'est pas maintenue et si les millionnaires ne contribuent pas davantage. De Wever a proposé de limiter l'économie sur l'index à 500 millions et une taxe progressive sur les comptes-titres par personne dès 750 000 euros (La Libre). Les partenaires s'impatientent, mais aucune majorité alternative n'est en vue ; une chute signifierait des douzièmes provisoires.",
-   "fiscal": "Les propositions de De Wever ramèneraient l'économie sur l'index à 500 millions au lieu de 1,14 milliard et rendraient la taxe sur les comptes-titres progressive, par personne, dès 750 000 euros. Les nouveaux chiffres du Comité de monitoring, examinés le 2 décembre, indiquent un effort nettement supérieur aux 10 milliards initiaux, on parle de jusqu'à 14 milliards (La Libre). La Commission voit le déficit à 5,2 % du PIB cette année et à 5,7 % en 2028, avec une dette à 115,8 %.",
+   "geo": "Selon les Gardiens de la révolution iraniens, trois pétroliers ont heurté des mines en quittant le détroit d'Ormuz le 1er décembre, après des frappes houthies sur des sites saoudiens ; le blocus naval américain des ports iraniens se poursuit. Le Brent a clôturé en hausse d'environ 4,8 % le 1er décembre et se maintenait vers 87,10 euros le baril le 2 décembre. Risques énergétique et cyber restent à surveiller.",
+   "politics": "Pas de réunion des présidents de parti le 2 décembre : les discussions se poursuivent en groupes de travail intercabinets, ce qui fait aussi retomber la tension après les menaces de Vooruit de quitter la majorité si l'indexation automatique n'est pas maintenue et si les millionnaires ne contribuent pas davantage. De Wever a proposé de limiter l'économie sur l'index à 500 millions et une taxe progressive sur les comptes-titres par personne dès 750 000 euros (La Libre), et vise un accord d'ici fin décembre. Une chute signifierait des douzièmes provisoires.",
+   "fiscal": "Les propositions de De Wever ramèneraient l'économie sur l'index à 500 millions au lieu de 1,14 milliard et rendraient la taxe sur les comptes-titres progressive, par personne, dès 750 000 euros. Un nouveau rapport du Comité de monitoring, attendu le 2 décembre, pourrait indiquer un effort nettement supérieur aux 10 milliards initiaux, on parle de jusqu'à 14 milliards (La Libre). La Commission voit le déficit à 5,2 % du PIB cette année et à 5,7 % en 2028, avec une dette à 115,8 %.",
    "social": "La grève nationale du 23 novembre est terminée. Le non-marchand manifeste à Bruxelles le 10 décembre, et les syndicats de skeyes ont déposé un préavis du 9 décembre au 9 janvier. On comptait 1 130 faillites en octobre et le chômage est attendu à 6,4 % cette année.",
    "fr": "Le Premier ministre Lecornu consulte les groupes du 30 novembre au 3 décembre sur le budget 2027, avec un déficit plafonné à 5 % du PIB et une croissance officiellement prévue à 1 % ; S&P a confirmé la France à A+ avec perspective négative le 27 novembre. Le Sénat a adopté la partie recettes le 29 novembre et vote sur l'ensemble le 9 décembre. Le gouvernement peut encore recourir au 49.3 ou aux ordonnances.",
-   "gl": "Le Brent a clôturé en hausse d'environ 4,8 % vers environ 86,90 euros le baril le 1er décembre après que trois pétroliers ont heurté des mines près d'Ormuz. L'inflation de la zone euro a reculé à 3,7 % en novembre (estimation rapide d'Eurostat). La reprise des exportations du Golfe et les baisses de prix saoudiennes attendues indiquent toujours une offre abondante."
+   "gl": "Le Brent a clôturé en hausse d'environ 4,8 % le 1er décembre et se maintenait vers 87,10 euros le baril le 2 décembre, après que trois pétroliers ont heurté des mines près d'Ormuz. L'inflation de la zone euro a reculé à 3,7 % en novembre (estimation rapide d'Eurostat). La reprise des exportations du Golfe et les baisses de prix saoudiennes attendues indiquent toujours une offre abondante."
   }
  },
  "sources": [
@@ -508,16 +508,16 @@
    "u": "https://www.ecb.europa.eu/stats/policy%5Fand%5Fexchange%5Frates/euro%5Freference%5Fexchange%5Frates/html/eurofxref-graph-usd.en.html"
   },
   {
+   "t": "Business Recorder/Reuters: oil extends gains on Hormuz shipping attacks (2 Dec 2026)",
+   "u": "https://www.brecorder.com/news/40451697/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz"
+  },
+  {
    "t": "La Libre: what exactly does Conner Rousseau want? (1 Dec 2026)",
    "u": "https://lalibre.be/belgique/politique-belge/2026/12/01/que-veut-exactement-conner-rousseau-ce-nest-pas-clair-et-cela-pousse-les-partenaires-de-vooruit-a-bout-TXXIUPBR4VE2VDQDHHZGETAKJU"
   },
   {
-   "t": "The Nation/Xinhua: oil gains nearly 5% on 1 December as Hormuz fears mount (2 Dec 2026)",
-   "u": "https://www.nationthailand.com/news/world/40074157"
-  },
-  {
-   "t": "LCP: budget 2027, Lecornu starts a week of consultations (30 Nov 2026)",
-   "u": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-entame-une-semaine-de-consultations-politiques-pour-tenter"
+   "t": "L'Avenir/Belga: no party leaders' meeting this Wednesday (2 Dec 2026)",
+   "u": "https://www.lavenir.net/actu/belgique/politique/2026/12/02/crise-gouvernementale-pas-de-reunion-des-presidents-de-parti-ce-mercredi-H7M6JZBLENDI5ORAR6PFI43WCQ/"
   }
  ],
  "local": [
