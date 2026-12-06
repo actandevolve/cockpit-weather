@@ -1,6 +1,6 @@
 {
  "v": 5,
- "asof": "2026-12-06T05:37:33Z",
+ "asof": "2026-12-06T11:36:05Z",
  "region": "BE",
  "headline": {
   "en": "Storm warning on politics: the federal budget conclave starts tomorrow, Monday 7 December at 14:00, with no deal by 1 January meaning the end of the government; Iran claims five tankers ablaze near Hormuz.",
@@ -327,9 +327,9 @@
    "s": 1,
    "fn": "strat",
    "ch": {
-    "en": "The NBB reports uneven business services: temporary work is weak, outplacement rising and junior hiring down, while clients delay decisions as the budget hangs and AI changes what they will pay for.",
-    "nl": "De NBB meldt een ongelijke zakelijke dienstverlening: uitzendwerk is zwak, outplacement neemt toe en er worden minder junioren aangeworven, terwijl klanten beslissingen uitstellen zolang de begroting hangt en AI verandert waarvoor ze willen betalen.",
-    "fr": "La BNB décrit des services aux entreprises inégaux : intérim faible, outplacement en hausse et moins d'embauches de juniors, tandis que les clients reportent leurs décisions tant que le budget est en suspens et que l'IA change ce qu'ils acceptent de payer."
+    "en": "The NBB autumn investment survey (3 December) sees the business-services investment indicator rising to 32 in 2027 from 25, yet temporary work stays weak and clients delay decisions while the budget hangs.",
+    "nl": "De najaarsinvesteringsenquête van de NBB (3 december) ziet de investeringsindicator voor zakelijke diensten stijgen van 25 naar 32 in 2027, maar uitzendwerk blijft zwak en klanten stellen beslissingen uit zolang de begroting hangt.",
+    "fr": "L'enquête d'automne de la BNB sur les investissements (3 décembre) voit l'indicateur des services aux entreprises passer de 25 à 32 en 2027, mais l'intérim reste faible et les clients reportent leurs décisions tant que le budget est en suspens."
    },
    "op": {
     "en": "A clear offer on the 2027 changes in VAT, indexation and pensions could win clients looking for certainty.",
@@ -400,6 +400,10 @@
  },
  "sector_sources": [
   {
+   "t": "DH/Belga: NBB autumn investment survey, outlook improves in business services for 2027 (3 Dec 2026)",
+   "u": "https://www.dhnet.be/dernieres-depeches/2026/12/03/les-perspectives-dinvestissement-sameliorent-dans-les-services-aux-entreprises-en-2027-45CSO7RDQRHSFBHUGNAZC5WZP4/"
+  },
+  {
    "t": "Logistiek.be: record bankruptcies in Belgian transport and storage, Statbel (28 Oct 2026)",
    "u": "https://www.logistiek.be/recordaantal-faillissementen-in-belgische-vervoer-en-opslag-druk-blijft-hoog/"
   },
@@ -430,10 +434,6 @@
   {
    "t": "RetailDetail: Walloon Action staff call for strike over Sunday openings (Dec 2026)",
    "u": "https://www.retaildetail.be/fr/news/general/le-personnel-wallon-daction-appelle-a-la-greve-en-raison-des-ouvertures-dominicales/"
-  },
-  {
-   "t": "Morgan Downey's Commodity News: Brent settle, Desh Viraat hit at Fujairah (5 Dec 2026)",
-   "u": "https://commoditynews.morgandowney.com/news/2026-12-05"
   }
  ],
  "levels": {
@@ -516,8 +516,8 @@
    "u": "https://www.lalibre.be/dernieres-depeches/2026/12/02/budget-federal-le-comite-de-monitoring-plus-pessimiste-mais-lobjectif-devrait-rester-a-10-milliards-PT3GM6OONVEBHJTQSTAGYEB27Q/"
   },
   {
-   "t": "Trend: IRGC says five oil tankers hit mines in Strait of Hormuz (6 Dec 2026)",
-   "u": "https://www.trend.az/world/4254504.html"
+   "t": "Straits.live: Hormuz tracker, IRGC claims five tankers ablaze, Brent settle 4 Dec (6 Dec 2026)",
+   "u": "https://straits.live/"
   }
  ],
  "local": [
