@@ -1,24 +1,24 @@
 {
  "v": 5,
- "asof": "2026-12-05T11:35:38Z",
+ "asof": "2026-12-06T05:37:33Z",
  "region": "BE",
  "headline": {
-  "en": "Storm warning on politics: the federal budget conclave starts Monday 7 December at 14:00, and De Wever warns the government falls without a deal by 1 January; Brent eased to about €84.80 a barrel.",
-  "nl": "Stormwaarschuwing voor de politiek: het federale begrotingsconclaaf start maandag 7 december om 14 uur en De Wever waarschuwt dat de regering valt zonder akkoord tegen 1 januari; Brent zakte naar ongeveer 84,80 euro per vat.",
-  "fr": "Alerte tempête sur la politique : le conclave budgétaire fédéral débute lundi 7 décembre à 14 h et De Wever prévient que le gouvernement tombe sans accord au 1er janvier ; le Brent a reculé à environ 84,80 euros le baril."
+  "en": "Storm warning on politics: the federal budget conclave starts tomorrow, Monday 7 December at 14:00, with no deal by 1 January meaning the end of the government; Iran claims five tankers ablaze near Hormuz.",
+  "nl": "Stormwaarschuwing voor de politiek: het federale begrotingsconclaaf start morgen, maandag 7 december om 14 uur, en zonder akkoord tegen 1 januari valt de regering; Iran beweert dat vijf tankers in brand staan bij Hormuz.",
+  "fr": "Alerte tempête sur la politique : le conclave budgétaire fédéral débute demain, lundi 7 décembre à 14 h, et sans accord au 1er janvier le gouvernement tombe ; l'Iran affirme que cinq pétroliers sont en feu près d'Ormuz."
  },
  "climate": {
   "geo": {
    "lv": 2,
    "be": {
-    "en": "A tanker was hit by a projectile east of Fujairah on 5 December, a day after another strike there, and a US F-16 went down near Hormuz on 4 December; the Intersolve cyberattack still blocks gift cards at HEMA and Bol: energy and cyber risk stay on the radar.",
-    "nl": "Op 5 december werd een tanker ten oosten van Fujairah door een projectiel getroffen, een dag na een andere aanval daar, en op 4 december stortte een Amerikaanse F-16 neer bij Hormuz; de cyberaanval op Intersolve blokkeert nog cadeaukaarten bij HEMA en Bol: energie en cyberrisico blijven aandachtspunten.",
-    "fr": "Un pétrolier a été touché par un projectile à l'est de Fujaïrah le 5 décembre, au lendemain d'une autre attaque, et un F-16 américain s'est abîmé près d'Ormuz le 4 décembre ; la cyberattaque contre Intersolve bloque toujours les cartes-cadeaux chez HEMA et Bol : énergie et risque cyber restent à surveiller."
+    "en": "India confirmed that its tanker Desh Viraat was hit by a projectile at the Fujairah anchorage on 5 December, and Iran's Guards claim five more tankers caught fire near Hormuz (unconfirmed); energy and cyber risk stay on the radar for Belgian firms.",
+    "nl": "India bevestigde dat zijn tanker Desh Viraat op 5 december op de rede van Fujairah door een projectiel werd getroffen, en de Iraanse Revolutionaire Garde beweert dat nog vijf tankers bij Hormuz in brand vlogen (onbevestigd); energie- en cyberrisico blijven aandachtspunten voor Belgische bedrijven.",
+    "fr": "L'Inde a confirmé que son pétrolier Desh Viraat a été touché par un projectile en rade de Fujaïrah le 5 décembre, et les Gardiens de la révolution affirment que cinq autres pétroliers ont pris feu près d'Ormuz (non confirmé) ; énergie et risque cyber restent à surveiller pour les entreprises belges."
    },
    "gl": {
-    "en": "Brent settled at about €84.80 a barrel on 4 December, down about 4% over the week, as weak US jobs data and rising US stocks outweighed new mine claims around Hormuz, where traffic is still about half its pre-war level.",
-    "nl": "Brent sloot op 4 december op ongeveer 84,80 euro per vat, zo'n 4% lager over de week, omdat zwakke Amerikaanse banencijfers en stijgende Amerikaanse voorraden zwaarder wogen dan nieuwe mijnclaims rond Hormuz, waar het verkeer nog maar ongeveer de helft van het vooroorlogse niveau haalt.",
-    "fr": "Le Brent a clôturé le 4 décembre à environ 84,80 euros le baril, en baisse d'environ 4 % sur la semaine, des chiffres de l'emploi américain faibles et la hausse des stocks américains l'emportant sur de nouvelles revendications de mines autour d'Ormuz, où le trafic reste à environ la moitié de son niveau d'avant-guerre."
+    "en": "Brent last settled at about €84.80 a barrel on 4 December, down about 4% over the week; the weekend attacks have not yet been priced in, and transits through Hormuz remain a fraction of normal while US-Iran contacts via Qatar and Oman have produced nothing signed.",
+    "nl": "Brent sloot op 4 december voor het laatst op ongeveer 84,80 euro per vat, zo'n 4% lager over de week; de aanvallen van het weekend zitten nog niet in de prijs, en het verkeer door Hormuz blijft een fractie van normaal terwijl de contacten tussen de VS en Iran via Qatar en Oman nog niets opleverden.",
+    "fr": "Le Brent a clôturé pour la dernière fois le 4 décembre à environ 84,80 euros le baril, en baisse d'environ 4 % sur la semaine ; les attaques du week-end ne sont pas encore dans les prix, et le passage par Ormuz reste une fraction de la normale tandis que les contacts entre les États-Unis et l'Iran via le Qatar et Oman n'ont encore rien donné."
    }
   },
   "social": {
@@ -32,9 +32,9 @@
   "econ": {
    "lv": 2,
    "be": {
-    "en": "Inflation eased to 5.09% in November from 5.26% in October, with energy still up 33.7% year on year (Statbel); the NBB business barometer fell to -14.7, an 18-month low, and the Commission sees growth of only 0.7% in 2026.",
-    "nl": "De inflatie zakte in november naar 5,09%, na 5,26% in oktober, met energie nog 33,7% duurder dan een jaar eerder (Statbel); de NBB-conjunctuurbarometer viel naar -14,7, het laagste in 18 maanden, en de Commissie ziet slechts 0,7% groei in 2026.",
-    "fr": "L'inflation a reculé à 5,09 % en novembre, après 5,26 % en octobre, l'énergie restant 33,7 % plus chère qu'il y a un an (Statbel) ; le baromètre de conjoncture de la BNB est tombé à -14,7, au plus bas depuis 18 mois, et la Commission ne voit que 0,7 % de croissance en 2026."
+    "en": "Inflation eased to 5.09% in November, with energy still up 33.7% year on year (Statbel); the NBB business barometer fell to -14.7, an 18-month low, and the NBB Business Echo of 4 December reports slowing hiring, postponed investment and renewed margin pressure.",
+    "nl": "De inflatie zakte in november naar 5,09%, met energie nog 33,7% duurder dan een jaar eerder (Statbel); de NBB-conjunctuurbarometer viel naar -14,7, het laagste in 18 maanden, en de NBB Business Echo van 4 december meldt tragere aanwervingen, uitgestelde investeringen en nieuwe druk op de marges.",
+    "fr": "L'inflation a reculé à 5,09 % en novembre, l'énergie restant 33,7 % plus chère qu'il y a un an (Statbel) ; le baromètre de conjoncture de la BNB est tombé à -14,7, au plus bas depuis 18 mois, et le Business Echo de la BNB du 4 décembre fait état d'embauches ralenties, d'investissements reportés et d'une nouvelle pression sur les marges."
    },
    "gl": {
     "en": "Euro area inflation eased to 3.7% in November from 4.0% in October (Eurostat flash, 1 December) as energy pressure cooled; the ECB kept its deposit rate at 2.50% on 29 October.",
@@ -45,9 +45,9 @@
   "fiscal": {
    "lv": 2,
    "be": {
-    "en": "The budget conclave starts on Monday 7 December at 14:00, with a remaining gap put at €1 to 2 billion on a €10 billion effort and indexation and a millionaires' contribution still blocking; the Monitoring Committee sees €8.4 billion of extra savings needed by 2029 and the Commission a deficit of 5.2% of GDP this year.",
-    "nl": "Het begrotingsconclaaf start maandag 7 december om 14 uur; het resterende gat wordt op 1 à 2 miljard euro geraamd op een inspanning van 10 miljard, met de index en een miljonairsbijdrage nog als struikelblokken. Het Monitoringcomité ziet 8,4 miljard extra besparingen nodig tegen 2029, de Commissie een tekort van 5,2% van het bbp dit jaar.",
-    "fr": "Le conclave budgétaire débute lundi 7 décembre à 14 h ; l'écart restant est estimé à 1 à 2 milliards d'euros sur un effort de 10 milliards, l'indexation et une contribution des millionnaires bloquant toujours. Le Comité de monitoring estime à 8,4 milliards les économies supplémentaires nécessaires d'ici 2029 et la Commission voit un déficit de 5,2 % du PIB cette année."
+    "en": "The budget conclave starts tomorrow, Monday 7 December at 14:00, on a €10 billion effort by 2029, with indexation and a millionaires' contribution still blocking; the Monitoring Committee sees €8.4 billion of extra savings needed by 2029 and the Commission a deficit of 5.2% of GDP this year.",
+    "nl": "Het begrotingsconclaaf start morgen, maandag 7 december om 14 uur, over een inspanning van 10 miljard euro tegen 2029, met de index en een miljonairsbijdrage nog als struikelblokken; het Monitoringcomité ziet 8,4 miljard extra besparingen nodig tegen 2029, de Commissie een tekort van 5,2% van het bbp dit jaar.",
+    "fr": "Le conclave budgétaire débute demain, lundi 7 décembre à 14 h, sur un effort de 10 milliards d'euros d'ici 2029, l'indexation et une contribution des millionnaires bloquant toujours ; le Comité de monitoring estime à 8,4 milliards les économies supplémentaires nécessaires d'ici 2029 et la Commission voit un déficit de 5,2 % du PIB cette année."
    }
   },
   "fr": {
@@ -71,9 +71,9 @@
     "other": 0
    },
    "brief": {
-    "en": "Inflation eased to 5.09% in November (Statbel); NBB business confidence at -14.7, lowest in 18 months.",
-    "nl": "Inflatie zakte naar 5,09% in november (Statbel); NBB-ondernemersvertrouwen op -14,7, laagste in 18 maanden.",
-    "fr": "Inflation en recul à 5,09 % en novembre (Statbel) ; confiance BNB à -14,7, au plus bas depuis 18 mois."
+    "en": "Inflation 5.09% in November (Statbel); NBB sees slowing hiring, postponed investment and renewed margin pressure.",
+    "nl": "Inflatie 5,09% in november (Statbel); NBB ziet tragere aanwervingen, uitgestelde investeringen en nieuwe margedruk.",
+    "fr": "Inflation à 5,09 % en novembre (Statbel) ; la BNB voit embauches ralenties, investissements reportés et marges sous pression."
    },
    "thr": {
     "en": "Clients could postpone orders while costs and wage indexation keep rising, squeezing margins over the winter.",
@@ -129,14 +129,14 @@
     "other": 0
    },
    "brief": {
-    "en": "New tanker strikes off Fujairah on 4 and 5 December; Brent about €84.80 a barrel before the weekend.",
-    "nl": "Nieuwe aanvallen op tankers bij Fujairah op 4 en 5 december; Brent ongeveer 84,80 euro per vat voor het weekend.",
-    "fr": "Nouvelles attaques de pétroliers au large de Fujaïrah les 4 et 5 décembre ; Brent à environ 84,80 euros le baril avant le week-end."
+    "en": "Indian tanker hit at Fujairah on 5 December; Iran claims five tankers ablaze near Hormuz.",
+    "nl": "Indiase tanker op 5 december getroffen bij Fujairah; Iran beweert dat vijf tankers in brand staan bij Hormuz.",
+    "fr": "Pétrolier indien touché à Fujaïrah le 5 décembre ; l'Iran affirme que cinq pétroliers brûlent près d'Ormuz."
    },
    "thr": {
-    "en": "Energy and transport costs could rise again if attacks around Hormuz continue, and an outage at a single payment or IT provider can halt sales overnight, as the Intersolve attack shows.",
-    "nl": "Energie- en transportkosten zouden opnieuw kunnen stijgen als de aanvallen rond Hormuz doorgaan, en een storing bij één betaal- of IT-leverancier kan de verkoop van de ene dag op de andere stilleggen, zoals de aanval op Intersolve toont.",
-    "fr": "Les coûts de l'énergie et du transport pourraient remonter si les attaques autour d'Ormuz se poursuivent, et une panne chez un seul prestataire de paiement ou informatique peut stopper les ventes du jour au lendemain, comme le montre l'attaque contre Intersolve."
+    "en": "Energy and transport costs could jump again when markets reopen on Monday, and an outage at a single payment or IT provider can halt sales overnight, as the Intersolve attack shows.",
+    "nl": "Energie- en transportkosten zouden opnieuw kunnen stijgen wanneer de markten maandag heropenen, en een storing bij één betaal- of IT-leverancier kan de verkoop van de ene dag op de andere stilleggen, zoals de aanval op Intersolve toont.",
+    "fr": "Les coûts de l'énergie et du transport pourraient remonter à la réouverture des marchés lundi, et une panne chez un seul prestataire de paiement ou informatique peut stopper les ventes du jour au lendemain, comme le montre l'attaque contre Intersolve."
    },
    "opp": {
     "en": "Demand for energy savings and secure digital services could grow as companies seek to reduce their exposure.",
@@ -158,9 +158,9 @@
     "other": 0
    },
    "brief": {
-    "en": "The federal budget conclave starts Monday 7 December at 14:00; no deal by 1 January means the government falls.",
-    "nl": "Het federale begrotingsconclaaf start maandag 7 december om 14 uur; zonder akkoord tegen 1 januari valt de regering.",
-    "fr": "Le conclave budgétaire fédéral débute lundi 7 décembre à 14 h ; sans accord au 1er janvier, le gouvernement tombe."
+    "en": "The federal budget conclave starts tomorrow at 14:00; no deal by 1 January means the government falls.",
+    "nl": "Het federale begrotingsconclaaf start morgen om 14 uur; zonder akkoord tegen 1 januari valt de regering.",
+    "fr": "Le conclave budgétaire fédéral débute demain à 14 h ; sans accord au 1er janvier, le gouvernement tombe."
    },
    "thr": {
     "en": "If the conclave fails, the government could fall and provisional twelfths could freeze public orders and leave 2027 tax rules open for months.",
@@ -267,14 +267,14 @@
    "s": -1,
    "fn": "fin",
    "ch": {
-    "en": "Construction was the only sector where business confidence rose slightly in November (NBB), but order books stay thin and public works may slow under provisional twelfths.",
-    "nl": "De bouw was in november de enige sector waar het ondernemersvertrouwen licht steeg (NBB), maar de orderboeken blijven dun en openbare werken kunnen vertragen onder voorlopige twaalfden.",
-    "fr": "La construction est le seul secteur où la confiance a légèrement progressé en novembre (BNB), mais les carnets restent minces et les travaux publics pourraient ralentir sous douzièmes provisoires."
+    "en": "The NBB Business Echo of 4 December says construction deteriorated further, with the slump in new homes spreading to renovation, while large public and infrastructure works hold up better.",
+    "nl": "De NBB Business Echo van 4 december meldt dat de bouw verder verzwakte, waarbij de daling in nieuwbouw overslaat naar renovatie, terwijl grote openbare en infrastructuurwerken beter standhouden.",
+    "fr": "Le Business Echo de la BNB du 4 décembre indique que la construction s'est encore dégradée, le recul du neuf gagnant la rénovation, tandis que les grands chantiers publics et d'infrastructure résistent mieux."
    },
    "op": {
-    "en": "A clear, priced energy-renovation offer could keep the order book filled while energy stays expensive.",
-    "nl": "Een duidelijk, geprijsd aanbod voor energierenovatie zou het orderboek gevuld kunnen houden nu energie duur blijft.",
-    "fr": "Une offre de rénovation énergétique claire et chiffrée pourrait maintenir le carnet de commandes alors que l'énergie reste chère."
+    "en": "A clear, priced energy-renovation offer, or a position on public and infrastructure work, could keep the order book filled while private projects stall.",
+    "nl": "Een helder, geprijsd aanbod voor energierenovatie, of een positie in openbare en infrastructuurwerken, zou het orderboek gevuld kunnen houden terwijl private projecten stilvallen.",
+    "fr": "Une offre claire et chiffrée de rénovation énergétique, ou une place dans les chantiers publics et d'infrastructure, pourrait garder le carnet de commandes rempli pendant que les projets privés calent."
    }
   },
   "transport": {
@@ -297,9 +297,9 @@
    "s": -1,
    "fn": "mkt",
    "ch": {
-    "en": "Trade confidence fell in November (NBB), four in five consumers try to save on shopping (UNIZO/Comeos) and the 2027 VAT and index rules stay unsettled while the budget is stuck.",
-    "nl": "Het vertrouwen in de handel daalde in november (NBB), vier op vijf consumenten proberen te besparen op aankopen (UNIZO/Comeos) en de btw- en indexregels voor 2027 liggen niet vast zolang de begroting vastzit.",
-    "fr": "La confiance dans le commerce a reculé en novembre (BNB), quatre consommateurs sur cinq tentent d'économiser sur leurs achats (UNIZO/Comeos) et les règles de TVA et d'index pour 2027 restent incertaines tant que le budget est bloqué."
+    "en": "The NBB reports weaker demand since September with shoppers shifting to private labels and entry-price products, four in five consumers try to save (UNIZO/Comeos) and the 2027 VAT and index rules stay unsettled.",
+    "nl": "De NBB meldt een zwakkere vraag sinds september, met klanten die overschakelen op huismerken en instapproducten; vier op vijf consumenten proberen te besparen (UNIZO/Comeos) en de btw- en indexregels voor 2027 liggen nog niet vast.",
+    "fr": "La BNB fait état d'une demande plus faible depuis septembre, les clients se tournant vers les marques propres et les premiers prix ; quatre consommateurs sur cinq tentent d'économiser (UNIZO/Comeos) et les règles TVA et d'indexation pour 2027 restent ouvertes."
    },
    "op": {
     "en": "Service, advice and local trust could win year-end sales more surely than a discount war.",
@@ -327,9 +327,9 @@
    "s": 1,
    "fn": "strat",
    "ch": {
-    "en": "Business-services confidence fell in November (NBB) as clients delay decisions while the budget hangs, and AI tools change what clients are willing to pay for.",
-    "nl": "Het vertrouwen in de zakelijke diensten zakte in november (NBB) doordat klanten beslissingen uitstellen zolang de begroting hangt, en AI-tools veranderen waarvoor klanten willen betalen.",
-    "fr": "La confiance dans les services aux entreprises a reculé en novembre (BNB), les clients reportant leurs décisions tant que le budget reste en suspens, et les outils d'IA changent ce pour quoi ils acceptent de payer."
+    "en": "The NBB reports uneven business services: temporary work is weak, outplacement rising and junior hiring down, while clients delay decisions as the budget hangs and AI changes what they will pay for.",
+    "nl": "De NBB meldt een ongelijke zakelijke dienstverlening: uitzendwerk is zwak, outplacement neemt toe en er worden minder junioren aangeworven, terwijl klanten beslissingen uitstellen zolang de begroting hangt en AI verandert waarvoor ze willen betalen.",
+    "fr": "La BNB décrit des services aux entreprises inégaux : intérim faible, outplacement en hausse et moins d'embauches de juniors, tandis que les clients reportent leurs décisions tant que le budget est en suspens et que l'IA change ce qu'ils acceptent de payer."
    },
    "op": {
     "en": "A clear offer on the 2027 changes in VAT, indexation and pensions could win clients looking for certainty.",
@@ -342,14 +342,14 @@
    "s": -1,
    "fn": "chg",
    "ch": {
-    "en": "Manufacturing confidence fell again in November (NBB), almost 30% of machines stand idle (Agoria) and Vynova and GSK cut jobs while energy stays expensive.",
-    "nl": "Het vertrouwen in de industrie zakte in november opnieuw (NBB), bijna 30% van de machines staat stil (Agoria) en Vynova en GSK schrappen banen terwijl energie duur blijft.",
-    "fr": "La confiance dans l'industrie a encore reculé en novembre (BNB), près de 30 % des machines sont à l'arrêt (Agoria) et Vynova et GSK suppriment des emplois alors que l'énergie reste chère."
+    "en": "The NBB reports low utilisation and job losses in energy-intensive industry, with almost 30% of machines idle (Agoria), while defence, cybersecurity, data centres and grid work support some segments.",
+    "nl": "De NBB meldt een lage bezettingsgraad en jobverlies in de energie-intensieve industrie, met bijna 30% van de machines stil (Agoria), terwijl defensie, cyberbeveiliging, datacenters en netwerkinfrastructuur sommige segmenten ondersteunen.",
+    "fr": "La BNB fait état d'un faible taux d'utilisation et de pertes d'emplois dans l'industrie énergivore, avec près de 30 % des machines à l'arrêt (Agoria), tandis que la défense, la cybersécurité, les centres de données et les réseaux électriques soutiennent certains segments."
    },
    "op": {
-    "en": "Efficient energy use and flexible capacity could become a real competitive edge when demand returns.",
-    "nl": "Efficiënt energiegebruik en flexibele capaciteit zouden een echt concurrentievoordeel kunnen worden wanneer de vraag terugkeert.",
-    "fr": "Une consommation d'énergie efficace et une capacité flexible pourraient devenir un vrai avantage concurrentiel quand la demande reviendra."
+    "en": "Efficient energy use and capacity that could be steered towards defence, data-centre or grid work could become a real edge when demand returns.",
+    "nl": "Efficiënt energiegebruik en capaciteit die richting defensie, datacenters of netwerkwerken kan worden gestuurd, zou een echte troef kunnen worden wanneer de vraag terugkeert.",
+    "fr": "Une utilisation efficace de l'énergie et des capacités orientables vers la défense, les centres de données ou les réseaux pourraient devenir un vrai atout quand la demande reviendra."
    }
   },
   "health": {
@@ -387,9 +387,9 @@
    "s": 0,
    "fn": "strat",
    "ch": {
-    "en": "Business confidence at an 18-month low (NBB), inflation still at 5.09% (Statbel) and a budget heading for a last-chance conclave weigh on most companies this month.",
-    "nl": "Ondernemersvertrouwen op het laagste peil in 18 maanden (NBB), een inflatie van nog 5,09% (Statbel) en een begroting die afstevent op een conclaaf van de laatste kans wegen deze maand op de meeste bedrijven.",
-    "fr": "Une confiance des entreprises au plus bas depuis 18 mois (BNB), une inflation encore à 5,09 % (Statbel) et un budget qui se joue lors d'un conclave de la dernière chance pèsent ce mois-ci sur la plupart des entreprises."
+    "en": "Business confidence at an 18-month low (NBB), inflation still at 5.09% (Statbel), firms holding back hiring and investment (NBB Business Echo) and a last-chance budget conclave from tomorrow weigh on most companies.",
+    "nl": "Het ondernemersvertrouwen op het laagste punt in 18 maanden (NBB), de inflatie nog op 5,09% (Statbel), bedrijven die aanwervingen en investeringen afremmen (NBB Business Echo) en een laatstekansconclaaf over de begroting vanaf morgen wegen op de meeste bedrijven.",
+    "fr": "La confiance des entreprises au plus bas depuis 18 mois (BNB), l'inflation encore à 5,09 % (Statbel), des entreprises qui freinent embauches et investissements (Business Echo de la BNB) et un conclave budgétaire de la dernière chance dès demain pèsent sur la plupart des entreprises."
    },
    "op": {
     "en": "A company that plans in two scenarios and adjusts prices early could move first when the budget lands.",
@@ -412,10 +412,6 @@
    "u": "https://www.dhnet.be/dernieres-depeches/2026/12/02/debut-de-la-procedure-de-conciliation-chez-skeyes-3JEPFAWLYZBVZMPAIIKZZGCORY/"
   },
   {
-   "t": "Oosterweelverbinding: night works on the Ring towards Ghent/Brussels, 4 to 6 December (30 Nov 2026)",
-   "u": "https://www.oosterweelverbinding.be/nieuws/nachtwerken-op-ring-richting-gentbrussel-van-4-tot-6-december"
-  },
-  {
    "t": "L'Avenir: budget, the files that still divide the Arizona coalition (3 Dec 2026)",
    "u": "https://www.lavenir.net/actu/belgique/politique/2026/12/03/budget-federal-malgre-le-feu-vert-a-un-conclave-ces-dossiers-qui-divisent-toujours-larizona-HD6HQ6MSFVAF7KOPVRF44VUIKU/"
   },
@@ -434,6 +430,10 @@
   {
    "t": "RetailDetail: Walloon Action staff call for strike over Sunday openings (Dec 2026)",
    "u": "https://www.retaildetail.be/fr/news/general/le-personnel-wallon-daction-appelle-a-la-greve-en-raison-des-ouvertures-dominicales/"
+  },
+  {
+   "t": "Morgan Downey's Commodity News: Brent settle, Desh Viraat hit at Fujairah (5 Dec 2026)",
+   "u": "https://commoditynews.morgandowney.com/news/2026-12-05"
   }
  ],
  "levels": {
@@ -448,34 +448,34 @@
  },
  "l": {
   "en": {
-   "econ": "Inflation eased to 5.09% in November from 5.26% in October; energy is still 33.7% dearer than a year ago while core inflation fell to 2.47% (Statbel). The health index rose 4.7% year on year. NBB business confidence fell to -14.7 in November, the lowest in 18 months, and the Commission sees growth of 0.7% this year.",
+   "econ": "Inflation eased to 5.09% in November from 5.26% in October; energy is still 33.7% dearer than a year ago while core inflation fell to 2.47% (Statbel). NBB business confidence fell to -14.7 in November, the lowest in 18 months, and the NBB Business Echo of 4 December says firms are slowing hiring, postponing investment and facing renewed margin pressure into early 2027. The Commission sees growth of 0.7% this year.",
    "labour": "Five joint committees, including steel, petroleum, textiles and printing, indexed wages by 2% on 1 December, and about one million employees follow in January. An index reform discussed in the budget talks could still change 2027 wage costs. Bankruptcies stood at 1,130 in October (Statbel).",
-   "geo": "UKMTO reported a projectile hitting a tanker 18 nautical miles east of Fujairah on 5 December, after another tanker was hit there on 4 December; a US F-16 went down near Hormuz on 4 December and its pilot was rescued. Iran's Revolutionary Guards threaten to halt regional oil exports until the US lifts its naval blockade, while Pakistan offers to host talks. The Intersolve cyberattack still disables gift cards at HEMA and Bol.",
+   "geo": "India confirmed that its tanker Desh Viraat was hit by an unknown projectile at the Fujairah anchorage on 5 December, with all 33 crew safe; late that evening Iran's Revolutionary Guards claimed five tankers using an 'unauthorised' route caught fire near Hormuz, a claim no maritime authority has confirmed. US-Iran contacts via Qatar and Oman continue without result. The Intersolve cyberattack still disables gift cards at HEMA and Bol.",
    "politics": "After the failed 3 December meeting, De Wever called a conclave 'to the finish', which starts on Monday 7 December at 14:00 (VRT). Vooruit sets protected indexation and higher taxes on millionaires as conditions (Business AM), and De Wever warned that no deal by 1 January means the end of the government. Further health-care cuts also remain a sticking point.",
    "fiscal": "The Monitoring Committee report of 2 December puts the extra savings needed by 2029 at €8.4 billion, up from €7.7 billion in July, and the federal deficit at 5.4% of GDP at the end of the legislature without new measures. MR says €7 to 8 billion of the €10 billion effort is nearly agreed, leaving a €1 to 2 billion gap (L'Avenir). The Commission sees the deficit at 5.2% of GDP this year.",
    "social": "The Skeyes strike notice covers 9 December to 9 January; unions say they aim to spare the Christmas period, and a conciliation procedure started on 2 December. The social-profit sector holds a national demonstration in Brussels on 10 December. Bankruptcies stood at 1,130 in October (Statbel).",
    "fr": "The council of ministers authorised article 49.3 for the 2027 budget on 2 December, but Lecornu has not yet used it. The Senate votes the state budget on 9 December and the social-security budget returns to the Assembly from 8 December; Lecornu wants both adopted before Christmas with the deficit at 5% of GDP. A censure motion after 49.3 remains a risk.",
-   "gl": "Brent settled at about €84.80 a barrel on 4 December, roughly 4% lower over the week, as weak US jobs data and rising US crude stocks outweighed Iran's claim of mine hits on three tankers near Hormuz. Euro area inflation eased to 3.7% in November (Eurostat flash). The OECD's Economic Outlook of 4 December raised its world growth forecast but warned that the buffers against the energy shock are wearing thin."
+   "gl": "Brent last settled at about €84.80 a barrel on 4 December, roughly 4% lower over the week, before the weekend tanker attacks, so Monday's open could react. Euro area inflation eased to 3.7% in November (Eurostat flash). The OECD's Economic Outlook of 4 December raised its world growth forecast but warned that the buffers against the energy shock are wearing thin."
   },
   "nl": {
-   "econ": "De inflatie zakte in november naar 5,09%, na 5,26% in oktober; energie is nog 33,7% duurder dan een jaar geleden, terwijl de kerninflatie daalde naar 2,47% (Statbel). De gezondheidsindex lag 4,7% hoger dan een jaar eerder. Het NBB-ondernemersvertrouwen viel in november naar -14,7, het laagste in 18 maanden, en de Commissie ziet 0,7% groei dit jaar.",
+   "econ": "De inflatie zakte in november naar 5,09%, na 5,26% in oktober; energie is nog 33,7% duurder dan een jaar geleden, terwijl de kerninflatie daalde naar 2,47% (Statbel). Het NBB-ondernemersvertrouwen viel in november naar -14,7, het laagste in 18 maanden, en volgens de NBB Business Echo van 4 december remmen bedrijven aanwervingen af, stellen ze investeringen uit en staan hun marges tot begin 2027 onder druk. De Commissie ziet 0,7% groei dit jaar.",
    "labour": "Vijf paritaire comités, onder meer staal, petroleum, textiel en drukkerijen, indexeerden de lonen op 1 december met 2%, en in januari volgen ongeveer een miljoen werknemers. Een indexhervorming in de begrotingsgesprekken kan de loonkosten voor 2027 nog wijzigen. In oktober waren er 1.130 faillissementen (Statbel).",
-   "geo": "UKMTO meldde op 5 december dat een projectiel een tanker trof 18 zeemijl ten oosten van Fujairah, na een andere tanker daar op 4 december; op 4 december stortte een Amerikaanse F-16 neer bij Hormuz en de piloot werd gered. De Iraanse Revolutionaire Garde dreigt de olie-export uit de regio stil te leggen tot de VS de zeeblokkade opheffen, terwijl Pakistan aanbiedt gesprekken te organiseren. De cyberaanval op Intersolve legt nog cadeaukaarten bij HEMA en Bol plat.",
+   "geo": "India bevestigde dat zijn tanker Desh Viraat op 5 december op de rede van Fujairah door een onbekend projectiel werd getroffen; de 33 bemanningsleden zijn ongedeerd. Laat die avond beweerde de Iraanse Revolutionaire Garde dat vijf tankers op een 'ongeoorloofde' route bij Hormuz in brand vlogen, wat geen enkele maritieme instantie heeft bevestigd. De contacten tussen de VS en Iran via Qatar en Oman leveren nog niets op. De cyberaanval op Intersolve blokkeert nog cadeaukaarten bij HEMA en Bol.",
    "politics": "Na de mislukte vergadering van 3 december riep De Wever een conclaaf 'tot het einde' samen, dat maandag 7 december om 14 uur start (VRT). Vooruit stelt een beschermde index en hogere belastingen op miljonairs als voorwaarden (Business AM), en De Wever waarschuwde dat zonder akkoord tegen 1 januari de regering valt. Verdere besparingen in de gezondheidszorg blijven ook een struikelblok.",
    "fiscal": "Het rapport van het Monitoringcomité van 2 december raamt de extra besparingen tegen 2029 op 8,4 miljard euro, tegenover 7,7 miljard in juli, en het federale tekort zonder nieuw beleid op 5,4% van het bbp aan het einde van de legislatuur. Volgens MR ligt 7 à 8 miljard van de inspanning van 10 miljard bijna vast, zodat er een kloof van 1 à 2 miljard overblijft (L'Avenir). De Commissie ziet het tekort dit jaar op 5,2% van het bbp.",
    "social": "De stakingsaanzegging bij Skeyes loopt van 9 december tot 9 januari; de vakbonden zeggen de kerstperiode te willen ontzien, en op 2 december startte een verzoeningsprocedure. De social profit houdt op 10 december een nationale betoging in Brussel. In oktober waren er 1.130 faillissementen (Statbel).",
    "fr": "De ministerraad gaf op 2 december toestemming voor artikel 49.3 voor de begroting 2027, maar Lecornu heeft het nog niet ingezet. De Senaat stemt op 9 december over de staatsbegroting en de socialezekerheidsbegroting keert vanaf 8 december terug naar de Assemblée; Lecornu wil beide voor Kerstmis goedgekeurd zien met een tekort van 5% van het bbp. Een motie van wantrouwen na 49.3 blijft een risico.",
-   "gl": "Brent sloot op 4 december op ongeveer 84,80 euro per vat, zo'n 4% lager over de week, omdat zwakke Amerikaanse banencijfers en hogere Amerikaanse ruwe-olievoorraden zwaarder wogen dan Irans claim dat drie tankers op mijnen liepen bij Hormuz. De inflatie in de eurozone daalde in november naar 3,7% (Eurostat-raming). De OESO trok in haar Economic Outlook van 4 december de groeiraming voor de wereld op, maar waarschuwt dat de buffers tegen de energieschok slinken."
+   "gl": "Brent sloot op 4 december voor het laatst op ongeveer 84,80 euro per vat, zo'n 4% lager over de week, vóór de tankeraanvallen van het weekend, zodat de opening maandag kan reageren. De inflatie in de eurozone zakte in november naar 3,7% (snelle raming Eurostat). De OESO trok in haar Economic Outlook van 4 december de wereldgroei op, maar waarschuwt dat de buffers tegen de energieschok slinken."
   },
   "fr": {
-   "econ": "L'inflation a reculé à 5,09 % en novembre, après 5,26 % en octobre ; l'énergie reste 33,7 % plus chère qu'il y a un an, tandis que l'inflation sous-jacente est tombée à 2,47 % (Statbel). L'indice santé a progressé de 4,7 % sur un an. La confiance des chefs d'entreprise BNB est tombée à -14,7 en novembre, au plus bas depuis 18 mois, et la Commission voit 0,7 % de croissance cette année.",
+   "econ": "L'inflation a reculé à 5,09 % en novembre, après 5,26 % en octobre ; l'énergie reste 33,7 % plus chère qu'il y a un an, tandis que l'inflation sous-jacente est tombée à 2,47 % (Statbel). La confiance des chefs d'entreprise (BNB) est tombée à -14,7 en novembre, au plus bas depuis 18 mois, et selon le Business Echo de la BNB du 4 décembre, les entreprises freinent leurs embauches, reportent leurs investissements et voient leurs marges sous pression jusqu'au début 2027. La Commission voit une croissance de 0,7 % cette année.",
    "labour": "Cinq commissions paritaires, dont la sidérurgie, le pétrole, le textile et l'imprimerie, ont indexé les salaires de 2 % au 1er décembre, et environ un million de salariés suivent en janvier. Une réforme de l'index discutée dans le budget pourrait encore modifier les coûts salariaux 2027. On a compté 1 130 faillites en octobre (Statbel).",
-   "geo": "L'UKMTO a signalé le 5 décembre un projectile ayant touché un pétrolier à 18 milles nautiques à l'est de Fujaïrah, après un autre pétrolier touché le 4 décembre ; un F-16 américain s'est abîmé près d'Ormuz le 4 décembre et son pilote a été secouru. Les Gardiens de la révolution menacent de stopper les exportations pétrolières de la région tant que les États-Unis maintiennent leur blocus naval, tandis que le Pakistan propose d'accueillir des pourparlers. La cyberattaque contre Intersolve bloque toujours les cartes-cadeaux chez HEMA et Bol.",
+   "geo": "L'Inde a confirmé que son pétrolier Desh Viraat a été touché par un projectile inconnu en rade de Fujaïrah le 5 décembre ; les 33 membres d'équipage sont sains et saufs. Tard dans la soirée, les Gardiens de la révolution ont affirmé que cinq pétroliers empruntant une route « non autorisée » avaient pris feu près d'Ormuz, ce qu'aucune autorité maritime n'a confirmé. Les contacts entre les États-Unis et l'Iran via le Qatar et Oman n'aboutissent toujours pas. La cyberattaque contre Intersolve bloque toujours les cartes-cadeaux chez HEMA et Bol.",
    "politics": "Après l'échec de la réunion du 3 décembre, De Wever a convoqué un conclave 'jusqu'au finish', qui débute lundi 7 décembre à 14 h (VRT). Vooruit pose comme conditions une indexation protégée et une taxation accrue des millionnaires (Business AM), et De Wever a prévenu que sans accord au 1er janvier, le gouvernement tombe. De nouvelles économies dans les soins de santé restent aussi un point de blocage.",
    "fiscal": "Le rapport du Comité de monitoring du 2 décembre chiffre à 8,4 milliards les économies supplémentaires nécessaires d'ici 2029, contre 7,7 milliards en juillet, et voit le déficit fédéral à 5,4 % du PIB en fin de législature à politique inchangée. Selon le MR, 7 à 8 milliards de l'effort de 10 milliards sont presque acquis, laissant un écart de 1 à 2 milliards (L'Avenir). La Commission voit le déficit à 5,2 % du PIB cette année.",
    "social": "Le préavis chez skeyes couvre la période du 9 décembre au 9 janvier ; les syndicats disent vouloir épargner la période de Noël, et une conciliation a démarré le 2 décembre. Le non-marchand tient une manifestation nationale à Bruxelles le 10 décembre. On comptait 1 130 faillites en octobre (Statbel).",
    "fr": "Le Conseil des ministres a autorisé le 2 décembre le recours au 49.3 pour le budget 2027, mais Sébastien Lecornu ne l'a pas encore engagé. Le Sénat vote le budget de l'État le 9 décembre et le PLFSS revient à l'Assemblée à partir du 8 décembre ; le Premier ministre veut les deux textes adoptés avant Noël avec un déficit à 5 % du PIB. Une motion de censure après un 49.3 reste un risque.",
-   "gl": "Le Brent a clôturé le 4 décembre à environ 84,80 euros le baril, en recul d'environ 4 % sur la semaine, des chiffres de l'emploi américain faibles et la hausse des stocks de brut américains l'emportant sur l'annonce iranienne de trois pétroliers touchés par des mines près d'Ormuz. L'inflation de la zone euro est retombée à 3,7 % en novembre (estimation rapide d'Eurostat). L'OCDE a relevé sa prévision de croissance mondiale dans ses Perspectives économiques du 4 décembre, mais avertit que les amortisseurs face au choc énergétique s'usent."
+   "gl": "Le Brent a clôturé pour la dernière fois le 4 décembre à environ 84,80 euros le baril, en baisse d'environ 4 % sur la semaine, avant les attaques de pétroliers du week-end : l'ouverture de lundi pourrait réagir. L'inflation de la zone euro a reculé à 3,7 % en novembre (estimation rapide d'Eurostat). L'OCDE a relevé sa prévision de croissance mondiale dans ses Perspectives économiques du 4 décembre, tout en avertissant que les amortisseurs face au choc énergétique s'amenuisent."
   }
  },
  "sources": [
@@ -486,6 +486,10 @@
   {
    "t": "NBB: business barometer November 2026 (24 Nov 2026)",
    "u": "https://www.nbb.be/fr/statistiques/themes/economie-belge/entreprises-et-conjoncture/confiance-des-chefs-dentreprise"
+  },
+  {
+   "t": "NBB: Business Echo December 2026, firms report weakening momentum and rising cost pressures (4 Dec 2026)",
+   "u": "https://www.marketscreener.com/news/banque-nationale-de-belgique-firms-report-weakening-momentum-and-rising-cost-pressures-in-q4-2026-ce7851d2d88ff02d"
   },
   {
    "t": "European Commission: Autumn 2026 economic forecast for Belgium (17 Nov 2026)",
@@ -512,29 +516,11 @@
    "u": "https://www.lalibre.be/dernieres-depeches/2026/12/02/budget-federal-le-comite-de-monitoring-plus-pessimiste-mais-lobjectif-devrait-rester-a-10-milliards-PT3GM6OONVEBHJTQSTAGYEB27Q/"
   },
   {
-   "t": "EnergyNow: oil prices fall Friday as US job losses and rising inventories fuel oversupply concerns, Brent about €84.80 (4 Dec 2026)",
-   "u": "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
-  },
-  {
-   "t": "Iran International liveblog: tanker hit east of Fujairah, US F-16 down near Hormuz (5 Dec 2026)",
-   "u": "https://www.iranintl.com/en/liveblog/202612052272"
+   "t": "Trend: IRGC says five oil tankers hit mines in Strait of Hormuz (6 Dec 2026)",
+   "u": "https://www.trend.az/world/4254504.html"
   }
  ],
  "local": [
-  {
-   "rg": "vl",
-   "lv": 1,
-   "sec": [
-    "transport",
-    "build",
-    "retail"
-   ],
-   "x": {
-    "en": "Antwerp: night works on the Ring towards Ghent/Brussels until 6 December, full closure Sunday 01:00-04:00; night deliveries could need extra time.",
-    "nl": "Antwerpen: nachtwerken op de Ring richting Gent/Brussel tot 6 december, volledige afsluiting zondag 01-04 uur; nachtleveringen zouden extra tijd kunnen vragen.",
-    "fr": "Anvers : travaux de nuit sur le Ring vers Gand/Bruxelles jusqu'au 6 décembre, fermeture complète dimanche de 1 h à 4 h ; les livraisons de nuit pourraient prendre plus de temps."
-   }
-  },
   {
    "rg": "bru",
    "lv": 1,
