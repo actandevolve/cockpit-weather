@@ -1,32 +1,32 @@
 {
  "v": 5,
- "asof": "2026-12-09T11:38:00Z",
+ "asof": "2026-12-10T05:45:00Z",
  "region": "BE",
  "headline": {
-  "en": "Storm warning on politics: the budget conclave enters a third day this afternoon without a deal, while Coface warns that insolvencies are near a ten-year peak and business loans grow dearer.",
-  "nl": "Stormwaarschuwing voor de politiek: het begrotingsconclaaf gaat vanmiddag een derde dag in zonder akkoord, terwijl Coface waarschuwt dat de insolventies bijna op een tienjarig hoogtepunt staan en bedrijfskredieten duurder worden.",
-  "fr": "Alerte tempête sur la politique : le conclave budgétaire entame cet après-midi une troisième journée sans accord, tandis que Coface avertit que les défaillances frôlent un pic de dix ans et que les crédits aux entreprises renchérissent."
+  "en": "Storm warning on politics: the budget conclave broke up at 2 a.m. after ten hours without a deal and resumes on Friday, while a new US rate hike and Gulf attacks keep financing and energy risk high.",
+  "nl": "Stormwaarschuwing voor de politiek: het begrotingsconclaaf brak om 2 uur 's nachts na tien uur zonder akkoord op en herneemt vrijdag, terwijl een nieuwe Amerikaanse renteverhoging en aanvallen in de Golf het financierings- en energierisico hoog houden.",
+  "fr": "Alerte tempête sur la politique : le conclave budgétaire s'est séparé à 2 heures du matin après dix heures sans accord et reprend vendredi, tandis qu'une nouvelle hausse des taux américains et des attaques dans le Golfe maintiennent un risque élevé sur le financement et l'énergie."
  },
  "climate": {
   "geo": {
    "lv": 2,
    "be": {
-    "en": "A Houthi drone halted a Saudi gas facility in Khamis Mushait on 8 December, a blast was heard in Riyadh on 9 December and the US added sanctions on an Iranian oil shipping network, keeping energy and shipping risk high; cyber risk stays on the radar for Belgian firms.",
-    "nl": "Een Houthi-drone legde op 8 december een Saudische gasinstallatie in Khamis Mushait stil, op 9 december werd een explosie gehoord in Riyad en de VS legden nieuwe sancties op aan een scheepvaartnetwerk voor Iraanse olie, wat het energie- en scheepvaartrisico hoog houdt; ook het cyberrisico blijft een aandachtspunt voor Belgische bedrijven.",
-    "fr": "Un drone houthi a mis à l'arrêt le 8 décembre une installation gazière saoudienne à Khamis Mushait, une explosion a été entendue à Riyad le 9 décembre et les États-Unis ont sanctionné un réseau maritime de pétrole iranien, ce qui maintient un risque élevé sur l'énergie et le transport maritime ; le risque cyber reste à surveiller pour les entreprises belges."
+    "en": "A Houthi projectile hit a tower in central Riyadh on 9 December, injuring 13, Iran reported another tanker on fire after a mine in the Strait of Hormuz and the US vowed to keep up sanctions on Iranian oil; energy, shipping and cyber risk stay high for Belgian firms.",
+    "nl": "Een Houthi-projectiel trof op 9 december een toren in het centrum van Riyad, met 13 gewonden, Iran meldde opnieuw een tanker in brand na een mijn in de Straat van Hormuz en de VS beloofden de sancties op Iraanse olie aan te houden; het energie-, scheepvaart- en cyberrisico blijft hoog voor Belgische bedrijven.",
+    "fr": "Un projectile houthi a frappé le 9 décembre une tour du centre de Riyad, faisant 13 blessés, l'Iran a signalé un nouveau pétrolier en feu après une mine dans le détroit d'Ormuz et les États-Unis ont promis de maintenir les sanctions sur le pétrole iranien ; le risque énergétique, maritime et cyber reste élevé pour les entreprises belges."
    },
    "gl": {
-    "en": "Brent closed near €83.85 a barrel on 8 December and slipped to about €83.70 on Wednesday morning as US stocks rose more than expected; markets expect a 25-basis-point US rate hike tonight.",
-    "nl": "Brent sloot op 8 december rond 83,85 euro per vat en zakte woensdagochtend licht naar ongeveer 83,70 euro, omdat de Amerikaanse voorraden sterker stegen dan verwacht; de markten rekenen vanavond op een Amerikaanse renteverhoging van 25 basispunten.",
-    "fr": "Le Brent a clôturé vers 83,85 euros le baril le 8 décembre et a légèrement reculé à environ 83,70 euros mercredi matin, les stocks américains ayant davantage augmenté que prévu ; les marchés attendent ce soir une hausse de 25 points de base des taux américains."
+    "en": "The US Federal Reserve raised rates by 25 basis points on 9 December and hinted at more; a stronger US currency and rising US stocks pushed Brent down to about €82.30 a barrel on Thursday morning.",
+    "nl": "De Amerikaanse Federal Reserve verhoogde op 9 december de rente met 25 basispunten en liet verdere stappen doorschemeren; de sterkere Amerikaanse munt en stijgende Amerikaanse voorraden duwden Brent donderdagochtend naar ongeveer 82,30 euro per vat.",
+    "fr": "La Réserve fédérale américaine a relevé ses taux de 25 points de base le 9 décembre et laissé entrevoir d'autres hausses ; la vigueur du billet vert et la hausse des stocks américains ont ramené le Brent vers 82,30 euros le baril jeudi matin."
    }
   },
   "social": {
    "lv": 2,
    "be": {
-    "en": "The Skeyes strike notice applies from today, 9 December, until 9 January, with no strike day fixed; the social-profit sector holds a national demonstration in Brussels tomorrow, 10 December. Bankruptcies stood at 1,130 in October (Statbel).",
-    "nl": "De stakingsaanzegging bij Skeyes geldt vanaf vandaag, 9 december, tot 9 januari, zonder vastgelegde stakingsdag; de social profit houdt morgen, 10 december, een nationale betoging in Brussel. In oktober waren er 1.130 faillissementen (Statbel).",
-    "fr": "Le préavis de grève chez skeyes s'applique dès aujourd'hui, 9 décembre, jusqu'au 9 janvier, sans date de grève fixée ; le non-marchand tient demain, 10 décembre, une manifestation nationale à Bruxelles. On comptait 1 130 faillites en octobre (Statbel)."
+    "en": "The joint union front filed a national strike notice for today, 10 December, as the non-profit sector demonstrates in Brussels; some hospitals run reduced services, and the Skeyes notice runs until 9 January. Bankruptcies stood at 1,130 in October (Statbel).",
+    "nl": "Het gemeenschappelijk vakbondsfront diende een nationale stakingsaanzegging in voor vandaag, 10 december, nu de non-profit in Brussel betoogt; sommige ziekenhuizen werken met beperkte diensten en de aanzegging bij Skeyes loopt tot 9 januari. In oktober waren er 1.130 faillissementen (Statbel).",
+    "fr": "Le front commun syndical a déposé un préavis de grève nationale pour aujourd'hui, 10 décembre, jour de la manifestation du non-marchand à Bruxelles ; certains hôpitaux tournent au ralenti et le préavis chez skeyes court jusqu'au 9 janvier. On comptait 1 130 faillites en octobre (Statbel)."
    }
   },
   "econ": {
@@ -37,23 +37,23 @@
     "fr": "L'inflation a reculé à 5,09 % en novembre (Statbel), mais le Bureau fédéral du Plan prévoit 5,6 % en décembre, 4,0 % en 2027 et un dépassement de l'indice-pivot ce mois-ci ; le baromètre de conjoncture de la BNB est tombé à -14,7, au plus bas depuis 18 mois."
    },
    "gl": {
-    "en": "Euro area inflation eased to 3.7% in November from 4.0% in October (Eurostat flash, 1 December); the ECB kept its deposit rate at 2.50% on 29 October, while the US Federal Reserve is expected to raise rates again tonight.",
-    "nl": "De inflatie in de eurozone zakte in november naar 3,7%, na 4,0% in oktober (snelle raming Eurostat, 1 december); de ECB hield haar depositorente op 29 oktober op 2,50%, terwijl de Amerikaanse Federal Reserve vanavond naar verwachting de rente opnieuw verhoogt.",
-    "fr": "L'inflation de la zone euro a reculé à 3,7 % en novembre, après 4,0 % en octobre (estimation rapide d'Eurostat, 1er décembre) ; la BCE a maintenu son taux de dépôt à 2,50 % le 29 octobre, tandis que la Réserve fédérale américaine devrait relever à nouveau ses taux ce soir."
+    "en": "Euro area inflation eased to 3.7% in November (Eurostat flash, 1 December); the ECB deposit rate stands at 2.50% ahead of its 17 December meeting, while the US Federal Reserve raised rates again on 9 December.",
+    "nl": "De inflatie in de eurozone zakte in november naar 3,7% (snelle raming Eurostat, 1 december); de depositorente van de ECB staat op 2,50% voor haar vergadering van 17 december, terwijl de Amerikaanse Federal Reserve op 9 december de rente opnieuw verhoogde.",
+    "fr": "L'inflation de la zone euro a reculé à 3,7 % en novembre (estimation rapide d'Eurostat, 1er décembre) ; le taux de dépôt de la BCE est à 2,50 % avant sa réunion du 17 décembre, tandis que la Réserve fédérale américaine a relevé ses taux le 9 décembre."
    }
   },
   "fiscal": {
    "lv": 2,
    "be": {
-    "en": "The budget conclave on a €10 billion effort by 2029 resumes this afternoon for a third day after pausing on Tuesday evening without a deal; the Monitoring Committee sees €8.4 billion of extra savings needed by 2029 and the Commission a deficit of 5.2% of GDP this year.",
-    "nl": "Het begrotingsconclaaf over een inspanning van 10 miljard euro tegen 2029 herneemt vanmiddag voor een derde dag, nadat het dinsdagavond zonder akkoord werd geschorst; het Monitoringcomité ziet 8,4 miljard extra besparingen nodig tegen 2029, de Commissie een tekort van 5,2% van het bbp dit jaar.",
-    "fr": "Le conclave budgétaire sur un effort de 10 milliards d'euros d'ici 2029 reprend cet après-midi pour une troisième journée, après une suspension mardi soir sans accord ; le Comité de monitoring estime à 8,4 milliards les économies supplémentaires nécessaires d'ici 2029 et la Commission voit un déficit de 5,2 % du PIB cette année."
+    "en": "After about ten hours of talks the conclave on a €10 billion effort by 2029 ended at 2 a.m. today without a deal and resumes on Friday; the Monitoring Committee sees €8.4 billion of extra savings needed by 2029 and the Commission a deficit of 5.2% of GDP this year.",
+    "nl": "Na zowat tien uur onderhandelen eindigde het conclaaf over een inspanning van 10 miljard euro tegen 2029 vannacht om 2 uur zonder akkoord en herneemt het vrijdag; het Monitoringcomité ziet 8,4 miljard extra besparingen nodig tegen 2029, de Commissie een tekort van 5,2% van het bbp dit jaar.",
+    "fr": "Après une dizaine d'heures de discussions, le conclave sur un effort de 10 milliards d'euros d'ici 2029 s'est achevé cette nuit à 2 heures sans accord et reprend vendredi ; le Comité de monitoring estime à 8,4 milliards les économies supplémentaires nécessaires d'ici 2029 et la Commission voit un déficit de 5,2 % du PIB cette année."
    }
   },
   "fr": {
-   "en": "France's Senate adopted its version of the 2027 state budget overnight, at a deficit of 5.1% of GDP by the government's count; the joint committee is expected to fail and a 49.3 is likely from Friday.",
-   "nl": "De Franse Senaat keurde vannacht zijn versie van de staatsbegroting 2027 goed, met een tekort van 5,1% van het bbp volgens de regering; de gemengde commissie zal naar verwachting mislukken en een 49.3 is waarschijnlijk vanaf vrijdag.",
-   "fr": "Le Sénat a adopté cette nuit sa version du budget 2027 de l'État, avec un déficit de 5,1 % du PIB selon le chiffrage du gouvernement ; la CMP devrait échouer et un 49.3 est probable dès vendredi."
+   "en": "France's Senate adopted the 2027 budget on 9 December, the joint committee failed the same evening and the government is expected to use 49.3 again on Friday; the RN says it will not back the left's censure motions.",
+   "nl": "De Franse Senaat keurde op 9 december de begroting 2027 goed, de gemengde commissie mislukte dezelfde avond en de regering zou vrijdag opnieuw 49.3 inzetten; het RN zegt de motie van wantrouwen van links niet te steunen.",
+   "fr": "Le Sénat a adopté le budget 2027 le 9 décembre, la CMP a échoué le soir même et le gouvernement devrait recourir à nouveau au 49.3 vendredi ; le RN annonce qu'il ne votera pas les motions de censure de la gauche."
   }
  },
  "themes": {
@@ -129,14 +129,14 @@
     "other": 0
    },
    "brief": {
-    "en": "Houthi drone halts a Saudi gas site, blast heard in Riyadh; Brent near €83.70 a barrel.",
-    "nl": "Houthi-drone legt Saudische gassite stil, explosie gehoord in Riyad; Brent rond 83,70 euro per vat.",
-    "fr": "Un drone houthi met à l'arrêt un site gazier saoudien, explosion entendue à Riyad ; Brent vers 83,70 euros le baril."
+    "en": "Houthi strike injures 13 in Riyadh, new tanker fire near Hormuz; Brent about €82.30 a barrel.",
+    "nl": "Houthi-aanval maakt 13 gewonden in Riyad, nieuwe tankerbrand bij Hormuz; Brent rond 82,30 euro per vat.",
+    "fr": "Frappe houthie à Riyad, 13 blessés, nouveau pétrolier en feu près d'Ormuz ; Brent vers 82,30 euros le baril."
    },
    "thr": {
-    "en": "Fuel and freight costs could rise again with every new attack in the Gulf, and an outage at a single payment or IT provider can halt sales overnight, as the Intersolve attack shows.",
-    "nl": "Brandstof- en vrachtkosten zouden bij elke nieuwe aanval in de Golf opnieuw kunnen stijgen, en een storing bij één betaal- of IT-leverancier kan de verkoop van de ene dag op de andere stilleggen, zoals de aanval op Intersolve toont.",
-    "fr": "Les coûts du carburant et du fret pourraient remonter à chaque nouvelle attaque dans le Golfe, et une panne chez un seul prestataire de paiement ou informatique peut stopper les ventes du jour au lendemain, comme le montre l'attaque contre Intersolve."
+    "en": "Fuel and freight costs could jump again with every new attack in the Gulf, and an outage at a single payment or IT provider can halt sales overnight, as the Intersolve attack showed.",
+    "nl": "Brandstof- en vrachtkosten zouden bij elke nieuwe aanval in de Golf opnieuw kunnen stijgen, en een storing bij één betaal- of IT-leverancier kan de verkoop van de ene dag op de andere stilleggen, zoals de aanval op Intersolve toonde.",
+    "fr": "Les coûts du carburant et du fret pourraient remonter à chaque nouvelle attaque dans le Golfe, et une panne chez un seul prestataire de paiement ou informatique peut stopper les ventes du jour au lendemain, comme l'a montré l'attaque contre Intersolve."
    },
    "opp": {
     "en": "Demand for energy savings and secure digital services could grow as companies seek to reduce their exposure.",
@@ -158,9 +158,9 @@
     "other": 0
    },
    "brief": {
-    "en": "Conclave resumes this afternoon for a third day, still without a deal; deadline 1 January.",
-    "nl": "Conclaaf herneemt vanmiddag voor een derde dag, nog zonder akkoord; deadline 1 januari.",
-    "fr": "Le conclave reprend cet après-midi pour une troisième journée, toujours sans accord ; échéance au 1er janvier."
+    "en": "Ten-hour conclave ends at 2 a.m. without a deal; talks resume Friday, deadline 1 January.",
+    "nl": "Conclaaf van tien uur eindigt om 2 uur zonder akkoord; vrijdag verder, deadline 1 januari.",
+    "fr": "Conclave de dix heures terminé à 2 h sans accord ; reprise vendredi, échéance au 1er janvier."
    },
    "thr": {
     "en": "If the conclave fails, the government could fall and provisional twelfths could freeze public orders and leave 2027 tax rules open for months.",
@@ -187,9 +187,9 @@
     "other": 0
    },
    "brief": {
-    "en": "No deal yet on a €10 billion effort; Monitoring Committee sees €8.4 billion extra needed by 2029.",
-    "nl": "Nog geen akkoord over 10 miljard inspanning; Monitoringcomité ziet 8,4 miljard extra nodig tegen 2029.",
-    "fr": "Pas encore d'accord sur un effort de 10 milliards ; le Comité de monitoring voit 8,4 milliards de plus d'ici 2029."
+    "en": "New PM proposal, still no deal on a €10 billion effort; €8.4 billion extra needed by 2029.",
+    "nl": "Nieuw voorstel van de premier op tafel, maar geen akkoord over 10 miljard; 8,4 miljard extra nodig tegen 2029.",
+    "fr": "Nouvelle proposition du Premier sur la table, pas d'accord sur 10 milliards ; 8,4 milliards de plus d'ici 2029."
    },
    "thr": {
     "en": "Indexation, VAT and the millionaires' contribution for 2027 remain unsettled, so wage costs and owners' taxes could still change at short notice.",
@@ -207,23 +207,23 @@
    "sec": {
     "build": 0,
     "transport": -1,
-    "retail": -1,
-    "hospitality": -1,
+    "retail": 0,
+    "hospitality": 0,
     "prof": 0,
-    "industry": -1,
+    "industry": 0,
     "health": -1,
     "tech": 0,
     "other": 0
    },
    "brief": {
-    "en": "Skeyes strike notice in force from today to 9 January, no day fixed; social-profit demonstration tomorrow.",
-    "nl": "Stakingsaanzegging Skeyes geldt vanaf vandaag tot 9 januari, geen dag vastgelegd; social-profitbetoging morgen.",
-    "fr": "Préavis skeyes en vigueur dès aujourd'hui jusqu'au 9 janvier, sans date ; manifestation du non-marchand demain."
+    "en": "National strike notice in the non-profit sector today; Skeyes air-traffic notice runs until 9 January.",
+    "nl": "Nationale stakingsaanzegging in de non-profit vandaag; aanzegging bij Skeyes loopt tot 9 januari.",
+    "fr": "Préavis de grève nationale dans le non-marchand aujourd'hui ; préavis skeyes jusqu'au 9 janvier."
    },
    "thr": {
-    "en": "Air-traffic strikes could again halt flights and air freight in December, while further union actions may disrupt appointments and deliveries.",
-    "nl": "Stakingen bij de luchtverkeersleiding zouden in december opnieuw vluchten en luchtvracht kunnen stilleggen, terwijl verdere vakbondsacties afspraken en leveringen kunnen verstoren.",
-    "fr": "Des grèves du contrôle aérien pourraient à nouveau bloquer vols et fret aérien en décembre, tandis que d'autres actions syndicales risquent de perturber rendez-vous et livraisons."
+    "en": "Reduced hospital and care services today and possible air-traffic strikes before 9 January could delay appointments, flights and air freight.",
+    "nl": "Beperkte diensten in ziekenhuizen en zorg vandaag en mogelijke stakingen bij de luchtverkeersleiding voor 9 januari zouden afspraken, vluchten en luchtvracht kunnen vertragen.",
+    "fr": "Des services réduits dans les hôpitaux et les soins aujourd'hui et d'éventuelles grèves du contrôle aérien avant le 9 janvier pourraient retarder rendez-vous, vols et fret aérien."
    },
    "opp": {
     "en": "A company with travel, remote-work and delivery alternatives ready for December could keep serving clients while others cancel.",
@@ -245,9 +245,9 @@
     "other": 0
    },
    "brief": {
-    "en": "Senate adopts its 2027 budget at a 5.1% deficit; joint committee likely to fail, 49.3 expected.",
-    "nl": "Senaat keurt zijn begroting 2027 goed met 5,1% tekort; gemengde commissie faalt wellicht, 49.3 verwacht.",
-    "fr": "Le Sénat adopte son budget 2027 à 5,1 % de déficit ; CMP sans doute en échec, 49.3 attendu."
+    "en": "Senate adopts 2027 budget, joint committee fails; new 49.3 expected on Friday, RN won't back censure.",
+    "nl": "Senaat keurt begroting 2027 goed, gemengde commissie faalt; vrijdag nieuwe 49.3, RN steunt geen wantrouwen.",
+    "fr": "Le Sénat adopte le budget 2027, la CMP échoue ; nouveau 49.3 attendu vendredi, le RN ne censurera pas."
    },
    "thr": {
     "en": "A forced budget and weaker growth could make French clients delay orders and pay more slowly.",
@@ -282,9 +282,9 @@
    "s": -1,
    "fn": "fleet",
    "ch": {
-    "en": "Statbel counted a record 633 bankruptcies in transport and storage from January to September (Logistiek.be); Brent climbed back to about €83.40 a barrel on 9 December and the Skeyes strike notice applies from today until 9 January.",
-    "nl": "Statbel telde van januari tot september een recordaantal van 633 faillissementen in vervoer en opslag (Logistiek.be); Brent klom op 9 december terug naar ongeveer 83,40 euro per vat en de stakingsaanzegging bij Skeyes geldt vanaf vandaag tot 9 januari.",
-    "fr": "Statbel a recensé un record de 633 faillites dans le transport et l'entreposage de janvier à septembre (Logistiek.be) ; le Brent est remonté vers 83,40 euros le baril le 9 décembre et le préavis de grève chez skeyes s'applique dès aujourd'hui jusqu'au 9 janvier."
+    "en": "Statbel counted a record 633 bankruptcies in transport and storage from January to September (Logistiek.be); Gulf attacks keep fuel prices volatile, with Brent near €82.30 a barrel on 10 December, and the Skeyes strike notice runs until 9 January.",
+    "nl": "Statbel telde van januari tot september een recordaantal van 633 faillissementen in vervoer en opslag (Logistiek.be); aanvallen in de Golf houden de brandstofprijzen volatiel, met Brent rond 82,30 euro per vat op 10 december, en de stakingsaanzegging bij Skeyes loopt tot 9 januari.",
+    "fr": "Statbel a recensé un record de 633 faillites dans le transport et l'entreposage de janvier à septembre (Logistiek.be) ; les attaques dans le Golfe maintiennent la volatilité du carburant, avec un Brent vers 82,30 euros le baril le 10 décembre, et le préavis de grève chez skeyes court jusqu'au 9 janvier."
    },
    "op": {
     "en": "A clear fuel and index clause in rates, backed by route data, could turn cost increases into a fair, accepted price.",
@@ -357,9 +357,9 @@
    "s": -1,
    "fn": "fin",
    "ch": {
-    "en": "Vooruit says the €700 million index gap must not be found again in the health budget as the conclave resumes; the social-profit sector demonstrates nationally in Brussels tomorrow, 10 December.",
-    "nl": "Vooruit zegt dat de kloof van 700 miljoen op de index niet opnieuw in het zorgbudget mag worden gezocht nu het conclaaf herneemt; de social profit betoogt morgen, 10 december, nationaal in Brussel.",
-    "fr": "Vooruit affirme que l'écart de 700 millions sur l'index ne doit pas encore être trouvé dans le budget des soins alors que le conclave reprend ; le non-marchand manifeste demain, 10 décembre, à Bruxelles."
+    "en": "The non-profit sector strikes and demonstrates nationally today, 10 December, for more staff and investment, with some hospitals at reduced capacity, while Vooruit says the €700 million index gap must not be found in the health budget.",
+    "nl": "De non-profit staakt en betoogt vandaag, 10 december, nationaal voor meer personeel en investeringen, met sommige ziekenhuizen op beperkte capaciteit, terwijl Vooruit zegt dat de kloof van 700 miljoen op de index niet in het zorgbudget mag worden gezocht.",
+    "fr": "Le non-marchand fait grève et manifeste aujourd'hui, 10 décembre, au niveau national pour plus de personnel et d'investissements, certains hôpitaux tournant au ralenti, tandis que Vooruit affirme que l'écart de 700 millions sur l'index ne doit pas être trouvé dans le budget des soins."
    },
    "op": {
     "en": "Shared administration and digital processes could free up care time and make an organisation more resilient to tight budgets.",
@@ -387,9 +387,9 @@
    "s": 0,
    "fn": "strat",
    "ch": {
-    "en": "Business confidence at an 18-month low (NBB), inflation seen at 5.6% in December (Planning Bureau), dearer business loans and a budget conclave still without a deal weigh on most companies.",
-    "nl": "Het ondernemersvertrouwen op het laagste peil in 18 maanden (NBB), een verwachte inflatie van 5,6% in december (Planbureau), duurdere bedrijfskredieten en een begrotingsconclaaf nog zonder akkoord wegen op de meeste bedrijven.",
-    "fr": "La confiance des chefs d'entreprise au plus bas depuis 18 mois (BNB), une inflation attendue à 5,6 % en décembre (Bureau du Plan), des crédits plus chers et un conclave budgétaire toujours sans accord pèsent sur la plupart des entreprises."
+    "en": "Business confidence at an 18-month low (NBB), inflation seen at 5.6% in December (Planning Bureau), dearer business loans and a budget conclave still without a deal after its third day weigh on most companies.",
+    "nl": "Het ondernemersvertrouwen op het laagste peil in 18 maanden (NBB), een verwachte inflatie van 5,6% in december (Planbureau), duurdere bedrijfskredieten en een begrotingsconclaaf dat na drie dagen nog zonder akkoord is, wegen op de meeste bedrijven.",
+    "fr": "La confiance des chefs d'entreprise au plus bas depuis 18 mois (BNB), une inflation attendue à 5,6 % en décembre (Bureau du Plan), des crédits plus chers et un conclave budgétaire toujours sans accord après trois jours pèsent sur la plupart des entreprises."
    },
    "op": {
     "en": "A company that plans in two scenarios and adjusts prices early could move first when the budget lands.",
@@ -408,14 +408,6 @@
    "u": "https://www.logistiek.be/recordaantal-faillissementen-in-belgische-vervoer-en-opslag-druk-blijft-hoog/"
   },
   {
-   "t": "Business AM: business loans in Belgium grow dearer, Febelfin and NBB figures (9 Dec 2026)",
-   "u": "https://fr.businessam.be/les-prets-aux-entreprises-en-belgique-deviennent-plus-chers-en-raison-de-la-hausse-des-taux-dinteret-et-du-durcissement-des-conditions"
-  },
-  {
-   "t": "Actu Alt Plus: strikes in Belgium in December, non-profit demonstration on 10 December (updated 4 Dec 2026)",
-   "u": "https://www.actu-alt-plus.com/idees-solutions/greve-belgique-decembre-2026-non-marchand-10-decembre/43590/"
-  },
-  {
    "t": "Econostrum: cyberattack on Intersolve blocks gift-card payments at several retailers (4 Dec 2026)",
    "u": "https://econostrum.info/belgique/cartes-cadeaux-cyberattaque-paiements/"
   },
@@ -428,12 +420,20 @@
    "u": "https://www.lalibre.be/economie/conjoncture/2026/12/09/la-crise-budgetaire-fragilise-encore-un-peu-plus-nos-entreprises-il-y-a-un-manque-de-visibilite-qui-est-nocif-pour-les-investissements-EUFC5SRC5ZHEVAHNM4UZBWKMTE/"
   },
   {
-   "t": "Terminair: Belgian unions file air traffic control strike notice from 9 December (24 Nov 2026)",
-   "u": "https://terminair.com/story/163475-belgian-unions-file-strike-notice-for-air-traffic"
-  },
-  {
    "t": "News Minimalist/Sudinfo: minister open to reversing horeca contribution measure (3 Dec 2026)",
    "u": "https://www.newsminimalist.com/articles/belgiums-hospitality-sector-sees-hope-as-minister-open-to-reversing-tax-measure-1e32c64c"
+  },
+  {
+   "t": "Vitaz: national strike notice for 10 December, reduced hospital services (7 Dec 2026)",
+   "u": "https://vitaz.be/nationale-stakingsactie-op-10-december-2026"
+  },
+  {
+   "t": "Bruzz: national demonstration and farmers' march in Brussels on 10 December, farmers again on 17 December (8 Dec 2026)",
+   "u": "https://www.bruzz.be/actua/mobiliteit/nationale-betoging-en-boerenbetoging-leggen-brussel-donderdag-plat-2026-12-08"
+  },
+  {
+   "t": "Gulf News: 13 hurt in Riyadh attack, US tightens Iran sanctions (9-10 Dec 2026)",
+   "u": "https://gulfnews.com/uae/middle-east-war-13-hurt-in-riyadh-attack-us-tightens-iran-sanctions-1.500776439"
   }
  ],
  "levels": {
@@ -450,32 +450,32 @@
   "en": {
    "econ": "Inflation eased to 5.09% in November; energy is still 33.7% dearer than a year ago (Statbel). The Federal Planning Bureau (1 December) expects 5.6% in December and 4.0% in 2027, with the pivot index exceeded this month; NBB business confidence fell to -14.7 in November. The average rate on new business loans rose to 4.18% in September (Febelfin) and 34.3% of firms found credit conditions unfavourable in October (NBB), as Coface warns insolvencies are near a ten-year peak.",
    "labour": "The Federal Planning Bureau expects the pivot index of 102.29 to be exceeded in December, so social benefits and civil servants' salaries would be indexed in March 2027; about one million private-sector employees get indexed wages in January. An index reform in the budget talks could still change 2027 wage costs. Bankruptcies stood at 1,130 in October (Statbel).",
-   "geo": "A Houthi drone struck a gas facility in Khamis Mushait, southern Saudi Arabia, on 8 December, temporarily halting operations, and a blast was heard in Riyadh on 9 December; the US also sanctioned a shipping network moving Iranian oil. This follows mine and projectile hits on tankers near Hormuz on 7 December. The Intersolve cyberattack earlier this month showed how one provider outage can block retail payments.",
-   "politics": "After talks on 7 and 8 December, the PM and the five party presidents broke off on Tuesday evening without a deal and resume this afternoon; the vice-PMs are to join later in the week. Eleven budget blocks are reviewed line by line, and some ministers hope for a deal by early next week. De Wever has set 1 January as the limit, failing which his government would end; PS leader Magnette already raises early elections in 2027.",
-   "fiscal": "The Monitoring Committee report of 2 December puts the extra savings needed by 2029 at €8.4 billion and the federal deficit at 5.4% of GDP at the end of the legislature without new measures. The conclave aims at a €10 billion effort by 2029 and a 2027 budget; without a deal, provisional twelfths apply from 1 January. A compromise proposal ahead of the 17 December EU summit could add €1.5 billion a year to Belgium's EU contribution, De Wever said.",
-   "social": "The Skeyes strike notice by ACV Transcom and VSOA covers 9 December to 9 January, with no strike day fixed yet; a national action day on 23 November halted most air traffic over Belgium. The social-profit sector holds a national demonstration in Brussels on 10 December. Bankruptcies stood at 1,130 in October (Statbel).",
-   "fr": "The French Senate adopted its version of the 2027 state budget overnight to 9 December, with a deficit of 5.1% of GDP by the government's count and nearly €3.5 billion of extra savings. The joint committee meets tonight and is expected to fail; the government is likely to use 49.3 in the Assemblée from Friday 11 December.",
-   "gl": "Brent closed near €83.85 a barrel on 8 December and eased to about €83.70 on Wednesday morning, as a larger-than-expected US stock build and the EIA's forecast of rising global inventories offset the Gulf attacks. Markets expect a 25-basis-point rate hike from the US Federal Reserve tonight, its last decision of the year. Euro area inflation eased to 3.7% in November (Eurostat flash)."
+   "geo": "A Houthi projectile struck a tower in central Riyadh early on 9 December, injuring 13, after a drone hit a Saudi gas facility on 8 December; the UAE, Qatar and Egypt condemned the attack. Iran reported another tanker on fire after hitting a mine in the Strait of Hormuz, and US Secretary of State Rubio vowed to keep economic pressure on Tehran after new sanctions on an Iranian oil shipping network. The Intersolve cyberattack earlier this month showed how one provider outage can block retail payments.",
+   "politics": "On the third day of talks, PM De Wever and the five coalition party presidents negotiated for about ten hours at the Lambermont on a new proposal from the PM and left around 2 a.m. on 10 December without a deal. Vooruit's Conner Rousseau said they were not there yet but kept trying; CD&V's Sammy Mahdi said talks resume on Friday. De Wever has set 1 January as the limit, failing which his government would end; he faces the Chamber in plenary today.",
+   "fiscal": "The Monitoring Committee report of 2 December puts the extra savings needed by 2029 at €8.4 billion and the federal deficit at 5.4% of GDP at the end of the legislature without new measures. The conclave aims at a €10 billion effort by 2029 and a 2027 budget, with indexation the most disputed point; without a deal, provisional twelfths apply from 1 January. Belgian 10-year yields rose to about 4.33% on 1 December, more than a point above Germany.",
+   "social": "The joint union front filed a national strike notice for 10 December as the non-profit sector (care, welfare, culture, hospitals) marches from Brussels-North to Brussels-South for more staff and investment; several hospitals announced reduced services. The Skeyes strike notice by ACV Transcom and VSOA covers 9 December to 9 January, with no strike day fixed yet. Bankruptcies stood at 1,130 in October (Statbel).",
+   "fr": "The French Senate adopted the 2027 finance bill on 9 December by 188 votes to 123; the government says the amended text puts the 2027 deficit at 5.1% of GDP, possibly 5.2%, against a 5% target, with growth for 2027 now seen at 0.5%. The joint committee failed that evening; a new 49.3 is expected on Friday, after the one on the social security budget on 8 December. The RN will not back the left's censure motions but threatens its own over the retirees' tax allowance.",
+   "gl": "The US Federal Reserve raised rates by 25 basis points on 9 December and hinted at further increases, lifting the US currency. Brent eased to about €82.30 a barrel on 10 December as US crude stocks rose 2.4 million barrels and a 2027 supply surplus is expected, despite the Gulf attacks. Euro area inflation eased to 3.7% in November (Eurostat flash); the ECB meets on 17 December."
   },
   "nl": {
    "econ": "De inflatie zakte in november naar 5,09%; energie is nog 33,7% duurder dan een jaar geleden (Statbel). Het Federaal Planbureau (1 december) verwacht 5,6% in december en 4,0% in 2027, met een overschrijding van de spilindex deze maand; het NBB-ondernemersvertrouwen viel in november naar -14,7. De gemiddelde rente op nieuwe bedrijfskredieten steeg in september naar 4,18% (Febelfin) en 34,3% van de bedrijven vond de kredietvoorwaarden in oktober ongunstig (NBB), terwijl Coface waarschuwt dat de insolventies bijna op een tienjarig hoogtepunt staan.",
    "labour": "Het Federaal Planbureau verwacht dat de spilindex van 102,29 in december wordt overschreden, zodat sociale uitkeringen en ambtenarenlonen in maart 2027 zouden stijgen; ongeveer een miljoen werknemers in de privésector krijgen in januari een indexering. Een indexhervorming in de begrotingsgesprekken kan de loonkosten voor 2027 nog wijzigen. In oktober waren er 1.130 faillissementen (Statbel).",
-   "geo": "Een Houthi-drone trof op 8 december een gasinstallatie in Khamis Mushait in het zuiden van Saudi-Arabië, die tijdelijk stillag, en op 9 december werd een explosie gehoord in Riyad; de VS legden ook sancties op aan een scheepvaartnetwerk voor Iraanse olie. Dat volgt op mijn- en projectieltreffers op tankers bij Hormuz op 7 december. De cyberaanval op Intersolve eerder deze maand toonde hoe de uitval van één leverancier winkelbetalingen kan blokkeren.",
-   "politics": "Na gesprekken op 7 en 8 december braken de premier en de vijf partijvoorzitters dinsdagavond af zonder akkoord; vanmiddag hernemen ze, later deze week schuiven de vicepremiers aan. Elf begrotingsblokken worden lijn per lijn overlopen en sommige ministers hopen op een akkoord begin volgende week. De Wever legt de grens op 1 januari, anders valt zijn regering; PS-voorzitter Magnette spreekt al over vervroegde verkiezingen in 2027.",
-   "fiscal": "Het rapport van het Monitoringcomité van 2 december raamt de extra besparingen tegen 2029 op 8,4 miljard euro en het federale tekort zonder nieuw beleid op 5,4% van het bbp aan het einde van de legislatuur. Het conclaaf mikt op een inspanning van 10 miljard tegen 2029 en een begroting 2027; zonder akkoord gelden vanaf 1 januari voorlopige twaalfden. Een compromisvoorstel voor de EU-top van 17 december zou de Belgische EU-bijdrage met 1,5 miljard euro per jaar kunnen verhogen, zei De Wever.",
-   "social": "De stakingsaanzegging van ACV Transcom en VSOA bij Skeyes loopt van 9 december tot 9 januari, nog zonder vastgelegde stakingsdag; een nationale actiedag op 23 november legde het meeste luchtverkeer boven België stil. De social profit houdt op 10 december een nationale betoging in Brussel. In oktober waren er 1.130 faillissementen (Statbel).",
-   "fr": "De Franse Senaat keurde in de nacht naar 9 december zijn versie van de staatsbegroting 2027 goed, met een tekort van 5,1% van het bbp volgens de regering en bijna 3,5 miljard euro extra besparingen. De gemengde commissie vergadert vanavond en zal naar verwachting mislukken; de regering zal wellicht vanaf vrijdag 11 december 49.3 inzetten in de Assemblée.",
-   "gl": "Brent sloot op 8 december rond 83,85 euro per vat en zakte woensdagochtend naar ongeveer 83,70 euro, omdat een grotere dan verwachte voorraadstijging in de VS en de EIA-prognose van stijgende wereldvoorraden de aanvallen in de Golf compenseerden. De markten verwachten vanavond een renteverhoging van 25 basispunten door de Amerikaanse Federal Reserve, haar laatste besluit van het jaar. De inflatie in de eurozone zakte in november naar 3,7% (snelle raming Eurostat)."
+   "geo": "Een Houthi-projectiel trof vroeg op 9 december een toren in het centrum van Riyad, met 13 gewonden, nadat een drone op 8 december een Saudische gasinstallatie had geraakt; de VAE, Qatar en Egypte veroordeelden de aanval. Iran meldde opnieuw een tanker in brand na een mijn in de Straat van Hormuz, en de Amerikaanse minister Rubio beloofde de economische druk op Teheran aan te houden na nieuwe sancties op een scheepvaartnetwerk voor Iraanse olie. De cyberaanval op Intersolve eerder deze maand toonde hoe de uitval van één leverancier winkelbetalingen kan blokkeren.",
+   "politics": "Op de derde onderhandelingsdag praatten premier De Wever en de vijf partijvoorzitters van de coalitie zowat tien uur in het Lambermont over een nieuw voorstel van de premier en vertrokken ze rond 2 uur op 10 december zonder akkoord. Vooruit-voorzitter Conner Rousseau zei dat men er nog niet is maar blijft proberen; cd&v-voorzitter Sammy Mahdi zei dat de gesprekken vrijdag hernemen. De Wever legt de grens op 1 januari, anders valt zijn regering; vandaag staat hij in de plenaire Kamer.",
+   "fiscal": "Het rapport van het Monitoringcomité van 2 december raamt de extra besparingen tegen 2029 op 8,4 miljard euro en het federale tekort zonder nieuw beleid op 5,4% van het bbp aan het einde van de legislatuur. Het conclaaf mikt op een inspanning van 10 miljard tegen 2029 en een begroting 2027, met de indexering als grootste twistpunt; zonder akkoord gelden vanaf 1 januari voorlopige twaalfden. De Belgische tienjarige rente steeg op 1 december naar ongeveer 4,33%, meer dan een procentpunt boven Duitsland.",
+   "social": "Het gemeenschappelijk vakbondsfront diende een nationale stakingsaanzegging in voor 10 december, nu de non-profit (zorg, welzijn, cultuur, ziekenhuizen) van Brussel-Noord naar Brussel-Zuid stapt voor meer personeel en investeringen; verschillende ziekenhuizen kondigden beperkte diensten aan. De aanzegging van ACV Transcom en VSOA bij Skeyes loopt van 9 december tot 9 januari, nog zonder vastgelegde stakingsdag. In oktober waren er 1.130 faillissementen (Statbel).",
+   "fr": "De Franse Senaat keurde op 9 december de financiewet 2027 goed met 188 tegen 123 stemmen; volgens de regering brengt de geamendeerde tekst het tekort in 2027 op 5,1% van het bbp, mogelijk 5,2%, tegenover een doel van 5%, met een groeiverwachting van 0,5% voor 2027. De gemengde commissie mislukte dezelfde avond; vrijdag wordt een nieuwe 49.3 verwacht, na die op de begroting van de sociale zekerheid op 8 december. Het RN steunt de moties van links niet, maar dreigt met een eigen motie over de belastingaftrek voor gepensioneerden.",
+   "gl": "De Amerikaanse Federal Reserve verhoogde op 9 december de rente met 25 basispunten en liet verdere verhogingen doorschemeren, wat de Amerikaanse munt steunde. Brent zakte op 10 december naar ongeveer 82,30 euro per vat door een stijging van de Amerikaanse ruwe-olievoorraden met 2,4 miljoen vaten en een verwacht aanbodoverschot in 2027, ondanks de aanvallen in de Golf. De inflatie in de eurozone zakte in november naar 3,7% (snelle raming Eurostat); de ECB vergadert op 17 december."
   },
   "fr": {
    "econ": "L'inflation a reculé à 5,09 % en novembre ; l'énergie reste 33,7 % plus chère qu'il y a un an (Statbel). Le Bureau fédéral du Plan (1er décembre) prévoit 5,6 % en décembre et 4,0 % en 2027, avec un dépassement de l'indice-pivot ce mois-ci ; la confiance des chefs d'entreprise de la BNB est tombée à -14,7 en novembre. Le taux moyen des nouveaux crédits aux entreprises est monté à 4,18 % en septembre (Febelfin) et 34,3 % des entreprises jugeaient les conditions de crédit défavorables en octobre (BNB), tandis que Coface avertit que les défaillances frôlent un pic de dix ans.",
    "labour": "Le Bureau fédéral du Plan s'attend à un dépassement de l'indice-pivot de 102,29 en décembre, de sorte que les allocations sociales et les traitements publics seraient indexés en mars 2027 ; environ un million de salariés du privé sont indexés en janvier. Une réforme de l'index dans les négociations budgétaires pourrait encore modifier les coûts salariaux 2027. On a compté 1 130 faillites en octobre (Statbel).",
-   "geo": "Un drone houthi a frappé le 8 décembre une installation gazière à Khamis Mushait, dans le sud de l'Arabie saoudite, interrompant temporairement ses activités, et une explosion a été entendue à Riyad le 9 décembre ; les États-Unis ont aussi sanctionné un réseau maritime transportant du pétrole iranien. Cela suit des pétroliers touchés par des mines et un projectile près d'Ormuz le 7 décembre. La cyberattaque contre Intersolve plus tôt ce mois-ci a montré comment la panne d'un seul prestataire peut bloquer les paiements en magasin.",
-   "politics": "Après des discussions les 7 et 8 décembre, le Premier ministre et les cinq présidents de parti se sont séparés mardi soir sans accord et reprennent cet après-midi ; les vice-Premiers doivent les rejoindre en fin de semaine. Onze briques budgétaires sont passées en revue ligne par ligne et certains ministres espèrent un accord début de semaine prochaine. De Wever fixe la limite au 1er janvier, faute de quoi son gouvernement tomberait ; le président du PS Paul Magnette évoque déjà des élections anticipées en 2027.",
-   "fiscal": "Le rapport du Comité de monitoring du 2 décembre chiffre à 8,4 milliards les économies supplémentaires nécessaires d'ici 2029 et voit le déficit fédéral à 5,4 % du PIB en fin de législature à politique inchangée. Le conclave vise un effort de 10 milliards d'ici 2029 et un budget 2027 ; sans accord, des douzièmes provisoires s'appliquent dès le 1er janvier. Une proposition de compromis avant le sommet européen du 17 décembre pourrait alourdir de 1,5 milliard par an la contribution belge à l'UE, selon De Wever.",
-   "social": "Le préavis de grève de l'ACV Transcom et du VSOA chez skeyes couvre la période du 9 décembre au 9 janvier, sans date de grève fixée ; une journée d'action nationale le 23 novembre a paralysé l'essentiel du trafic aérien au-dessus de la Belgique. Le non-marchand tient une manifestation nationale à Bruxelles le 10 décembre. On comptait 1 130 faillites en octobre (Statbel).",
-   "fr": "Le Sénat a adopté dans la nuit du 9 décembre sa version du budget 2027 de l'État, avec un déficit de 5,1 % du PIB selon le chiffrage du gouvernement et près de 3,5 milliards d'économies supplémentaires. La CMP se réunit ce soir et devrait échouer ; le gouvernement devrait recourir au 49.3 à l'Assemblée dès le vendredi 11 décembre.",
-   "gl": "Le Brent a clôturé vers 83,85 euros le baril le 8 décembre et a reculé à environ 83,70 euros mercredi matin, une hausse des stocks américains plus forte que prévu et la prévision de l'EIA d'une hausse des stocks mondiaux compensant les attaques dans le Golfe. Les marchés attendent ce soir une hausse de 25 points de base de la Réserve fédérale américaine, sa dernière décision de l'année. L'inflation de la zone euro a reculé à 3,7 % en novembre (estimation rapide d'Eurostat)."
+   "geo": "Un projectile houthi a frappé tôt le 9 décembre une tour du centre de Riyad, faisant 13 blessés, après qu'un drone a touché une installation gazière saoudienne le 8 décembre ; les Émirats, le Qatar et l'Égypte ont condamné l'attaque. L'Iran a signalé un nouveau pétrolier en feu après une mine dans le détroit d'Ormuz, et le secrétaire d'État américain Rubio a promis de maintenir la pression économique sur Téhéran après de nouvelles sanctions contre un réseau maritime de pétrole iranien. La cyberattaque contre Intersolve plus tôt ce mois-ci a montré comment la panne d'un seul prestataire peut bloquer les paiements en magasin.",
+   "politics": "Lors de la troisième journée, le Premier ministre De Wever et les cinq présidents de parti de la coalition ont négocié une dizaine d'heures au Lambermont sur une nouvelle proposition du Premier et sont partis vers 2 heures le 10 décembre sans accord. Conner Rousseau (Vooruit) a dit qu'on n'y était pas encore mais qu'on continuait d'essayer ; Sammy Mahdi (CD&V) a indiqué que les discussions reprendraient vendredi. De Wever fixe la limite au 1er janvier, faute de quoi son gouvernement tomberait ; il est attendu aujourd'hui en séance plénière de la Chambre.",
+   "fiscal": "Le rapport du Comité de monitoring du 2 décembre chiffre à 8,4 milliards les économies supplémentaires nécessaires d'ici 2029 et voit le déficit fédéral à 5,4 % du PIB en fin de législature à politique inchangée. Le conclave vise un effort de 10 milliards d'ici 2029 et un budget 2027, l'indexation restant le point le plus disputé ; sans accord, des douzièmes provisoires s'appliquent dès le 1er janvier. Le taux belge à dix ans est monté vers 4,33 % le 1er décembre, plus d'un point au-dessus de l'Allemagne.",
+   "social": "Le front commun syndical a déposé un préavis de grève nationale pour le 10 décembre, jour où le non-marchand (soins, aide sociale, culture, hôpitaux) défile de Bruxelles-Nord à Bruxelles-Midi pour plus de personnel et d'investissements ; plusieurs hôpitaux ont annoncé des services réduits. Le préavis de l'ACV Transcom et du VSOA chez skeyes couvre la période du 9 décembre au 9 janvier, sans date de grève fixée. On comptait 1 130 faillites en octobre (Statbel).",
+   "fr": "Le Sénat a adopté le projet de loi de finances 2027 le 9 décembre par 188 voix contre 123 ; selon le gouvernement, le texte amendé porte le déficit 2027 à 5,1 % du PIB, voire 5,2 %, pour un objectif de 5 %, avec une croissance 2027 désormais vue à 0,5 %. La CMP a échoué le soir même ; un nouveau 49.3 est attendu vendredi, après celui du 8 décembre sur le budget de la Sécurité sociale. Le RN ne votera pas les motions de censure de la gauche mais menace d'en déposer une sur l'abattement des retraités.",
+   "gl": "La Réserve fédérale américaine a relevé ses taux de 25 points de base le 9 décembre et laissé entrevoir d'autres hausses, soutenant la devise américaine. Le Brent a reculé le 10 décembre vers 82,30 euros le baril les stocks de brut américains ayant augmenté de 2,4 millions de barils et un excédent d'offre étant attendu en 2027, malgré les attaques dans le Golfe. L'inflation de la zone euro a reculé à 3,7 % en novembre (estimation rapide d'Eurostat) ; la BCE se réunit le 17 décembre."
   }
  },
  "sources": [
@@ -504,35 +504,51 @@
    "u": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
   },
   {
-   "t": "ECB: euro reference rate, 1 EUR = 1.0846 USD (8 Dec 2026)",
-   "u": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+   "t": "ECB: euro reference rate, 1 EUR = 1.0880 USD (9 Dec 2026)",
+   "u": "https://www.ecb.europa.eu/stats/policy%5Fand%5Fexchange%5Frates/euro%5Freference%5Fexchange%5Frates/html/eurofxref-graph-usd.en.html"
   },
   {
-   "t": "DH/Belga: budget conclave live, talks to resume Wednesday afternoon (8 Dec 2026)",
-   "u": "https://www.dhnet.be/actu/belgique/2026/12/08/paul-magnette-critique-a-propos-des-negociations-budgetaires-en-cours-rien-de-ce-quon-a-entendu-ne-va-dans-le-bon-sens-77PRXEU5GZEG3IDVKQ7Q32Y2LA/"
+   "t": "La Libre/Belga: government crisis, night talks end, negotiators meet again Friday (10 Dec 2026)",
+   "u": "https://www.lalibre.be/dernieres-depeches/2026/12/10/crise-gouvernementale-fin-des-pourparlers-nocturnes-les-negociateurs-se-retrouveront-vendredi-JANZWOVM3FGP3KT4IWFAS4TZC4/"
   },
   {
-   "t": "Wisevoter/Anadolu: oil prices edge lower ahead of the Fed rate decision (9 Dec 2026)",
-   "u": "https://wisevoter.com/world/2026/12/09/oil-prices-edge-lower-brent-fed-decision"
+   "t": "PiQ Markets/Reuters: Brent slips as US inventories build (10 Dec 2026)",
+   "u": "https://piqmarkets.com/story/brent-crude-slips-to-89-55-as-us-inventories-build"
   },
   {
-   "t": "Boursorama/AFP: Senate votes its version of the state budget, awaiting a new 49.3 (9 Dec 2026)",
-   "u": "https://www.boursorama.com/actualite-economique/actualites/budget-de-l-etat-le-senat-vote-sa-copie-en-attendant-un-nouveau-49-3-eb338ae164818ba1942c04761d05b56f"
+   "t": "Euronews: French Senate adopts the 2027 finance bill, political standoff continues (10 Dec 2026)",
+   "u": "https://fr.euronews.com/2026/12/10/budget-2027-le-senat-adopte-le-projet-de-loi-de-finances-mais-le-bras-de-fer-politique-se-"
   }
  ],
  "local": [
+  {
+   "rg": "bru",
+   "lv": 2,
+   "sec": [
+    "transport",
+    "retail",
+    "build",
+    "health",
+    "prof"
+   ],
+   "x": {
+    "en": "Brussels: non-profit march from Brussels-North at 10:30 and a farmers' march to Schuman today, 10 December; Reyers and Jubelpark tunnels close, so deliveries and visits could slip.",
+    "nl": "Brussel: non-profitbetoging vanaf Brussel-Noord om 10.30 uur en boerenbetoging naar Schuman vandaag, 10 december; Reyers- en Jubelparktunnel dicht, dus leveringen en bezoeken zouden kunnen uitlopen.",
+    "fr": "Bruxelles : manifestation du non-marchand depuis Bruxelles-Nord à 10 h 30 et marche des agriculteurs vers Schuman aujourd'hui, 10 décembre ; tunnels Reyers et Cinquantenaire fermés, livraisons et visites pourraient prendre du retard."
+   }
+  },
   {
    "rg": "bru",
    "lv": 1,
    "sec": [
     "transport",
     "retail",
-    "health"
+    "build"
    ],
    "x": {
-    "en": "Brussels: social-profit national demonstration from Brussels-North at 10:30 tomorrow, 10 December; deliveries and appointments in the centre could take extra time.",
-    "nl": "Brussel: nationale betoging van de social profit vanaf Brussel-Noord om 10.30 uur morgen, 10 december; leveringen en afspraken in het centrum zouden meer tijd kunnen vragen.",
-    "fr": "Bruxelles : manifestation nationale du non-marchand au départ de Bruxelles-Nord à 10 h 30 demain, 10 décembre ; livraisons et rendez-vous au centre pourraient demander plus de temps."
+    "en": "Brussels: a larger farmers' demonstration is planned in the European quarter on 17 December; planning deliveries around that day could avoid delays.",
+    "nl": "Brussel: een grotere boerenbetoging is gepland in de Europese wijk op 17 december; leveringen rond die dag anders plannen zou vertraging kunnen vermijden.",
+    "fr": "Bruxelles : une manifestation d'agriculteurs plus importante est prévue dans le quartier européen le 17 décembre ; organiser les livraisons autour de ce jour pourrait éviter des retards."
    }
   },
   {
