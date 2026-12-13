@@ -1,19 +1,19 @@
 {
  "v": 5,
- "asof": "2026-12-12T11:37:30Z",
+ "asof": "2026-12-13T05:37:47Z",
  "region": "BE",
  "headline": {
-  "en": "Storm warning on politics and fiscal security: after a failed fourth conclave day, Prime Minister De Wever was to hand the government's resignation to the King at 13:00 on 12 December.",
-  "nl": "Stormwaarschuwing voor politiek en fiscale zekerheid: na een mislukte vierde conclaafdag zou premier De Wever op 12 december om 13 uur het ontslag van de regering aanbieden aan de koning.",
-  "fr": "Alerte tempête sur la politique et la sécurité fiscale : après l'échec de la quatrième journée du conclave, le Premier ministre De Wever devait remettre la démission du gouvernement au Roi à 13 h le 12 décembre."
+  "en": "Storm warning on politics and fiscal security: the King accepted the De Wever government's resignation on 12 December, leaving a caretaker government and no 2027 budget.",
+  "nl": "Stormwaarschuwing voor politiek en fiscale zekerheid: de koning aanvaardde op 12 december het ontslag van de regering-De Wever, die nu in lopende zaken zit zonder begroting 2027.",
+  "fr": "Alerte tempête sur la politique et la sécurité fiscale : le Roi a accepté le 12 décembre la démission du gouvernement De Wever, désormais en affaires courantes et sans budget 2027."
  },
  "climate": {
   "geo": {
    "lv": 2,
    "be": {
-    "en": "Two Houthi missiles fired at Riyadh were intercepted on 12 December and the US warned of attacks on US businesses abroad, so shipping and cyber risk stay high for Belgian firms.",
-    "nl": "Op 12 december werden twee Houthi-raketten op Riyad onderschept en de VS waarschuwden voor aanvallen op Amerikaanse bedrijven in het buitenland, dus het scheepvaart- en cyberrisico blijft hoog voor Belgische bedrijven.",
-    "fr": "Deux missiles houthis tirés vers Riyad ont été interceptés le 12 décembre et les États-Unis ont mis en garde contre des attaques visant leurs entreprises à l'étranger : les risques maritimes et cyber restent élevés pour les entreprises belges."
+    "en": "Saudi defences intercepted two Houthi missiles aimed at Riyadh on 12 December and Iran said a supertanker hit a mine in Hormuz, so shipping and cyber risk stay high for Belgian firms.",
+    "nl": "De Saudische luchtafweer onderschepte op 12 december twee Houthi-raketten op Riyad en Iran meldde dat een supertanker in Hormuz op een mijn liep, dus het scheepvaart- en cyberrisico blijft hoog voor Belgische bedrijven.",
+    "fr": "La défense saoudienne a intercepté le 12 décembre deux missiles houthis visant Riyad et l'Iran a annoncé qu'un superpétrolier avait heurté une mine à Ormuz : les risques maritimes et cyber restent élevés pour les entreprises belges."
    },
    "gl": {
     "en": "Brent closed at about €78.35 a barrel on 11 December, down 7.5% on the week, as Gadi Eisenkot replaced Netanyahu and the US House voted to curb the Iran war, raising hopes of de-escalation.",
@@ -24,9 +24,9 @@
   "social": {
    "lv": 1,
    "be": {
-    "en": "After the national non-profit action day on 10 December, no new national strike is announced for the coming week, but the Skeyes air-traffic notice runs until 9 January with no date fixed; bankruptcies stood at 1,130 in October (Statbel).",
-    "nl": "Na de nationale actiedag van de non-profit op 10 december is er voor de komende week geen nieuwe nationale staking aangekondigd, maar de aanzegging bij Skeyes loopt tot 9 januari, zonder vastgelegde datum; in oktober waren er 1.130 faillissementen (Statbel).",
-    "fr": "Après la journée d'action nationale du non-marchand le 10 décembre, aucune nouvelle grève nationale n'est annoncée pour la semaine à venir, mais le préavis chez skeyes court jusqu'au 9 janvier sans date fixée ; 1 130 faillites en octobre (Statbel)."
+    "en": "Unions and employers reacted sharply to the government's fall on 12 December, but no new national strike is announced for the coming week; the Skeyes air-traffic notice runs until 9 January and bankruptcies stood at 1,130 in October (Statbel).",
+    "nl": "Vakbonden en werkgevers reageerden scherp op de val van de regering op 12 december, maar voor de komende week is geen nieuwe nationale staking aangekondigd; de aanzegging bij Skeyes loopt tot 9 januari en in oktober waren er 1.130 faillissementen (Statbel).",
+    "fr": "Syndicats et patronat ont vivement réagi à la chute du gouvernement le 12 décembre, mais aucune nouvelle grève nationale n'est annoncée pour la semaine à venir ; le préavis chez skeyes court jusqu'au 9 janvier et l'on comptait 1 130 faillites en octobre (Statbel)."
    }
   },
   "econ": {
@@ -45,15 +45,15 @@
   "fiscal": {
    "lv": 3,
    "be": {
-    "en": "With no deal on a €10 billion effort by 2029, De Wever was to offer the government's resignation on 12 December, so the 2027 budget, taxes and indexation rules stay open; the Commission sees a 5.2% deficit this year.",
-    "nl": "Zonder akkoord over een inspanning van 10 miljard euro tegen 2029 zou De Wever op 12 december het ontslag van de regering aanbieden, waardoor de begroting 2027, belastingen en indexering open blijven; de Commissie ziet dit jaar een tekort van 5,2%.",
-    "fr": "Faute d'accord sur un effort de 10 milliards d'euros d'ici 2029, De Wever devait présenter la démission du gouvernement le 12 décembre : le budget 2027, la fiscalité et l'indexation restent ouverts ; la Commission prévoit un déficit de 5,2 % cette année."
+    "en": "The King accepted the government's resignation on 12 December and asked it to handle current affairs, so the 2027 budget, taxes and indexation rules stay open and provisional twelfths loom from January; the Commission sees a 5.2% deficit this year.",
+    "nl": "De koning aanvaardde op 12 december het ontslag van de regering en belastte haar met de lopende zaken, waardoor de begroting 2027, belastingen en indexering open blijven en voorlopige twaalfden vanaf januari dreigen; de Commissie ziet dit jaar een tekort van 5,2%.",
+    "fr": "Le Roi a accepté le 12 décembre la démission du gouvernement et l'a chargé des affaires courantes : le budget 2027, la fiscalité et l'indexation restent ouverts et des douzièmes provisoires se profilent dès janvier ; la Commission prévoit un déficit de 5,2 % cette année."
    }
   },
   "fr": {
-   "en": "Both censure motions on France's social security budget failed on 11 December (172 and 125 votes, 288 needed), and Lecornu used 49.3 again, with new motions expected on Monday.",
-   "nl": "Beide moties van wantrouwen tegen de Franse socialezekerheidsbegroting faalden op 11 december (172 en 125 stemmen, 288 nodig) en Lecornu gebruikte opnieuw 49.3, met nieuwe moties verwacht op maandag.",
-   "fr": "Les deux motions de censure contre le budget de la Sécurité sociale ont échoué le 11 décembre (172 et 125 voix, 288 requises) et Lecornu a de nouveau recouru au 49.3, de nouvelles motions étant attendues lundi."
+   "en": "After surviving two censure motions on the social security budget, Lecornu used 49.3 on the state budget on 11 December; the RN says it does not plan to censure it.",
+   "nl": "Na twee overleefde moties van wantrouwen over de socialezekerheidsbegroting gebruikte Lecornu op 11 december 49.3 voor de staatsbegroting; het RN zegt die niet te willen laten vallen.",
+   "fr": "Après avoir survécu à deux motions de censure sur la Sécurité sociale, Lecornu a engagé le 49.3 sur le budget de l'État le 11 décembre ; le RN dit ne pas compter le censurer."
   }
  },
  "themes": {
@@ -129,9 +129,9 @@
     "other": 0
    },
    "brief": {
-    "en": "Brent falls to about €78 a barrel on de-escalation hopes; Houthis threaten Jeddah port and Riyadh.",
-    "nl": "Brent zakt naar ongeveer 78 euro per vat op hoop van de-escalatie; Houthi's bedreigen haven van Jeddah en Riyad.",
-    "fr": "Le Brent tombe vers 78 euros le baril sur l'espoir d'une désescalade ; les Houthis menacent Djeddah et Riyad."
+    "en": "Houthi missiles at Riyadh intercepted; Iran reports a supertanker hit by a mine in Hormuz.",
+    "nl": "Houthi-raketten op Riyad onderschept; Iran meldt supertanker op mijn in Hormuz.",
+    "fr": "Missiles houthis vers Riyad interceptés ; l'Iran signale un superpétrolier touché par une mine à Ormuz."
    },
    "thr": {
     "en": "Fuel and freight costs could jump again with any new attack on Gulf ports or tankers, and state-linked cyberattacks could hit a single payment or IT provider and halt sales overnight.",
@@ -158,14 +158,14 @@
     "other": 0
    },
    "brief": {
-    "en": "No budget deal after four conclave days; De Wever to offer the government's resignation to the King.",
-    "nl": "Geen begrotingsakkoord na vier conclaafdagen; De Wever biedt het ontslag van de regering aan de koning aan.",
-    "fr": "Pas d'accord budgétaire après quatre jours de conclave ; De Wever remet la démission du gouvernement au Roi."
+    "en": "King accepts De Wever's resignation; caretaker government while MR and Les Engagés back a 'De Wever II'.",
+    "nl": "Koning aanvaardt ontslag De Wever; regering in lopende zaken terwijl MR en Les Engagés 'De Wever II' steunen.",
+    "fr": "Le Roi accepte la démission de De Wever ; affaires courantes, le MR et Les Engagés plaident pour un « De Wever II »."
    },
    "thr": {
-    "en": "A caretaker government or early elections could freeze public orders and new measures, and leave 2027 tax and wage rules open for months.",
-    "nl": "Een regering in lopende zaken of vervroegde verkiezingen zouden overheidsopdrachten en nieuwe maatregelen kunnen bevriezen en de regels voor belastingen en lonen in 2027 maanden open laten.",
-    "fr": "Un gouvernement en affaires courantes ou des élections anticipées pourraient geler les commandes publiques et les nouvelles mesures, et laisser les règles fiscales et salariales 2027 ouvertes pendant des mois."
+    "en": "A long caretaker period or early elections, which the PS calls for, could freeze public orders and new measures and leave 2027 tax and wage rules open for months.",
+    "nl": "Een lange periode van lopende zaken of vervroegde verkiezingen, waar de PS om vraagt, zou overheidsopdrachten en nieuwe maatregelen kunnen bevriezen en de regels voor belastingen en lonen in 2027 maanden open laten.",
+    "fr": "Une longue période d'affaires courantes ou des élections anticipées, que réclame le PS, pourraient geler les commandes publiques et les nouvelles mesures et laisser les règles fiscales et salariales 2027 ouvertes pendant des mois."
    },
    "opp": {
     "en": "Uncertainty on taxes and pensions could raise demand for clear advice, and firms ready with two scenarios could act first once the outcome is known.",
@@ -187,14 +187,14 @@
     "other": 0
    },
    "brief": {
-    "en": "Government to resign without a deal on a €10 billion effort; 2027 budget not adopted.",
-    "nl": "Regering biedt ontslag aan zonder akkoord over een inspanning van 10 miljard euro; begroting 2027 niet goedgekeurd.",
-    "fr": "Le gouvernement démissionne sans accord sur un effort de 10 milliards d'euros ; budget 2027 non adopté."
+    "en": "Caretaker government without a 2027 budget; provisional twelfths likely from January.",
+    "nl": "Regering in lopende zaken zonder begroting 2027; voorlopige twaalfden vanaf januari waarschijnlijk.",
+    "fr": "Gouvernement en affaires courantes sans budget 2027 ; douzièmes provisoires probables dès janvier."
    },
    "thr": {
-    "en": "Without an adopted 2027 budget, the state could run on provisional twelfths, and indexation, VAT and owners' taxes could change at short notice once a deal comes.",
-    "nl": "Zonder goedgekeurde begroting 2027 zou de overheid met voorlopige twaalfden kunnen werken, en indexering, btw en belastingen voor eigenaars zouden kort dag kunnen wijzigen zodra er een akkoord komt.",
-    "fr": "Sans budget 2027 adopté, l'État pourrait fonctionner en douzièmes provisoires, et l'indexation, la TVA et la fiscalité des propriétaires pourraient changer à bref délai dès qu'un accord interviendra."
+    "en": "Under provisional twelfths new federal support schemes would wait and public payments could slow, while indexation, VAT and owners' taxes could change at short notice once a deal comes.",
+    "nl": "Onder voorlopige twaalfden zouden nieuwe federale steunmaatregelen wachten en overheidsbetalingen kunnen vertragen, terwijl indexering, btw en belastingen voor eigenaars kort dag kunnen wijzigen zodra er een akkoord komt.",
+    "fr": "Sous douzièmes provisoires, les nouvelles aides fédérales attendraient et les paiements publics pourraient ralentir, tandis que l'indexation, la TVA et la fiscalité des propriétaires pourraient changer à bref délai dès qu'un accord interviendra."
    },
    "opp": {
     "en": "Questions on 2027 taxes could drive demand for advice, and a firm with a clear cash plan could keep investing while others wait.",
@@ -216,9 +216,9 @@
     "other": 0
    },
    "brief": {
-    "en": "Non-profit action day over; no new national strike announced; Skeyes notice runs until 9 January.",
-    "nl": "Actiedag non-profit voorbij; geen nieuwe nationale staking aangekondigd; aanzegging Skeyes loopt tot 9 januari.",
-    "fr": "Journée d'action du non-marchand passée ; pas de nouvelle grève nationale annoncée ; préavis skeyes jusqu'au 9 janvier."
+    "en": "Unions and employers react to government's fall; no national strike announced; Skeyes notice runs until 9 January.",
+    "nl": "Vakbonden en werkgevers reageren op val regering; geen nationale staking aangekondigd; aanzegging Skeyes loopt tot 9 januari.",
+    "fr": "Syndicats et patronat réagissent à la chute du gouvernement ; pas de grève nationale annoncée ; préavis skeyes jusqu'au 9 janvier."
    },
    "thr": {
     "en": "An air-traffic strike day could still be called before 9 January and halt flights and air freight at short notice.",
@@ -232,7 +232,7 @@
    }
   },
   "fr": {
-   "lv": 2,
+   "lv": 1,
    "sec": {
     "build": 0,
     "transport": -1,
@@ -245,14 +245,14 @@
     "other": 0
    },
    "brief": {
-    "en": "Censure motions on France's social budget fail; Lecornu uses 49.3 again, new votes expected Monday.",
-    "nl": "Moties van wantrouwen tegen de Franse sociale begroting falen; Lecornu gebruikt opnieuw 49.3, nieuwe stemmingen maandag verwacht.",
-    "fr": "Les motions de censure sur le budget de la Sécu échouent ; Lecornu recourt de nouveau au 49.3, nouveaux votes attendus lundi."
+    "en": "Lecornu uses 49.3 on France's state budget; the RN says it will not censure it.",
+    "nl": "Lecornu gebruikt 49.3 voor de Franse staatsbegroting; het RN zegt die niet te laten vallen.",
+    "fr": "Lecornu engage le 49.3 sur le budget de l'État ; le RN dit ne pas vouloir le censurer."
    },
    "thr": {
-    "en": "The RN keeps the option to censure the state budget, so French clients could delay orders and pay more slowly until it is adopted.",
-    "nl": "Het RN houdt de optie open om de staatsbegroting te laten vallen, dus Franse klanten zouden bestellingen kunnen uitstellen en trager betalen tot ze is goedgekeurd.",
-    "fr": "Le RN se réserve le droit de censurer le budget de l'État : les clients français pourraient retarder leurs commandes et payer plus lentement jusqu'à son adoption."
+    "en": "France's state budget is not yet adopted and its borrowing costs stay high, so French clients could still delay orders and pay more slowly in the coming weeks.",
+    "nl": "De Franse staatsbegroting is nog niet goedgekeurd en de Franse rente blijft hoog, dus Franse klanten zouden de komende weken nog bestellingen kunnen uitstellen en trager betalen.",
+    "fr": "Le budget de l'État n'est pas encore adopté et les taux français restent élevés : les clients français pourraient encore retarder leurs commandes et payer plus lentement dans les semaines à venir."
    },
    "opp": {
     "en": "A stable offer with prices fixed for 2027 could stand out for French clients waiting on their budget.",
@@ -297,9 +297,9 @@
    "s": -1,
    "fn": "mkt",
    "ch": {
-    "en": "The NBB expects household spending to slow in the fourth quarter as energy prices erode purchasing power, shoppers shift to private labels and entry-price products, and the 2027 VAT and index rules stay unsettled.",
-    "nl": "De NBB verwacht dat de gezinsconsumptie in het vierde kwartaal vertraagt omdat energieprijzen de koopkracht aantasten, klanten schakelen over op huismerken en instapproducten, en de btw- en indexregels voor 2027 liggen nog niet vast.",
-    "fr": "La BNB s'attend à un ralentissement de la consommation des ménages au quatrième trimestre, les prix de l'énergie rognant le pouvoir d'achat ; les clients se tournent vers les marques propres et les premiers prix, et les règles TVA et d'indexation pour 2027 restent ouvertes."
+    "en": "The NBB expects household spending to slow in the fourth quarter as energy prices erode purchasing power, and Comeos warned on 12 December that the political crisis must not put the economy on pause, with 2027 VAT and index rules unsettled.",
+    "nl": "De NBB verwacht dat de gezinsconsumptie in het vierde kwartaal vertraagt omdat energieprijzen de koopkracht aantasten, en Comeos waarschuwde op 12 december dat de politieke crisis de economie niet op pauze mag zetten, terwijl de btw- en indexregels voor 2027 open blijven.",
+    "fr": "La BNB s'attend à un ralentissement de la consommation au quatrième trimestre, l'énergie rognant le pouvoir d'achat, et Comeos a averti le 12 décembre qu'une crise politique ne peut pas mettre l'économie sur pause, alors que la TVA et l'indexation 2027 restent ouvertes."
    },
    "op": {
     "en": "Service, advice and local trust could win year-end sales more surely than a discount war.",
@@ -327,9 +327,9 @@
    "s": 1,
    "fn": "strat",
    "ch": {
-    "en": "The NBB autumn investment survey (3 December) sees the business-services investment indicator rising to 32 in 2027 from 25, yet clients delay decisions now that the government is resigning without a budget.",
-    "nl": "De najaarsenquête van de NBB naar investeringen (3 december) ziet de investeringsindicator voor zakelijke diensten stijgen van 25 naar 32 in 2027, maar klanten stellen beslissingen uit nu de regering zonder begroting ontslag neemt.",
-    "fr": "L'enquête d'automne de la BNB sur les investissements (3 décembre) voit l'indicateur des services aux entreprises passer de 25 à 32 en 2027, mais les clients reportent leurs décisions alors que le gouvernement démissionne sans budget."
+    "en": "The NBB autumn investment survey (3 December) sees the business-services investment indicator rising to 32 in 2027 from 25, yet clients delay decisions now that the government is in caretaker mode without a budget.",
+    "nl": "De najaarsenquête van de NBB naar investeringen (3 december) ziet de investeringsindicator voor zakelijke diensten stijgen van 25 naar 32 in 2027, maar klanten stellen beslissingen uit nu de regering zonder begroting in lopende zaken zit.",
+    "fr": "L'enquête d'automne de la BNB sur les investissements (3 décembre) voit l'indicateur des services aux entreprises passer de 25 à 32 en 2027, mais les clients reportent leurs décisions, le gouvernement étant en affaires courantes sans budget."
    },
    "op": {
     "en": "A clear offer on the 2027 changes in VAT, indexation and pensions could win clients looking for certainty.",
@@ -387,9 +387,9 @@
    "s": 0,
    "fn": "strat",
    "ch": {
-    "en": "The NBB sees growth slowing to 0.2% in the fourth quarter, business confidence is at an 18-month low and the government was set to resign on 12 December without a budget, which weighs on most companies.",
-    "nl": "De NBB ziet de groei in het vierde kwartaal vertragen tot 0,2%, het ondernemersvertrouwen staat op een dieptepunt van 18 maanden en de regering zou op 12 december zonder begroting ontslag nemen, wat op de meeste bedrijven weegt.",
-    "fr": "La BNB voit la croissance ralentir à 0,2 % au quatrième trimestre, la confiance des chefs d'entreprise est au plus bas depuis 18 mois et le gouvernement devait démissionner le 12 décembre sans budget, ce qui pèse sur la plupart des entreprises."
+    "en": "The NBB sees growth slowing to 0.2% in the fourth quarter and the government has been in caretaker mode since 12 December without a budget; UCM says 74.6% of Walloon and Brussels entrepreneurs already feel the crisis.",
+    "nl": "De NBB ziet de groei in het vierde kwartaal vertragen tot 0,2% en de regering zit sinds 12 december zonder begroting in lopende zaken; volgens UCM voelt 74,6% van de Waalse en Brusselse ondernemers de crisis al.",
+    "fr": "La BNB voit la croissance ralentir à 0,2 % au quatrième trimestre et le gouvernement est en affaires courantes depuis le 12 décembre sans budget ; selon l'UCM, 74,6 % des entrepreneurs wallons et bruxellois ressentent déjà la crise."
    },
    "op": {
     "en": "A company that plans in two scenarios and adjusts prices early could move first once the political outcome is clear.",
@@ -420,20 +420,20 @@
    "u": "https://www.retaildetail.be/fr/news/general/le-personnel-wallon-daction-appelle-a-la-greve-en-raison-des-ouvertures-dominicales/"
   },
   {
-   "t": "Gulf News: Houthis order evacuation of Jeddah port, Saudi air defences down drones (11-12 Dec 2026)",
-   "u": "https://gulfnews.com/world/mena/middle-east-conflict-saudi-air-defences-down-houthi-drones-targeting-riyadh-rubio-pledges-unwavering-us-support-as-eisenkots-new-israeli-government-takes-shape-1.500779570"
+   "t": "World Today News: Belgium's government collapses, coalition partners push restart (12 Dec 2026)",
+   "u": "https://www.world-today-news.com/belgiums-government-collapses-after-budget-talks-fail-coalition-partners-push-restart/"
   },
   {
-   "t": "Bruzz/Belga: De Wever to offer government's resignation at 13:00, Vooruit and MR withheld approval (12 Dec 2026)",
-   "u": "https://www.bruzz.be/actua/politiek/de-wever-dient-om-13-uur-ontslag-regering-2026-12-12"
+   "t": "L'Avenir/Belga: UCM calls the Arizona resignation 'madness', Comeos reacts (12 Dec 2026)",
+   "u": "https://www.lavenir.net/actu/belgique/politique/2026/12/12/chute-du-gouvernement-en-belgique-la-demission-de-larizona-est-une-folie-selon-lucm-AQ5HCHVE2RCNVMBM3JL73JRIO4/"
   },
   {
-   "t": "21News: the last conclave night and the King's four options (12 Dec 2026)",
-   "u": "https://www.21news.be/la-nuit-ou-larizona-a-bascule-les-coulisses-du-dernier-conclave-et-les-quatre-options-du-roi-philippe/"
+   "t": "Gulf News: Houthis threaten Jeddah port and Riyadh, missiles intercepted (12-13 Dec 2026)",
+   "u": "https://gulfnews.com/world/gulf/middle-east-war-houthis-threaten-jeddah-port-and-riyadh-towers-gaza-strikes-kill-10-1.500780930"
   },
   {
-   "t": "LCP: social security budget, left-wing censure motions rejected (11 Dec 2026)",
-   "u": "https://lcp.fr/actualites/budget-de-la-securite-sociale-les-motions-de-censure-de-gauche-rejetees-par-l-assemblee"
+   "t": "Iran International: supertanker hits mine in Hormuz, UKMTO traffic 80% below pre-war (12 Dec 2026)",
+   "u": "https://www.iranintl.com/en/liveblog/202612126297"
   }
  ],
  "levels": {
@@ -443,38 +443,38 @@
   "politics": 3,
   "fiscal": 3,
   "social": 1,
-  "fr": 2,
+  "fr": 1,
   "gl": 2
  },
  "l": {
   "en": {
    "econ": "The NBB expects GDP growth to slow to 0.2% in the fourth quarter after 0.3% in the third, as household spending cools and business investment falls back after a one-off ICT boost; exports should support growth. Inflation eased to 5.09% in November (Statbel) and the Federal Planning Bureau expects 5.6% in December, with the pivot index exceeded this month. NBB business confidence fell to -14.7 in November and credit conditions are tighter.",
    "labour": "The Federal Planning Bureau expects the pivot index of 102.29 to be exceeded in December, so social benefits and civil servants' salaries would be indexed in March 2027; about one million private-sector employees get indexed wages in January. An index reform in the budget talks could still change 2027 wage costs. Bankruptcies stood at 1,130 in October (Statbel).",
-   "geo": "On 11 December the Houthis called for the evacuation of Jeddah port and Riyadh's financial district after Saudi strikes on Yemen, and Iran's navy said two tankers hit mines in the Strait of Hormuz. Hormuz clearance is still about half of pre-war levels. Gulf shipping, energy prices and cyber threats remain the main channels to Belgian firms.",
-   "politics": "The fourth day of the federal budget conclave ended around 2 a.m. on 12 December without a deal, with Vooruit and MR withholding approval. De Wever told his deputy prime ministers he would offer the government's resignation to the King at 13:00. The King can hold it in consideration, appoint a mediator, accept it with a caretaker government, or move towards early elections.",
-   "fiscal": "The coalition aimed at a €10 billion effort by 2029; about €1 billion stayed open, notably on indexation and a contribution from the wealthiest. With the government resigning, no 2027 budget is adopted and provisional twelfths become likely. The Commission sees a 5.2% deficit this year.",
-   "social": "Thousands of non-profit workers marched in Brussels on 10 December during a national action day for more staff and investment. No new national strike is announced for 12 to 18 December, but the Skeyes air-traffic notice runs until 9 January with no strike day fixed. Bankruptcies stood at 1,130 in October (Statbel).",
-   "fr": "The two left-wing censure motions on the first part of the social security budget won 172 and 125 votes on 11 December, short of the 288 needed, as the RN abstained after pension indexation was restored. Lecornu then used 49.3 on the second part; new motions are expected on Monday 14 December and he needs seven 49.3s in all to pass both budgets before Christmas.",
+   "geo": "Saudi defences intercepted two Houthi ballistic missiles aimed at Riyadh on 12 December, after the Houthis warned of strikes on Riyadh's financial district and Jeddah port. Iran's Revolutionary Guards said a supertanker hit a mine in the Strait of Hormuz on 11 December, and UKMTO put Hormuz traffic about 80% below pre-war levels in the week to 9 December. Gulf shipping, energy prices and state-linked cyberattacks remain the main channels to Belgian firms.",
+   "politics": "Budget talks broke down around 1:45 a.m. on 12 December; De Wever handed the government's resignation to the King, who accepted it after a nearly two-hour audience and asked the government to handle current affairs. MR, Les Engagés and CD&V keep the door open to a 'De Wever II', with Bouchez saying the remaining gap is under €1 billion, while PS leader Magnette favours early elections.",
+   "fiscal": "The coalition aimed at a €10 billion effort by 2029; less than €1 billion stayed open, notably on indexation and a contribution from the wealthiest. With the government in caretaker mode, no 2027 budget is adopted and provisional twelfths are likely from January: what is fixed by law or contract continues, new measures wait. The Commission sees a 5.2% deficit this year and debt above 110% of GDP.",
+   "social": "Employers (FEB, UCM, Comeos) and unions (FGTB, Synova) reacted sharply to the government's fall on 12 December; the FGTB wants a change of course rather than 'musical chairs'. No new national strike is announced for 13 to 19 December, and the Skeyes air-traffic notice runs until 9 January with no strike day fixed. Bankruptcies stood at 1,130 in October (Statbel).",
+   "fr": "Lecornu survived two censure motions on the social security budget on 11 December (172 and 125 votes, 288 needed) and then used 49.3 on the state budget, prompting a new motion. The RN says it does not plan to censure, and Lecornu says the prospect of a financial crisis is for now ruled out; France's budget aims to cut the deficit to 5% of GDP in 2027.",
    "gl": "Brent closed at about €78.35 a barrel on 11 December, down 6% on the day and 7.5% on the week, after Gadi Eisenkot replaced Benjamin Netanyahu as Israeli prime minister and the US House voted 213 to 208 to curb the Iran war. Gulf exports recovered to about 25 million barrels a day in early December. Euro area inflation eased to 3.7% in November (Eurostat flash); the ECB meets on 17 December."
   },
   "nl": {
    "econ": "De NBB verwacht dat de bbp-groei in het vierde kwartaal vertraagt tot 0,2%, na 0,3% in het derde, omdat de gezinsconsumptie afkoelt en de bedrijfsinvesteringen terugvallen na een eenmalige ICT-piek; de uitvoer zou de groei ondersteunen. De inflatie zakte in november naar 5,09% (Statbel) en het Federaal Planbureau verwacht 5,6% in december, met een overschrijding van de spilindex deze maand. Het NBB-ondernemersvertrouwen viel in november naar -14,7 en de kredietvoorwaarden zijn strenger.",
    "labour": "Het Federaal Planbureau verwacht dat de spilindex van 102,29 in december wordt overschreden, zodat sociale uitkeringen en ambtenarenlonen in maart 2027 zouden stijgen; ongeveer een miljoen werknemers in de privésector krijgen in januari een indexering. Een indexhervorming in de begrotingsgesprekken kan de loonkosten voor 2027 nog wijzigen. In oktober waren er 1.130 faillissementen (Statbel).",
-   "geo": "Op 11 december riepen de Houthi's op om de haven van Jeddah en het financiële district van Riyad te evacueren na Saudische aanvallen op Jemen, en de Iraanse marine meldde dat twee tankers op mijnen liepen in de Straat van Hormuz. Het verkeer door Hormuz ligt nog rond de helft van het vooroorlogse peil. Scheepvaart in de Golf, energieprijzen en cyberdreiging blijven de belangrijkste kanalen naar Belgische bedrijven.",
-   "politics": "De vierde dag van het federale begrotingsconclaaf eindigde op 12 december rond 2 uur zonder akkoord, omdat Vooruit en MR hun fiat niet gaven. De Wever liet zijn vicepremiers weten dat hij om 13 uur het ontslag van de regering aan de koning zou aanbieden. De koning kan het in beraad houden, een bemiddelaar aanstellen, het aanvaarden met een regering in lopende zaken of richting vervroegde verkiezingen gaan.",
-   "fiscal": "De coalitie mikte op een inspanning van 10 miljard euro tegen 2029; ongeveer 1 miljard bleef open, vooral over indexering en een bijdrage van de rijksten. Nu de regering ontslag aanbiedt, is er geen begroting 2027 en worden voorlopige twaalfden waarschijnlijk. De Commissie ziet dit jaar een tekort van 5,2%.",
-   "social": "Duizenden werknemers uit de non-profit betoogden op 10 december in Brussel tijdens een nationale actiedag voor meer personeel en investeringen. Voor 12 tot 18 december is geen nieuwe nationale staking aangekondigd, maar de aanzegging bij Skeyes loopt tot 9 januari, zonder vastgelegde stakingsdag. In oktober waren er 1.130 faillissementen (Statbel).",
-   "fr": "De twee linkse moties van wantrouwen tegen het eerste deel van de socialezekerheidsbegroting haalden op 11 december 172 en 125 stemmen, minder dan de vereiste 288, omdat het RN niet meestemde nadat de pensioenindexering hersteld werd. Lecornu gebruikte daarna 49.3 voor het tweede deel; nieuwe moties worden maandag 14 december verwacht en in totaal zijn zeven keer 49.3 nodig om beide begrotingen voor Kerstmis goed te keuren.",
+   "geo": "De Saudische luchtafweer onderschepte op 12 december twee ballistische Houthi-raketten op Riyad, nadat de Houthi's hadden gedreigd met aanvallen op het financiële district van Riyad en de haven van Jeddah. De Iraanse Revolutionaire Garde meldde dat een supertanker op 11 december in de Straat van Hormuz op een mijn liep, en volgens UKMTO lag het verkeer door Hormuz in de week tot 9 december ongeveer 80% onder het vooroorlogse peil. Scheepvaart in de Golf, energieprijzen en cyberaanvallen met staatsbanden blijven de belangrijkste kanalen naar Belgische bedrijven.",
+   "politics": "De begrotingsgesprekken sprongen op 12 december rond 1.45 uur af; De Wever bood het ontslag van de regering aan de koning aan, die het na een audiëntie van bijna twee uur aanvaardde en de regering met de lopende zaken belastte. MR, Les Engagés en CD&V houden de deur open voor 'De Wever II', waarbij Bouchez zegt dat het resterende gat onder 1 miljard euro ligt, terwijl PS-voorzitter Magnette voor vervroegde verkiezingen pleit.",
+   "fiscal": "De coalitie mikte op een inspanning van 10 miljard euro tegen 2029; minder dan 1 miljard bleef open, vooral over indexering en een bijdrage van de rijksten. Met een regering in lopende zaken is er geen begroting 2027 en worden voorlopige twaalfden vanaf januari waarschijnlijk: wat wettelijk of contractueel vastligt loopt door, nieuwe maatregelen wachten. De Commissie ziet dit jaar een tekort van 5,2% en een schuld boven 110% van het bbp.",
+   "social": "Werkgevers (VBO, UCM, Comeos) en vakbonden (ABVV, Synova) reageerden scherp op de val van de regering op 12 december; het ABVV wil een koerswijziging in plaats van 'stoelendans'. Voor 13 tot 19 december is geen nieuwe nationale staking aangekondigd, en de aanzegging bij Skeyes loopt tot 9 januari, zonder vastgelegde stakingsdag. In oktober waren er 1.130 faillissementen (Statbel).",
+   "fr": "Lecornu overleefde op 11 december twee moties van wantrouwen over de socialezekerheidsbegroting (172 en 125 stemmen, 288 nodig) en gebruikte daarna 49.3 voor de staatsbegroting, waarop een nieuwe motie volgde. Het RN zegt niet te willen censureren, en Lecornu zegt dat het vooruitzicht van een financiële crisis voorlopig van de baan is; de Franse begroting wil het tekort in 2027 terugbrengen tot 5% van het bbp.",
    "gl": "Brent sloot op 11 december op ongeveer 78,35 euro per vat, 6% lager op de dag en 7,5% over de week, nadat Gadi Eisenkot Benjamin Netanyahu opvolgde als Israëlisch premier en het Amerikaanse Huis met 213 tegen 208 stemde om de oorlog met Iran in te perken. De Golfexport herstelde begin december tot ongeveer 25 miljoen vaten per dag. De inflatie in de eurozone zakte in november naar 3,7% (snelle raming Eurostat); de ECB vergadert op 17 december."
   },
   "fr": {
    "econ": "La BNB s'attend à un ralentissement de la croissance du PIB à 0,2 % au quatrième trimestre, après 0,3 % au troisième, la consommation des ménages fléchissant et l'investissement des entreprises reculant après un pic ponctuel dans les TIC ; les exportations devraient soutenir la croissance. L'inflation a reculé à 5,09 % en novembre (Statbel) et le Bureau fédéral du Plan prévoit 5,6 % en décembre, avec un dépassement de l'indice-pivot ce mois-ci. La confiance des chefs d'entreprise (BNB) est tombée à -14,7 en novembre et les conditions de crédit se sont durcies.",
    "labour": "Le Bureau fédéral du Plan s'attend à un dépassement de l'indice-pivot de 102,29 en décembre, de sorte que les allocations sociales et les traitements publics seraient indexés en mars 2027 ; environ un million de salariés du privé sont indexés en janvier. Une réforme de l'index dans les négociations budgétaires pourrait encore modifier les coûts salariaux 2027. On a compté 1 130 faillites en octobre (Statbel).",
-   "geo": "Le 11 décembre, les Houthis ont appelé à évacuer le port de Djeddah et le quartier financier de Riyad après des frappes saoudiennes au Yémen, et la marine iranienne a affirmé que deux pétroliers avaient heurté des mines dans le détroit d'Ormuz. Le passage par Ormuz reste à environ la moitié du niveau d'avant-guerre. Le transport maritime dans le Golfe, les prix de l'énergie et les cybermenaces restent les principaux canaux vers les entreprises belges.",
-   "politics": "La quatrième journée du conclave budgétaire fédéral s'est achevée vers 2 h le 12 décembre sans accord, Vooruit et le MR refusant leur feu vert. De Wever a fait savoir à ses vice-premiers qu'il remettrait la démission du gouvernement au Roi à 13 h. Le Roi peut la tenir en suspens, nommer un médiateur, l'accepter avec un gouvernement en affaires courantes ou s'orienter vers des élections anticipées.",
-   "fiscal": "La coalition visait un effort de 10 milliards d'euros d'ici 2029 ; environ 1 milliard restait ouvert, notamment sur l'indexation et une contribution des plus riches. Avec la démission du gouvernement, aucun budget 2027 n'est adopté et des douzièmes provisoires deviennent probables. La Commission prévoit un déficit de 5,2 % cette année.",
-   "social": "Des milliers de travailleurs du non-marchand ont manifesté à Bruxelles le 10 décembre lors d'une journée d'action nationale pour plus de personnel et d'investissements. Aucune nouvelle grève nationale n'est annoncée du 12 au 18 décembre, mais le préavis chez skeyes court jusqu'au 9 janvier sans jour de grève fixé. 1 130 faillites en octobre (Statbel).",
-   "fr": "Les deux motions de censure de gauche sur la première partie du budget de la Sécurité sociale ont recueilli 172 et 125 voix le 11 décembre, loin des 288 requises, le RN ne les votant pas après le rétablissement de l'indexation des pensions. Lecornu a ensuite engagé le 49.3 sur la seconde partie ; de nouvelles motions sont attendues lundi 14 décembre et il lui faudra sept 49.3 au total pour faire adopter les deux budgets avant Noël.",
+   "geo": "La défense saoudienne a intercepté le 12 décembre deux missiles balistiques houthis visant Riyad, après des menaces houthies contre le quartier financier de Riyad et le port de Djeddah. Les Gardiens de la révolution iraniens ont affirmé qu'un superpétrolier avait heurté une mine dans le détroit d'Ormuz le 11 décembre, et selon l'UKMTO le trafic à Ormuz était inférieur d'environ 80 % au niveau d'avant-guerre la semaine jusqu'au 9 décembre. Le transport maritime dans le Golfe, les prix de l'énergie et les cyberattaques liées à des États restent les principaux canaux vers les entreprises belges.",
+   "politics": "Les négociations budgétaires ont échoué vers 1 h 45 le 12 décembre ; De Wever a remis la démission du gouvernement au Roi, qui l'a acceptée après une audience de près de deux heures et l'a chargé des affaires courantes. Le MR, Les Engagés et le CD&V laissent la porte ouverte à un « De Wever II », Bouchez estimant l'écart restant sous le milliard d'euros, tandis que le président du PS Paul Magnette plaide pour des élections anticipées.",
+   "fiscal": "La coalition visait un effort de 10 milliards d'euros d'ici 2029 ; moins d'un milliard restait ouvert, notamment sur l'indexation et une contribution des plus riches. Avec un gouvernement en affaires courantes, aucun budget 2027 n'est adopté et des douzièmes provisoires sont probables dès janvier : ce qui est fixé par la loi ou un contrat continue, les nouvelles mesures attendent. La Commission prévoit un déficit de 5,2 % cette année et une dette supérieure à 110 % du PIB.",
+   "social": "Le patronat (FEB, UCM, Comeos) et les syndicats (FGTB, Synova) ont vivement réagi à la chute du gouvernement le 12 décembre ; la FGTB veut un changement de cap plutôt qu'« un simple jeu de chaises musicales ». Aucune nouvelle grève nationale n'est annoncée du 13 au 19 décembre et le préavis chez skeyes court jusqu'au 9 janvier sans jour de grève fixé. 1 130 faillites en octobre (Statbel).",
+   "fr": "Lecornu a survécu le 11 décembre à deux motions de censure sur le budget de la Sécurité sociale (172 et 125 voix, 288 requises), puis a engagé le 49.3 sur le budget de l'État, suscitant une nouvelle motion. Le RN dit ne pas compter censurer et Lecornu estime que la perspective d'une crise financière est, à cette heure, écartée ; le budget vise un déficit ramené à 5 % du PIB en 2027.",
    "gl": "Le Brent a clôturé vers 78,35 euros le baril le 11 décembre, en baisse de 6 % sur la journée et de 7,5 % sur la semaine, après le remplacement de Benjamin Netanyahou par Gadi Eisenkot comme Premier ministre israélien et le vote de la Chambre américaine (213 contre 208) pour limiter la guerre contre l'Iran. Les exportations du Golfe sont remontées à environ 25 millions de barils par jour début décembre. L'inflation de la zone euro a reculé à 3,7 % en novembre (estimation rapide d'Eurostat) ; la BCE se réunit le 17 décembre."
   }
  },
@@ -512,12 +512,12 @@
    "u": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
   },
   {
-   "t": "La DH/Belga: no budget deal, the Prime Minister will hand the government's resignation to the King at 13:00 (12 Dec 2026)",
-   "u": "https://www.dhnet.be/actu/belgique/2026/12/12/face-a-labsence-daccord-budgetaire-le-premier-ministre-remet-la-demission-du-gouvernement-au-roi-EYHYI3NISZGOZDDIA3T2GPKAPU/"
+   "t": "Euronews: Belgian government collapses as king accepts PM Bart De Wever's resignation (12 Dec 2026)",
+   "u": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation"
   },
   {
-   "t": "Al Jazeera: Houthi missiles targeting Riyadh intercepted (12 Dec 2026)",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates"
+   "t": "RTBF/Belga: fall of the federal government, employers, unions and civil society react (12 Dec 2026)",
+   "u": "https://www.rtbf.be/article/chute-du-gouvernement-federal-patronat-syndicats-et-societe-civile-reagissent-11829281"
   }
  ],
  "local": [
