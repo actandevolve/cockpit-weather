@@ -1,24 +1,24 @@
 {
  "v": 5,
- "asof": "2026-12-14T05:42:32Z",
+ "asof": "2026-12-14T11:41:19Z",
  "region": "BE",
  "headline": {
-  "en": "Storm warning on politics and fiscal security: Belgium's caretaker government has no 2027 budget and the Chamber meets on 15 December with no new majority in sight.",
-  "nl": "Stormwaarschuwing voor politiek en fiscale zekerheid: de Belgische regering in lopende zaken heeft geen begroting 2027 en de Kamer vergadert op 15 december zonder nieuwe meerderheid in zicht.",
-  "fr": "Alerte tempête sur la politique et la sécurité fiscale : le gouvernement belge en affaires courantes n'a pas de budget 2027 et la Chambre se réunit le 15 décembre sans nouvelle majorité en vue."
+  "en": "Storm warning on politics and fiscal security: Belgium's caretaker government has no 2027 budget, and the Chamber could vote this week on dissolution, with elections on 24 or 31 January.",
+  "nl": "Stormwaarschuwing voor politiek en fiscale zekerheid: de Belgische regering in lopende zaken heeft geen begroting 2027 en de Kamer kan deze week over ontbinding stemmen, met verkiezingen op 24 of 31 januari.",
+  "fr": "Alerte tempête sur la politique et la sécurité fiscale : le gouvernement belge en affaires courantes n'a pas de budget 2027 et la Chambre pourrait voter cette semaine la dissolution, avec des élections le 24 ou le 31 janvier."
  },
  "climate": {
   "geo": {
    "lv": 2,
    "be": {
-    "en": "UKMTO confirmed a tanker hit and set on fire off Oman in the early hours of 14 December, Iran claims five mine strikes that the US denies, and the Houthis claimed attacks on Saudi oil targets, so shipping and cyber risk stay high for Belgian firms.",
-    "nl": "UKMTO bevestigde dat in de vroege uren van 14 december een tanker voor de kust van Oman werd getroffen en in brand vloog, Iran claimt vijf mijntreffers die de VS ontkennen en de Houthi's eisten aanvallen op Saudische oliedoelen op, dus het scheepvaart- en cyberrisico blijft hoog voor Belgische bedrijven.",
-    "fr": "L'UKMTO a confirmé qu'un pétrolier a été touché et a pris feu au large d'Oman aux premières heures du 14 décembre, l'Iran revendique cinq navires minés, ce que les États-Unis démentent, et les Houthis ont revendiqué des attaques contre des cibles pétrolières saoudiennes : les risques maritimes et cyber restent élevés pour les entreprises belges."
+    "en": "UKMTO confirmed a tanker hit and set on fire off Oman at 00:05 UTC on 14 December, the fifth tanker strike reported this month, and the Houthis claimed attacks on Saudi oil targets, so shipping and cyber risk stay high for Belgian firms.",
+    "nl": "UKMTO bevestigde dat op 14 december om 00.05 uur UTC een tanker voor de kust van Oman werd getroffen en in brand vloog, de vijfde gemelde aanval op een tanker deze maand, en de Houthi's eisten aanvallen op Saudische oliedoelen op, dus het scheepvaart- en cyberrisico blijft hoog voor Belgische bedrijven.",
+    "fr": "L'UKMTO a confirmé qu'un pétrolier a été touché et a pris feu au large d'Oman le 14 décembre à 00 h 05 UTC, cinquième attaque de pétrolier signalée ce mois-ci, et les Houthis ont revendiqué des attaques contre des cibles pétrolières saoudiennes : les risques maritimes et cyber restent élevés pour les entreprises belges."
    },
    "gl": {
-    "en": "Brent rose to about €78.80 a barrel early on 14 December after a 6% fall on 11 December, as Houthi threats against Saudi Arabia offset hopes of de-escalation after Israel's change of prime minister.",
-    "nl": "Brent steeg vroeg op 14 december naar ongeveer 78,80 euro per vat na een daling van 6% op 11 december, nu Houthi-dreigingen tegen Saudi-Arabië de hoop op de-escalatie na de premierwissel in Israël tegengaan.",
-    "fr": "Le Brent est remonté vers 78,80 euros le baril tôt le 14 décembre après une chute de 6 % le 11 décembre, les menaces houthies contre l'Arabie saoudite contrebalançant l'espoir de désescalade né du changement de Premier ministre en Israël."
+    "en": "Brent rose to about €79 a barrel early on 14 December after a 6% fall on 11 December, as Houthi threats against Saudi Arabia offset hopes of de-escalation after Israel's change of prime minister.",
+    "nl": "Brent steeg vroeg op 14 december naar ongeveer 79 euro per vat na een daling van 6% op 11 december, nu Houthi-dreigingen tegen Saudi-Arabië de hoop op de-escalatie na de premierwissel in Israël tegengaan.",
+    "fr": "Le Brent est remonté vers 79 euros le baril tôt le 14 décembre après une chute de 6 % le 11 décembre, les menaces houthies contre l'Arabie saoudite contrebalançant l'espoir de désescalade né du changement de Premier ministre en Israël."
    }
   },
   "social": {
@@ -37,23 +37,23 @@
     "fr": "La BNB s'attend à ce que la croissance ralentisse à 0,2 % au quatrième trimestre, après 0,3 % au troisième, la consommation des ménages fléchissant ; l'inflation était de 5,09 % en novembre (Statbel) et le Bureau du Plan prévoit 5,6 % en décembre."
    },
    "gl": {
-    "en": "Euro area inflation eased to 3.7% in November (Eurostat flash, 1 December) and Brent stood near €78.80 a barrel on 14 December; the ECB deposit rate stands at 2.50% ahead of its 17 December meeting.",
-    "nl": "De inflatie in de eurozone zakte in november naar 3,7% (snelle raming Eurostat, 1 december) en Brent noteerde op 14 december rond 78,80 euro per vat; de depositorente van de ECB staat op 2,50% voor haar vergadering van 17 december.",
-    "fr": "L'inflation de la zone euro a reculé à 3,7 % en novembre (estimation rapide d'Eurostat, 1er décembre) et le Brent évoluait près de 78,80 euros le baril le 14 décembre ; le taux de dépôt de la BCE est à 2,50 % avant sa réunion du 17 décembre."
+    "en": "Euro area inflation eased to 3.7% in November (Eurostat flash, 1 December) and Brent stood near €79 a barrel on 14 December; the ECB deposit rate stands at 2.50% ahead of its 17 December meeting.",
+    "nl": "De inflatie in de eurozone zakte in november naar 3,7% (snelle raming Eurostat, 1 december) en Brent noteerde op 14 december rond 79 euro per vat; de depositorente van de ECB staat op 2,50% voor haar vergadering van 17 december.",
+    "fr": "L'inflation de la zone euro a reculé à 3,7 % en novembre (estimation rapide d'Eurostat, 1er décembre) et le Brent évoluait près de 79 euros le baril le 14 décembre ; le taux de dépôt de la BCE est à 2,50 % avant sa réunion du 17 décembre."
    }
   },
   "fiscal": {
    "lv": 3,
    "be": {
-    "en": "The government has been in caretaker mode since 12 December with no 2027 budget, so taxes and indexation rules stay open and provisional twelfths loom from January; the Commission sees a 5.2% deficit this year.",
-    "nl": "De regering zit sinds 12 december in lopende zaken zonder begroting 2027, waardoor belastingen en indexeringsregels open blijven en voorlopige twaalfden vanaf januari dreigen; de Commissie ziet dit jaar een tekort van 5,2%.",
-    "fr": "Le gouvernement est en affaires courantes depuis le 12 décembre sans budget 2027 : fiscalité et règles d'indexation restent ouvertes et des douzièmes provisoires se profilent dès janvier ; la Commission prévoit un déficit de 5,2 % cette année."
+    "en": "The government has been in caretaker mode since 12 December with no 2027 budget; if the Chamber votes dissolution in its 15–17 December plenaries, elections would follow on 24 or 31 January, so taxes and indexation rules stay open and provisional twelfths loom; the Commission sees a 5.2% deficit this year.",
+    "nl": "De regering zit sinds 12 december in lopende zaken zonder begroting 2027; als de Kamer in haar plenaire zittingen van 15 tot 17 december de ontbinding stemt, volgen verkiezingen op 24 of 31 januari, dus belastingen en indexeringsregels blijven open en voorlopige twaalfden dreigen; de Commissie ziet dit jaar een tekort van 5,2%.",
+    "fr": "Le gouvernement est en affaires courantes depuis le 12 décembre sans budget 2027 ; si la Chambre vote la dissolution lors de ses plénières du 15 au 17 décembre, des élections suivraient le 24 ou le 31 janvier : fiscalité et règles d'indexation restent ouvertes et des douzièmes provisoires se profilent ; la Commission prévoit un déficit de 5,2 % cette année."
    }
   },
   "fr": {
-   "en": "France's Assembly votes on 14 December on four left-wing censure motions against Lecornu's budget, but the RN says it will not censure, so the budget is likely to pass.",
-   "nl": "De Franse Assemblee stemt op 14 december over vier moties van wantrouwen van links tegen Lecornu's begroting, maar het RN zegt niet te censureren, dus de begroting raakt wellicht goedgekeurd.",
-   "fr": "L'Assemblée nationale examine le 14 décembre quatre motions de censure de la gauche contre le budget de Lecornu, mais le RN dit ne pas censurer : le budget devrait passer."
+   "en": "France's Assembly rejected the first two left-wing censure motions on 14 December (130 and 172 votes, 288 needed) and the RN will not censure, so Lecornu's budget is likely to pass.",
+   "nl": "De Franse Assemblee verwierp op 14 december de eerste twee moties van wantrouwen van links (130 en 172 stemmen, 288 nodig) en het RN censureert niet, dus Lecornu's begroting raakt wellicht goedgekeurd.",
+   "fr": "L'Assemblée nationale a rejeté le 14 décembre les deux premières motions de censure de la gauche (130 et 172 voix, 288 requises) et le RN ne censure pas : le budget de Lecornu devrait passer."
   }
  },
  "themes": {
@@ -158,14 +158,14 @@
     "other": 0
    },
    "brief": {
-    "en": "Caretaker government, no new majority or mission yet; the Chamber meets in plenary on 15 December.",
-    "nl": "Regering in lopende zaken, nog geen nieuwe meerderheid of opdracht; de Kamer vergadert op 15 december plenair.",
-    "fr": "Gouvernement en affaires courantes, pas encore de nouvelle majorité ni de mission ; la Chambre siège en plénière le 15 décembre."
+    "en": "Caretaker government; Chamber sits 15–17 December and could vote dissolution, with elections on 24 or 31 January.",
+    "nl": "Regering in lopende zaken; de Kamer zetelt van 15 tot 17 december en kan de ontbinding stemmen, met verkiezingen op 24 of 31 januari.",
+    "fr": "Gouvernement en affaires courantes ; la Chambre siège du 15 au 17 décembre et pourrait voter la dissolution, élections le 24 ou le 31 janvier."
    },
    "thr": {
-    "en": "A long caretaker period or early elections, which the PS calls for, could freeze public orders and new measures and leave 2027 tax and wage rules open for months.",
-    "nl": "Een lange periode van lopende zaken of vervroegde verkiezingen, waar de PS om vraagt, zou overheidsopdrachten en nieuwe maatregelen kunnen bevriezen en de regels voor belastingen en lonen in 2027 maanden open laten.",
-    "fr": "Une longue période d'affaires courantes ou des élections anticipées, que réclame le PS, pourraient geler les commandes publiques et les nouvelles mesures et laisser les règles fiscales et salariales 2027 ouvertes pendant des mois."
+    "en": "Early elections and a long formation afterwards could freeze public orders and new measures and leave 2027 tax and wage rules open well into spring.",
+    "nl": "Vervroegde verkiezingen en een lange formatie daarna zouden overheidsopdrachten en nieuwe maatregelen kunnen bevriezen en de regels voor belastingen en lonen in 2027 tot ver in de lente open laten.",
+    "fr": "Des élections anticipées suivies d'une longue formation pourraient geler les commandes publiques et les nouvelles mesures et laisser les règles fiscales et salariales 2027 ouvertes jusqu'au printemps."
    },
    "opp": {
     "en": "Uncertainty on taxes and pensions could raise demand for clear advice, and firms ready with two scenarios could act first once the outcome is known.",
@@ -245,9 +245,9 @@
     "other": 0
    },
    "brief": {
-    "en": "Four censure motions voted on 14 December; the RN will not censure Lecornu's budget.",
-    "nl": "Vier moties van wantrouwen gestemd op 14 december; het RN censureert Lecornu's begroting niet.",
-    "fr": "Quatre motions de censure examinées le 14 décembre ; le RN ne censurera pas le budget de Lecornu."
+    "en": "First two censure motions rejected on 14 December (130 and 172 votes); the RN will not censure.",
+    "nl": "Eerste twee moties van wantrouwen op 14 december verworpen (130 en 172 stemmen); het RN censureert niet.",
+    "fr": "Deux premières motions de censure rejetées le 14 décembre (130 et 172 voix) ; le RN ne censure pas."
    },
    "thr": {
     "en": "Even if the budget passes, higher taxes on French households and high French borrowing costs could make French clients order later and pay more slowly.",
@@ -282,9 +282,9 @@
    "s": -1,
    "fn": "fleet",
    "ch": {
-    "en": "Statbel counted a record 633 bankruptcies in transport and storage from January to September (Logistiek.be); fuel stays volatile, with Brent back near €78.80 a barrel on 14 December after new tanker attacks, and the Skeyes notice runs until 9 January.",
-    "nl": "Statbel telde van januari tot september een record van 633 faillissementen in vervoer en opslag (Logistiek.be); brandstof blijft volatiel, met Brent op 14 december weer rond 78,80 euro per vat na nieuwe aanvallen op tankers, en de aanzegging bij Skeyes loopt tot 9 januari.",
-    "fr": "Statbel a compté un record de 633 faillites dans le transport et l'entreposage de janvier à septembre (Logistiek.be) ; le carburant reste volatil, le Brent revenant près de 78,80 euros le baril le 14 décembre après de nouvelles attaques de pétroliers, et le préavis chez skeyes court jusqu'au 9 janvier."
+    "en": "Statbel counted a record 633 bankruptcies in transport and storage from January to September (Logistiek.be); fuel stays volatile, with Brent back near €79 a barrel on 14 December after new tanker attacks, and the Skeyes notice runs until 9 January.",
+    "nl": "Statbel telde van januari tot september een record van 633 faillissementen in vervoer en opslag (Logistiek.be); brandstof blijft volatiel, met Brent op 14 december weer rond 79 euro per vat na nieuwe aanvallen op tankers, en de aanzegging bij Skeyes loopt tot 9 januari.",
+    "fr": "Statbel a compté un record de 633 faillites dans le transport et l'entreposage de janvier à septembre (Logistiek.be) ; le carburant reste volatil, le Brent revenant près de 79 euros le baril le 14 décembre après de nouvelles attaques de pétroliers, et le préavis chez skeyes court jusqu'au 9 janvier."
    },
    "op": {
     "en": "A clear fuel and index clause in rates, backed by route data, could turn cost increases into a fair, accepted price.",
@@ -451,31 +451,31 @@
    "econ": "The NBB expects GDP growth to slow to 0.2% in the fourth quarter after 0.3% in the third, as household spending cools and business investment falls back after a one-off ICT boost; exports should support growth. Inflation eased to 5.09% in November (Statbel) and the Federal Planning Bureau expects 5.6% in December, with the pivot index exceeded this month. NBB business confidence fell to -14.7 in November and credit conditions are tighter.",
    "labour": "The Federal Planning Bureau expects the pivot index of 102.29 to be exceeded in December, so social benefits and civil servants' salaries would be indexed in March 2027; about one million private-sector employees get indexed wages in January. An index reform in the budget talks could still change 2027 wage costs. Bankruptcies stood at 1,130 in October (Statbel).",
    "geo": "UKMTO confirmed that a tanker was struck on its starboard side and caught fire 11 nautical miles north-east of Limah, Oman, at 00:05 UTC on 14 December, after another tanker was hit near Khasab on 11 December. Iran's Revolutionary Guards claim five tankers hit mines over the weekend, which US Central Command denies, and the Houthis said on 13 December they carried out five operations against Saudi targets, including Jeddah port and an East-West pipeline pumping station. Gulf shipping, energy prices and state-linked cyberattacks remain the main channels to Belgian firms.",
-   "politics": "Budget talks broke down on 12 December over a package of about €10 billion in savings by 2029; the King accepted De Wever's resignation and asked the government to handle current affairs. No new mission or formateur had been announced by 13 December; the options are a revived coalition ('De Wever II'), a new or minority majority, or dissolution of the Chamber with elections about 40 days later, which the PS favours. The Chamber meets in plenary on 15 December.",
+   "politics": "Budget talks broke down on 12 December over about €10 billion in savings by 2029; the King accepted De Wever's resignation and the government handles current affairs. The Chamber sits in plenary from 15 to 17 December: with 76 votes it can consent to dissolution, and elections would then follow within 40 days, on 24 or 31 January (RTBF); otherwise a revived 'De Wever II' coalition or another majority is still possible.",
    "fiscal": "The coalition aimed at a €10 billion effort by 2029; less than €1 billion stayed open, notably on indexation and a contribution from the wealthiest. With the government in caretaker mode, no 2027 budget is adopted and provisional twelfths are likely from January: what is fixed by law or contract continues, new measures wait. The Commission sees a 5.2% deficit this year and debt above 110% of GDP.",
    "social": "Employers and unions reacted sharply to the government's fall on 12 December, but no new national strike is announced for 14 to 20 December. The Skeyes air-traffic notice by ACV Transcom and VSOA runs until 9 January; a conciliation procedure is under way and no strike day is fixed. Bankruptcies stood at 1,130 in October (Statbel).",
-   "fr": "The Assembly examines four left-wing censure motions from 9:00 on 14 December: two on the social security budget and two on the revenue part of the state budget, adopted by 49.3 on 11 December; 288 votes are needed and the first two motions got 125 and 172. The RN said it will not censure after concessions on the tax allowance for pensions, and Lecornu keeps a deficit target of 5% of GDP for 2027.",
-   "gl": "Brent rose to about €78.80 a barrel early on 14 December after a 6% fall on 11 December, when it hit its lowest level since August on hopes of de-escalation after Gadi Eisenkot replaced Netanyahu and the US House voted to curb the Iran war. Houthi threats against Riyadh and Jeddah and new tanker attacks near Hormuz pushed prices back up. Euro area inflation eased to 3.7% in November (Eurostat flash); the ECB meets on 17 December."
+   "fr": "Lecornu used article 49.3 on the revenue parts of the 2027 social security and state budgets. On 14 December the Assembly rejected the first two left-wing censure motions with 130 and 172 votes, far from the 288 needed, and the RN said it will not censure; two more motions were put to a vote at midday. Lecornu keeps a deficit target of 5% of GDP for 2027.",
+   "gl": "Brent rose 0.8% to about €79 a barrel early on 14 December after a 6% fall on 11 December, when it hit its lowest level since August on hopes of de-escalation after Gadi Eisenkot replaced Netanyahu and the US House voted to curb the Iran war. Houthi threats against Riyadh and Jeddah and new tanker attacks near Hormuz pushed prices back up. Euro area inflation eased to 3.7% in November (Eurostat flash); the ECB meets on 17 December."
   },
   "nl": {
    "econ": "De NBB verwacht dat de bbp-groei in het vierde kwartaal vertraagt tot 0,2%, na 0,3% in het derde, omdat de gezinsconsumptie afkoelt en de bedrijfsinvesteringen terugvallen na een eenmalige ICT-piek; de uitvoer zou de groei ondersteunen. De inflatie zakte in november naar 5,09% (Statbel) en het Federaal Planbureau verwacht 5,6% in december, met een overschrijding van de spilindex deze maand. Het NBB-ondernemersvertrouwen viel in november naar -14,7 en de kredietvoorwaarden zijn strenger.",
    "labour": "Het Federaal Planbureau verwacht dat de spilindex van 102,29 in december wordt overschreden, zodat sociale uitkeringen en ambtenarenlonen in maart 2027 zouden stijgen; ongeveer een miljoen werknemers in de privésector krijgen in januari een indexering. Een indexhervorming in de begrotingsgesprekken kan de loonkosten voor 2027 nog wijzigen. In oktober waren er 1.130 faillissementen (Statbel).",
    "geo": "UKMTO bevestigde dat op 14 december om 00.05 uur UTC een tanker 11 zeemijl ten noordoosten van Limah (Oman) aan stuurboord werd getroffen en in brand vloog, nadat op 11 december al een tanker bij Khasab was geraakt. De Iraanse Revolutionaire Garde claimt dat tijdens het weekend vijf tankers op mijnen liepen, wat het Amerikaanse Central Command ontkent, en de Houthi's zeiden op 13 december vijf operaties tegen Saudische doelen te hebben uitgevoerd, onder meer de haven van Jeddah en een pompstation van de Oost-Westpijpleiding. Scheepvaart in de Golf, energieprijzen en cyberaanvallen met staatsbanden blijven de belangrijkste kanalen naar Belgische bedrijven.",
-   "politics": "De begrotingsgesprekken sprongen op 12 december af op een pakket van ongeveer 10 miljard euro besparingen tegen 2029; de koning aanvaardde het ontslag van De Wever en belastte de regering met de lopende zaken. Tot 13 december werd geen nieuwe opdracht of formateur aangekondigd; de opties zijn een herstart van de coalitie ('De Wever II'), een nieuwe of minderheidsmeerderheid, of ontbinding van de Kamer met verkiezingen ongeveer 40 dagen later, waar de PS voor pleit. De Kamer vergadert op 15 december plenair.",
+   "politics": "De begrotingsgesprekken sprongen op 12 december af op ongeveer 10 miljard euro besparingen tegen 2029; de koning aanvaardde het ontslag van De Wever en de regering handelt de lopende zaken af. De Kamer zetelt plenair van 15 tot 17 december: met 76 stemmen kan ze met een ontbinding instemmen, waarna binnen 40 dagen verkiezingen volgen, op 24 of 31 januari (RTBF); anders blijft een herstart als 'De Wever II' of een andere meerderheid mogelijk.",
    "fiscal": "De coalitie mikte op een inspanning van 10 miljard euro tegen 2029; minder dan 1 miljard bleef open, vooral over indexering en een bijdrage van de rijksten. Met een regering in lopende zaken is er geen begroting 2027 en worden voorlopige twaalfden vanaf januari waarschijnlijk: wat wettelijk of contractueel vastligt loopt door, nieuwe maatregelen wachten. De Commissie ziet dit jaar een tekort van 5,2% en een schuld boven 110% van het bbp.",
    "social": "Werkgevers en vakbonden reageerden scherp op de val van de regering op 12 december, maar voor 14 tot 20 december is geen nieuwe nationale staking aangekondigd. De aanzegging van ACV Transcom en VSOA bij Skeyes loopt tot 9 januari; er loopt een verzoeningsprocedure en er is geen stakingsdag vastgelegd. In oktober waren er 1.130 faillissementen (Statbel).",
-   "fr": "De Assemblee behandelt op 14 december vanaf 9 uur vier moties van wantrouwen van links: twee over de socialezekerheidsbegroting en twee over het ontvangstengedeelte van de staatsbegroting, op 11 december via 49.3 doorgedrukt; er zijn 288 stemmen nodig en de eerste twee moties haalden er 125 en 172. Het RN zegt niet te censureren na toegevingen over de belastingaftrek op pensioenen, en Lecornu houdt vast aan een tekort van 5% van het bbp in 2027.",
-   "gl": "Brent steeg vroeg op 14 december naar ongeveer 78,80 euro per vat na een daling van 6% op 11 december, toen het laagste peil sinds augustus werd bereikt door hoop op de-escalatie nadat Gadi Eisenkot Netanyahu opvolgde en het Amerikaanse Huis stemde om de oorlog met Iran in te perken. Houthi-dreigingen tegen Riyad en Jeddah en nieuwe aanvallen op tankers bij Hormuz duwden de prijs weer omhoog. De inflatie in de eurozone zakte in november naar 3,7% (snelle raming Eurostat); de ECB vergadert op 17 december."
+   "fr": "Lecornu gebruikte artikel 49.3 voor de ontvangstengedeelten van de socialezekerheids- en staatsbegroting 2027. Op 14 december verwierp de Assemblee de eerste twee moties van wantrouwen van links met 130 en 172 stemmen, ver van de vereiste 288, en het RN zegt niet te censureren; rond de middag volgden nog twee moties. Lecornu houdt vast aan een tekort van 5% van het bbp in 2027.",
+   "gl": "Brent steeg vroeg op 14 december naar ongeveer 79 euro per vat na een daling van 6% op 11 december, toen het laagste peil sinds augustus werd bereikt door hoop op de-escalatie nadat Gadi Eisenkot Netanyahu opvolgde en het Amerikaanse Huis stemde om de oorlog met Iran in te perken. Houthi-dreigingen tegen Riyad en Jeddah en nieuwe aanvallen op tankers bij Hormuz duwden de prijs weer omhoog. De inflatie in de eurozone zakte in november naar 3,7% (snelle raming Eurostat); de ECB vergadert op 17 december."
   },
   "fr": {
    "econ": "La BNB s'attend à un ralentissement de la croissance du PIB à 0,2 % au quatrième trimestre, après 0,3 % au troisième, la consommation des ménages fléchissant et l'investissement des entreprises reculant après un pic ponctuel dans les TIC ; les exportations devraient soutenir la croissance. L'inflation a reculé à 5,09 % en novembre (Statbel) et le Bureau fédéral du Plan prévoit 5,6 % en décembre, avec un dépassement de l'indice-pivot ce mois-ci. La confiance des chefs d'entreprise (BNB) est tombée à -14,7 en novembre et les conditions de crédit se sont durcies.",
    "labour": "Le Bureau fédéral du Plan s'attend à un dépassement de l'indice-pivot de 102,29 en décembre, de sorte que les allocations sociales et les traitements publics seraient indexés en mars 2027 ; environ un million de salariés du privé sont indexés en janvier. Une réforme de l'index dans les négociations budgétaires pourrait encore modifier les coûts salariaux 2027. On a compté 1 130 faillites en octobre (Statbel).",
    "geo": "L'UKMTO a confirmé qu'un pétrolier a été touché à tribord et a pris feu à 11 milles nautiques au nord-est de Limah (Oman), le 14 décembre à 00 h 05 UTC, après un autre pétrolier touché près de Khasab le 11 décembre. Les Gardiens de la révolution affirment que cinq pétroliers ont heurté des mines ce week-end, ce que dément le commandement central américain, et les Houthis ont déclaré le 13 décembre avoir mené cinq opérations contre des cibles saoudiennes, dont le port de Djeddah et une station de pompage de l'oléoduc Est-Ouest. Le transport maritime dans le Golfe, les prix de l'énergie et les cyberattaques liées à des États restent les principaux canaux vers les entreprises belges.",
-   "politics": "Les négociations budgétaires ont échoué le 12 décembre sur un paquet d'environ 10 milliards d'euros d'économies d'ici 2029 ; le Roi a accepté la démission de De Wever et chargé le gouvernement des affaires courantes. Aucune nouvelle mission ni formateur n'avait été annoncé au 13 décembre ; les options sont une relance de la coalition (« De Wever II »), une nouvelle majorité ou un gouvernement minoritaire, ou la dissolution de la Chambre avec des élections environ 40 jours plus tard, que réclame le PS. La Chambre siège en plénière le 15 décembre.",
+   "politics": "Les négociations budgétaires ont échoué le 12 décembre sur environ 10 milliards d'euros d'économies d'ici 2029 ; le Roi a accepté la démission de De Wever et le gouvernement expédie les affaires courantes. La Chambre siège en plénière du 15 au 17 décembre : avec 76 voix, elle peut consentir à la dissolution et des élections suivraient dans les 40 jours, le 24 ou le 31 janvier (RTBF) ; sinon, une relance « De Wever II » ou une autre majorité reste possible.",
    "fiscal": "La coalition visait un effort de 10 milliards d'euros d'ici 2029 ; moins d'un milliard restait ouvert, notamment sur l'indexation et une contribution des plus riches. Avec un gouvernement en affaires courantes, aucun budget 2027 n'est adopté et des douzièmes provisoires sont probables dès janvier : ce qui est fixé par la loi ou un contrat continue, les nouvelles mesures attendent. La Commission prévoit un déficit de 5,2 % cette année et une dette supérieure à 110 % du PIB.",
    "social": "Patronat et syndicats ont vivement réagi à la chute du gouvernement le 12 décembre, mais aucune nouvelle grève nationale n'est annoncée du 14 au 20 décembre. Le préavis de la CSC Transcom et du SLFP chez skeyes court jusqu'au 9 janvier ; une procédure de conciliation est en cours et aucun jour de grève n'est fixé. 1 130 faillites en octobre (Statbel).",
-   "fr": "L'Assemblée examine le 14 décembre dès 9 h quatre motions de censure de la gauche : deux sur le budget de la Sécurité sociale et deux sur la partie recettes du budget de l'État, engagée par 49.3 le 11 décembre ; 288 voix sont requises et les deux premières motions en ont obtenu 125 et 172. Le RN dit ne pas censurer après des concessions sur l'abattement fiscal des pensions, et Lecornu maintient un objectif de déficit de 5 % du PIB en 2027.",
-   "gl": "Le Brent est remonté vers 78,80 euros le baril tôt le 14 décembre après une chute de 6 % le 11 décembre, au plus bas depuis août, sur l'espoir d'une désescalade après le remplacement de Netanyahou par Gadi Eisenkot et le vote de la Chambre américaine pour limiter la guerre contre l'Iran. Les menaces houthies contre Riyad et Djeddah et de nouvelles attaques de pétroliers près d'Ormuz ont fait remonter les prix. L'inflation de la zone euro a reculé à 3,7 % en novembre (estimation rapide d'Eurostat) ; la BCE se réunit le 17 décembre."
+   "fr": "Lecornu a engagé le 49.3 sur les parties recettes des budgets 2027 de la Sécurité sociale et de l'État. Le 14 décembre, l'Assemblée a rejeté les deux premières motions de censure de la gauche avec 130 et 172 voix, loin des 288 requises, et le RN dit ne pas censurer ; deux autres motions étaient soumises au vote à la mi-journée. Lecornu maintient un objectif de déficit de 5 % du PIB en 2027.",
+   "gl": "Le Brent est remonté vers 79 euros le baril tôt le 14 décembre après une chute de 6 % le 11 décembre, au plus bas depuis août, sur l'espoir d'une désescalade après le remplacement de Netanyahou par Gadi Eisenkot et le vote de la Chambre américaine pour limiter la guerre contre l'Iran. Les menaces houthies contre Riyad et Djeddah et de nouvelles attaques de pétroliers près d'Ormuz ont fait remonter les prix. L'inflation de la zone euro a reculé à 3,7 % en novembre (estimation rapide d'Eurostat) ; la BCE se réunit le 17 décembre."
   }
  },
  "sources": [
@@ -508,16 +508,16 @@
    "u": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
   },
   {
-   "t": "Seatrade Maritime: two confirmed attacks in Hormuz as US and Iran trade claims (14 Dec 2026)",
-   "u": "https://seatrade-maritime.com/security/two-confirmed-attacks-in-hormuz-as-us-and-iran-trade-counter-claims"
+   "t": "RTBF: De Wever's resignation accepted, next steps to elections (13 Dec 2026)",
+   "u": "https://www.rtbf.be/article/la-demission-de-bart-de-wever-acceptee-quelles-sont-les-prochaines-etapes-jusqu-aux-elections-11829241"
   },
   {
-   "t": "The Fifth Skill: Brent rises after four-month lows as traders weigh attack worries (14 Dec 2026)",
-   "u": "https://thefifthskill.com/oil-price-today-december-14-brent-crude-rises-above-85-after-4-month-lows-as-traders-weigh-attack-worries-what-are-experts-saying/"
+   "t": "Euronews: first two censure motions of the day rejected in France (14 Dec 2026)",
+   "u": "https://fr.euronews.com/2026/12/14/france-les-deux-premieres-motions-de-censure-du-jour-rejetees-par-les-deputes"
   },
   {
-   "t": "RTBF live via KioskNews: caretaker government, no formateur yet, Chamber plenary on Tuesday (13 Dec 2026)",
-   "u": "https://kiosknews.app/article/be3ef1371ba7f8e7"
+   "t": "Cyprus Mail: fresh tanker attack in Hormuz puts shipping on alert (14 Dec 2026)",
+   "u": "https://cyprus-mail.com/2026/12/14/fresh-tanker-attack-in-hormuz-puts-shipping-companies-on-alert"
   }
  ],
  "local": [
