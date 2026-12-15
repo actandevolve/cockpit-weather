@@ -1,24 +1,24 @@
 {
  "v": 5,
- "asof": "2026-12-15T05:41:15Z",
+ "asof": "2026-12-15T11:36:44Z",
  "region": "BE",
  "headline": {
-  "en": "Storm warning on politics and fiscal security: Belgium's caretaker government still has no 2027 budget, and the N-VA will not back dissolving the Chamber this week, so the way out stays open.",
-  "nl": "Stormwaarschuwing voor politiek en fiscale zekerheid: de Belgische regering in lopende zaken heeft nog geen begroting 2027 en de N-VA steunt deze week geen ontbinding van de Kamer, dus de uitweg blijft open.",
-  "fr": "Alerte tempête sur la politique et la sécurité fiscale : le gouvernement belge en affaires courantes n'a toujours pas de budget 2027 et la N-VA ne soutiendra pas cette semaine la dissolution de la Chambre : l'issue reste ouverte."
+  "en": "Storm warning on politics and fiscal security: Belgium's caretaker government has no 2027 budget, and N-VA and Vooruit each say the other should move first on dissolving the Chamber.",
+  "nl": "Stormwaarschuwing voor politiek en fiscale zekerheid: de Belgische regering in lopende zaken heeft geen begroting 2027, en N-VA en Vooruit wachten op elkaar voor een ontbinding van de Kamer.",
+  "fr": "Alerte tempête sur la politique et la sécurité fiscale : le gouvernement belge en affaires courantes n'a pas de budget 2027, et la N-VA et Vooruit attendent chacun que l'autre demande la dissolution de la Chambre."
  },
  "climate": {
   "geo": {
    "lv": 2,
    "be": {
-    "en": "UKMTO reported another tanker struck by a projectile off Oman, Iran claims more ships hit mines and the US struck an IRGC missile site on Qeshm Island, so shipping and cyber risk stay high for Belgian firms.",
-    "nl": "UKMTO meldde opnieuw een tanker die voor de kust van Oman door een projectiel werd getroffen, Iran claimt dat nog meer schepen op mijnen liepen en de VS troffen een rakettenbasis van de Revolutionaire Garde op het eiland Qeshm, dus het scheepvaart- en cyberrisico blijft hoog voor Belgische bedrijven.",
-    "fr": "L'UKMTO a signalé un nouveau pétrolier touché par un projectile au large d'Oman, l'Iran affirme que d'autres navires ont heurté des mines et les États-Unis ont frappé un site de missiles des Gardiens de la révolution sur l'île de Qeshm : les risques maritimes et cyber restent élevés pour les entreprises belges."
+    "en": "A Qatari LNG tanker was hit by a projectile in the Strait of Hormuz on 14 December (UKMTO, Nakilat) and Iran's Guards claim two more tankers struck mines, so shipping, energy and cyber risk stay high for Belgian firms.",
+    "nl": "Een Qatarese lng-tanker werd op 14 december in de Straat van Hormuz door een projectiel getroffen (UKMTO, Nakilat) en de Iraanse Revolutionaire Garde claimt dat nog twee tankers op mijnen liepen, dus het scheepvaart-, energie- en cyberrisico blijft hoog voor Belgische bedrijven.",
+    "fr": "Un méthanier qatari a été touché par un projectile dans le détroit d'Ormuz le 14 décembre (UKMTO, Nakilat) et les Gardiens de la révolution affirment que deux autres pétroliers ont heurté des mines : les risques maritimes, énergétiques et cyber restent élevés pour les entreprises belges."
    },
    "gl": {
-    "en": "Brent settled near €78.80 a barrel on 14 December, close to four-month lows, as forecasts of a 2027 oil surplus outweigh new attacks in the Gulf and Houthi drones aimed at Saudi pipelines.",
-    "nl": "Brent sloot op 14 december rond 78,80 euro per vat, dicht bij het laagste peil in vier maanden, omdat verwachtingen van een olieoverschot in 2027 zwaarder wegen dan nieuwe aanvallen in de Golf en Houthi-drones op Saudische pijpleidingen.",
-    "fr": "Le Brent a clôturé vers 78,80 euros le baril le 14 décembre, près de ses plus bas de quatre mois, les prévisions d'excédent pétrolier en 2027 l'emportant sur les nouvelles attaques dans le Golfe et les drones houthis visant des oléoducs saoudiens."
+    "en": "Brent traded near €78.60 a barrel on 15 December, close to four-month lows, as forecasts of a 2027 oil surplus outweigh new attacks on tankers in the Gulf.",
+    "nl": "Brent noteerde op 15 december rond 78,60 euro per vat, dicht bij het laagste peil in vier maanden, omdat verwachtingen van een olieoverschot in 2027 zwaarder wegen dan nieuwe aanvallen op tankers in de Golf.",
+    "fr": "Le Brent s'échangeait vers 78,60 euros le baril le 15 décembre, près de ses plus bas de quatre mois, les prévisions d'excédent pétrolier en 2027 l'emportant sur les nouvelles attaques de pétroliers dans le Golfe."
    }
   },
   "social": {
@@ -37,17 +37,17 @@
     "fr": "La BNB s'attend à ce que la croissance ralentisse à 0,2 % au quatrième trimestre, après 0,3 % au troisième, la consommation des ménages fléchissant ; l'inflation était de 5,09 % en novembre (Statbel) et le Bureau du Plan prévoit 5,6 % en décembre."
    },
    "gl": {
-    "en": "Euro area inflation eased to 3.7% in November (Eurostat flash, 1 December) and Brent closed near €78.80 a barrel on 14 December; the ECB deposit rate stands at 2.50% ahead of its 17 December meeting.",
-    "nl": "De inflatie in de eurozone zakte in november naar 3,7% (snelle raming Eurostat, 1 december) en Brent sloot op 14 december rond 78,80 euro per vat; de depositorente van de ECB staat op 2,50% voor haar vergadering van 17 december.",
-    "fr": "L'inflation de la zone euro a reculé à 3,7 % en novembre (estimation rapide d'Eurostat, 1er décembre) et le Brent a clôturé vers 78,80 euros le baril le 14 décembre ; le taux de dépôt de la BCE est à 2,50 % avant sa réunion du 17 décembre."
+    "en": "Euro area inflation eased to 3.7% in November (Eurostat flash, 1 December) and Brent traded near €78.60 a barrel on 15 December; the ECB deposit rate stands at 2.50% ahead of its 17 December meeting.",
+    "nl": "De inflatie in de eurozone zakte in november naar 3,7% (snelle raming Eurostat, 1 december) en Brent noteerde op 15 december rond 78,60 euro per vat; de depositorente van de ECB staat op 2,50% voor haar vergadering van 17 december.",
+    "fr": "L'inflation de la zone euro a reculé à 3,7 % en novembre (estimation rapide d'Eurostat, 1er décembre) et le Brent s'échangeait vers 78,60 euros le baril le 15 décembre ; le taux de dépôt de la BCE est à 2,50 % avant sa réunion du 17 décembre."
    }
   },
   "fiscal": {
    "lv": 3,
    "be": {
-    "en": "The government has been in caretaker mode since 12 December with no 2027 budget; the N-VA will not back a dissolution motion at the 15 December plenary and Belgian 10-year yields rose on 14 December, so taxes and indexation rules stay open and provisional twelfths loom; the Commission sees a 5.2% deficit this year.",
-    "nl": "De regering zit sinds 12 december in lopende zaken zonder begroting 2027; de N-VA steunt in de plenaire zitting van 15 december geen motie tot ontbinding en de Belgische tienjarige rente steeg op 14 december, dus belastingen en indexeringsregels blijven open en voorlopige twaalfden dreigen; de Commissie ziet dit jaar een tekort van 5,2%.",
-    "fr": "Le gouvernement est en affaires courantes depuis le 12 décembre sans budget 2027 ; la N-VA ne soutiendra pas de motion de dissolution à la plénière du 15 décembre et le taux belge à dix ans a monté le 14 décembre : fiscalité et règles d'indexation restent ouvertes et des douzièmes provisoires se profilent ; la Commission prévoit un déficit de 5,2 % cette année."
+    "en": "The government has been in caretaker mode since 12 December with no 2027 budget; N-VA will not back dissolution, Vooruit says it is up to De Wever to ask for it, and the Chamber sits until 17 December before recess, so provisional twelfths loom from January; the Commission sees a 5.2% deficit this year.",
+    "nl": "De regering zit sinds 12 december in lopende zaken zonder begroting 2027; de N-VA steunt geen ontbinding, Vooruit zegt dat De Wever die moet vragen, en de Kamer vergadert tot 17 december voor het reces, dus voorlopige twaalfden dreigen vanaf januari; de Commissie ziet dit jaar een tekort van 5,2%.",
+    "fr": "Le gouvernement est en affaires courantes depuis le 12 décembre sans budget 2027 ; la N-VA ne soutient pas la dissolution, Vooruit estime que c'est à De Wever de la demander et la Chambre siège jusqu'au 17 décembre avant les vacances : des douzièmes provisoires se profilent dès janvier ; la Commission prévoit un déficit de 5,2 % cette année."
    }
   },
   "fr": {
@@ -129,9 +129,9 @@
     "other": 0
    },
    "brief": {
-    "en": "New tanker hit off Oman (UKMTO); US strikes IRGC site on Qeshm as Houthis target Saudi pipelines.",
-    "nl": "Nieuwe tanker getroffen bij Oman (UKMTO); VS treffen IRGC-site op Qeshm, Houthi's viseren Saudische pijpleidingen.",
-    "fr": "Nouveau pétrolier touché près d'Oman (UKMTO) ; frappe américaine sur Qeshm, les Houthis visent des oléoducs saoudiens."
+    "en": "Qatari LNG tanker hit in Hormuz on 14 December (UKMTO); Iran's Guards claim two more mine strikes.",
+    "nl": "Qatarese lng-tanker op 14 december getroffen in Hormuz (UKMTO); Iraanse Garde claimt nog twee mijntreffers.",
+    "fr": "Méthanier qatari touché à Ormuz le 14 décembre (UKMTO) ; les Gardiens iraniens revendiquent deux autres mines."
    },
    "thr": {
     "en": "Fuel and freight costs could jump again with any new attack on Gulf ports or tankers, and state-linked cyberattacks could hit a single payment or IT provider and halt sales overnight.",
@@ -158,9 +158,9 @@
     "other": 0
    },
    "brief": {
-    "en": "Caretaker government; N-VA will not back dissolution at the 15 December plenary, relaunch talks still open.",
-    "nl": "Regering in lopende zaken; N-VA steunt geen ontbinding in de plenaire van 15 december, herstart blijft mogelijk.",
-    "fr": "Gouvernement en affaires courantes ; la N-VA ne soutient pas la dissolution le 15 décembre, une relance reste possible."
+    "en": "Caretaker government; N-VA and Vooruit wait for each other on dissolution; Chamber sits until 17 December.",
+    "nl": "Regering in lopende zaken; N-VA en Vooruit wachten op elkaar voor ontbinding, de Kamer vergadert tot 17 december.",
+    "fr": "Gouvernement en affaires courantes ; N-VA et Vooruit s'attendent sur la dissolution, la Chambre siège jusqu'au 17 décembre."
    },
    "thr": {
     "en": "Weeks of stalemate, then possibly early elections and a long formation, could freeze public orders and new measures and leave 2027 tax and wage rules open well into spring.",
@@ -282,9 +282,9 @@
    "s": -1,
    "fn": "fleet",
    "ch": {
-    "en": "Statbel counted a record 633 bankruptcies in transport and storage from January to September (Logistiek.be); fuel stays volatile, with Brent near €78.80 a barrel on 14 December amid new Gulf attacks, and the Skeyes notice runs until 9 January.",
-    "nl": "Statbel telde van januari tot september een record van 633 faillissementen in vervoer en opslag (Logistiek.be); brandstof blijft volatiel, met Brent op 14 december rond 78,80 euro per vat te midden van nieuwe aanvallen in de Golf, en de aanzegging bij Skeyes loopt tot 9 januari.",
-    "fr": "Statbel a compté un record de 633 faillites dans le transport et l'entreposage de janvier à septembre (Logistiek.be) ; le carburant reste volatil, le Brent étant vers 78,80 euros le baril le 14 décembre sur fond de nouvelles attaques dans le Golfe, et le préavis chez skeyes court jusqu'au 9 janvier."
+    "en": "Statbel counted a record 633 bankruptcies in transport and storage from January to September (Logistiek.be); fuel stays volatile, with Brent near €78.60 a barrel on 15 December amid new Gulf attacks, and the Skeyes notice runs until 9 January.",
+    "nl": "Statbel telde van januari tot september een record van 633 faillissementen in vervoer en opslag (Logistiek.be); brandstof blijft volatiel, met Brent op 15 december rond 78,60 euro per vat te midden van nieuwe aanvallen in de Golf, en de aanzegging bij Skeyes loopt tot 9 januari.",
+    "fr": "Statbel a compté un record de 633 faillites dans le transport et l'entreposage de janvier à septembre (Logistiek.be) ; le carburant reste volatil, le Brent étant vers 78,60 euros le baril le 15 décembre sur fond de nouvelles attaques dans le Golfe, et le préavis chez skeyes court jusqu'au 9 janvier."
    },
    "op": {
     "en": "A clear fuel and index clause in rates, backed by route data, could turn cost increases into a fair, accepted price.",
@@ -428,12 +428,12 @@
    "u": "https://www.lavenir.net/actu/belgique/2026/12/09/lagriculture-approche-dun-point-de-rupture-une-manifestation-des-syndicats-agricoles-a-bruxelles-le-17-decembre-XMWP5AXOWNFRBDS3SWCCCGKTUU/"
   },
   {
-   "t": "Nation Thailand: Brent holds on 14 Dec on 2027 surplus outlook (15 Dec 2026)",
-   "u": "https://www.nationthailand.com/news/world/40074640"
+   "t": "News Karnataka: oil prices today, Brent near four-month lows (15 Dec 2026)",
+   "u": "https://newskarnataka.com/business/oil-prices-today-brent-crude-near-84/15122026/"
   },
   {
-   "t": "NewsLantern: US and Iran trade claims over tanker hit in Strait of Hormuz (15 Dec 2026)",
-   "u": "https://newslantern.com/news/24061/2026-12-15/us-and-iran-trade-claims-over-tanker-hit-in-strait-of-hormuz-as"
+   "t": "Free Malaysia Today/Reuters: LNG tanker hit in Strait of Hormuz, Iran says 2 tankers struck naval mines (15 Dec 2026)",
+   "u": "https://www.freemalaysiatoday.com/category/world/2026/12/15/lng-tanker-hit-in-strait-of-hormuz-iran-says-2-tankers-struck-naval-mines"
   }
  ],
  "levels": {
@@ -450,32 +450,32 @@
   "en": {
    "econ": "The NBB expects GDP growth to slow to 0.2% in the fourth quarter after 0.3% in the third, as household spending cools and business investment falls back after a one-off ICT boost; exports should support growth. Inflation eased to 5.09% in November (Statbel) and the Federal Planning Bureau expects 5.6% in December, with the pivot index exceeded this month. NBB business confidence fell to -14.7 in November and credit conditions are tighter.",
    "labour": "The Federal Planning Bureau expects the pivot index of 102.29 to be exceeded in December, so social benefits and civil servants' salaries would be indexed in March 2027; about one million private-sector employees get indexed wages in January. An index reform in the budget talks could still change 2027 wage costs. Bankruptcies stood at 1,130 in October (Statbel).",
-   "geo": "UKMTO reported a tanker struck by an unidentified projectile off Oman on 15 December, while Iran's navy and Revolutionary Guards claim further tankers hit mines east of the Strait of Hormuz, which is not independently confirmed. The US carried out 'self-defence' strikes on an IRGC missile site on Qeshm Island, and the Houthis claimed drone hits on East-West pipeline pumping stations in Saudi Arabia for a fourth day. Gulf shipping, energy prices and state-linked cyberattacks remain the main channels to Belgian firms.",
-   "politics": "Budget talks broke down on 12 December over about €10 billion in savings by 2029, with about €1 billion still disputed; the King accepted De Wever's resignation and the government handles current affairs. The N-VA said on 13 December it will not back a dissolution motion at the 15 December plenary, MR and Les Engagés also prefer more talks and CD&V says any new government would be a 'De Wever II', while Vooruit wants the savings package changed. Without dissolution, elections within 40 days are off the table for now and no formateur has been named.",
+   "geo": "UKMTO reported an outbound LNG tanker struck by an unidentified projectile 11 nautical miles west of Khasab, Oman, on 14 December, with an engine-room fire and the crew safe; Qatar's Nakilat said its vessel Al Kharsaah was hit in the Strait that day. Iran's Revolutionary Guards navy claims two more tankers caught fire after striking mines overnight, which is not independently confirmed, after US strikes on an IRGC missile site on Qeshm Island. Gulf shipping, energy prices and state-linked cyberattacks remain the main channels to Belgian firms.",
+   "politics": "Budget talks broke down on 12 December over about €10 billion in savings by 2029, with about €1 billion still disputed; the King accepted De Wever's resignation and the government handles current affairs. N-VA will not back a dissolution motion, while Vooruit's Vandenbroucke said on 15 December that De Wever alone asked for the resignation, so it is up to him to propose dissolution, and that elections could be a 'catastrophe'; Anders says a majority with it instead of Vooruit is 'doable'. The Chamber sits from 15 to 17 December; if it votes dissolution this week, elections could fall on 24 or 31 January, otherwise in March.",
    "fiscal": "The coalition aimed at a €10 billion effort by 2029; about €1 billion stayed open, notably on indexation and a contribution from the wealthiest. With the government in caretaker mode, no 2027 budget is adopted and provisional twelfths are likely from January: what is fixed by law or contract continues, new measures wait. Belgian 10-year yields rose on 14 December while other European yields fell; the Commission sees a 5.2% deficit this year and debt above 110% of GDP.",
    "social": "Unions reacted sharply to the government's fall on 12 December, but no new national strike is announced for this week; employers and unions have no deal on wage indexation and meet again on 6 January. The Skeyes air-traffic notice by ACV Transcom and VSOA runs until 9 January, with no strike day fixed. Bankruptcies stood at 1,130 in October (Statbel).",
    "fr": "On 14 December the Assembly rejected all four left-wing censure motions (130 and 172 votes on the social security budget, 125 and 166 on the state budget, 288 needed) as the RN abstained; Lecornu then used 49.3 on both spending parts. Two more motions come on 17 December and final adoption is aimed for 18 December. The deficit target stays 5% of GDP for 2027, and tax on large companies' profits rises by a further €700 million.",
-   "gl": "Brent settled at about €78.80 a barrel on 14 December, near its lowest since August, as forecasts of a 2027 surplus outweigh fresh Gulf attacks and Saudi output cuts of more than 10% in November (OPEC). Iraq resumed a pipeline to Turkey and Qatar says US-Iran mediation continues. Euro area inflation eased to 3.7% in November (Eurostat flash); the ECB meets on 17 December."
+   "gl": "Brent traded near €78.60 a barrel on 15 December, close to four-month lows, after falling more than 7% last week, as forecasts of a 2027 surplus outweigh fresh Gulf attacks and Saudi output cuts of more than 10% in November (OPEC). Qatar says US-Iran mediation continues. Euro area inflation eased to 3.7% in November (Eurostat flash); the ECB meets on 17 December."
   },
   "nl": {
    "econ": "De NBB verwacht dat de bbp-groei in het vierde kwartaal vertraagt tot 0,2%, na 0,3% in het derde, omdat de gezinsconsumptie afkoelt en de bedrijfsinvesteringen terugvallen na een eenmalige ICT-piek; de uitvoer zou de groei ondersteunen. De inflatie zakte in november naar 5,09% (Statbel) en het Federaal Planbureau verwacht 5,6% in december, met een overschrijding van de spilindex deze maand. Het NBB-ondernemersvertrouwen viel in november naar -14,7 en de kredietvoorwaarden zijn strenger.",
    "labour": "Het Federaal Planbureau verwacht dat de spilindex van 102,29 in december wordt overschreden, zodat sociale uitkeringen en ambtenarenlonen in maart 2027 zouden stijgen; ongeveer een miljoen werknemers in de privésector krijgen in januari een indexering. Een indexhervorming in de begrotingsgesprekken kan de loonkosten voor 2027 nog wijzigen. In oktober waren er 1.130 faillissementen (Statbel).",
-   "geo": "UKMTO meldde op 15 december een tanker die voor de kust van Oman door een onbekend projectiel werd getroffen, terwijl de Iraanse marine en Revolutionaire Garde claimen dat nog meer tankers ten oosten van de Straat van Hormuz op mijnen liepen, wat niet onafhankelijk bevestigd is. De VS voerden 'zelfverdedigingsaanvallen' uit op een rakettenbasis van de Garde op het eiland Qeshm, en de Houthi's claimden voor de vierde dag op rij droneaanvallen op pompstations van de Oost-Westpijpleiding in Saudi-Arabië. Scheepvaart in de Golf, energieprijzen en cyberaanvallen met staatsbanden blijven de belangrijkste kanalen naar Belgische bedrijven.",
-   "politics": "De begrotingsgesprekken sprongen op 12 december af op ongeveer 10 miljard euro besparingen tegen 2029, waarvan nog ongeveer 1 miljard betwist; de koning aanvaardde het ontslag van De Wever en de regering handelt de lopende zaken af. De N-VA zei op 13 december in de plenaire zitting van 15 december geen motie tot ontbinding te steunen, MR en Les Engagés willen ook verder praten en CD&V zegt dat een nieuwe regering een 'De Wever II' zou zijn, terwijl Vooruit het besparingspakket anders wil. Zonder ontbinding zijn verkiezingen binnen 40 dagen voorlopig van de baan en is er nog geen formateur.",
+   "geo": "UKMTO meldde dat een uitvarende lng-tanker op 14 december 11 zeemijl ten westen van Khasab (Oman) door een onbekend projectiel werd getroffen, met brand in de machinekamer en de bemanning veilig; het Qatarese Nakilat zei dat zijn schip Al Kharsaah die dag in de Straat werd geraakt. De marine van de Iraanse Revolutionaire Garde claimt dat 's nachts nog twee tankers in brand vlogen na een mijntreffer, wat niet onafhankelijk bevestigd is, na Amerikaanse aanvallen op een rakettenbasis van de Garde op het eiland Qeshm. Scheepvaart in de Golf, energieprijzen en cyberaanvallen met staatsbanden blijven de belangrijkste kanalen naar Belgische bedrijven.",
+   "politics": "De begrotingsgesprekken sprongen op 12 december af op ongeveer 10 miljard euro besparingen tegen 2029, waarvan nog ongeveer 1 miljard betwist; de koning aanvaardde het ontslag van De Wever en de regering handelt de lopende zaken af. De N-VA steunt geen motie tot ontbinding, terwijl Vandenbroucke (Vooruit) op 15 december zei dat De Wever alleen het ontslag vroeg en dus zelf de ontbinding moet voorstellen, en dat verkiezingen een 'catastrofe' zouden kunnen zijn; Anders noemt een meerderheid met Anders in plaats van Vooruit 'doenbaar'. De Kamer vergadert van 15 tot 17 december; bij een ontbinding deze week kunnen verkiezingen op 24 of 31 januari vallen, anders in maart.",
    "fiscal": "De coalitie mikte op een inspanning van 10 miljard euro tegen 2029; ongeveer 1 miljard bleef open, vooral over indexering en een bijdrage van de rijksten. Met een regering in lopende zaken is er geen begroting 2027 en worden voorlopige twaalfden vanaf januari waarschijnlijk: wat wettelijk of contractueel vastligt loopt door, nieuwe maatregelen wachten. De Belgische tienjarige rente steeg op 14 december terwijl andere Europese rentes daalden; de Commissie ziet dit jaar een tekort van 5,2% en een schuld boven 110% van het bbp.",
    "social": "De vakbonden reageerden scherp op de val van de regering op 12 december, maar voor deze week is geen nieuwe nationale staking aangekondigd; werkgevers en vakbonden hebben geen akkoord over de loonindexering en zien elkaar opnieuw op 6 januari. De aanzegging van ACV Transcom en VSOA bij Skeyes loopt tot 9 januari, zonder vastgelegde stakingsdag. In oktober waren er 1.130 faillissementen (Statbel).",
    "fr": "Op 14 december verwierp de Assemblee alle vier de moties van wantrouwen van links (130 en 172 stemmen over de socialezekerheidsbegroting, 125 en 166 over de staatsbegroting, 288 nodig) omdat het RN niet meestemde; Lecornu zette daarna artikel 49.3 in voor beide uitgavendelen. Op 17 december volgen nog twee moties en definitieve goedkeuring is beoogd op 18 december. Het tekortdoel blijft 5% van het bbp in 2027 en de belasting op de winst van grote bedrijven stijgt met nog eens 700 miljoen euro.",
-   "gl": "Brent sloot op 14 december rond 78,80 euro per vat, dicht bij het laagste peil sinds augustus, omdat verwachtingen van een overschot in 2027 zwaarder wegen dan nieuwe aanvallen in de Golf en Saudische productiebeperkingen van meer dan 10% in november (OPEC). Irak hervatte een pijpleiding naar Turkije en Qatar zegt dat de bemiddeling tussen de VS en Iran doorgaat. De inflatie in de eurozone zakte in november naar 3,7% (snelle raming Eurostat); de ECB vergadert op 17 december."
+   "gl": "Brent noteerde op 15 december rond 78,60 euro per vat, dicht bij het laagste peil in vier maanden, na een daling van meer dan 7% vorige week, omdat verwachtingen van een overschot in 2027 zwaarder wegen dan nieuwe aanvallen in de Golf en Saudische productiebeperkingen van meer dan 10% in november (OPEC). Qatar zegt dat de bemiddeling tussen de VS en Iran doorgaat. De inflatie in de eurozone zakte in november naar 3,7% (snelle raming Eurostat); de ECB vergadert op 17 december."
   },
   "fr": {
    "econ": "La BNB s'attend à un ralentissement de la croissance du PIB à 0,2 % au quatrième trimestre, après 0,3 % au troisième, la consommation des ménages fléchissant et l'investissement des entreprises reculant après un pic ponctuel dans les TIC ; les exportations devraient soutenir la croissance. L'inflation a reculé à 5,09 % en novembre (Statbel) et le Bureau fédéral du Plan prévoit 5,6 % en décembre, avec un dépassement de l'indice-pivot ce mois-ci. La confiance des chefs d'entreprise (BNB) est tombée à -14,7 en novembre et les conditions de crédit se sont durcies.",
    "labour": "Le Bureau fédéral du Plan s'attend à un dépassement de l'indice-pivot de 102,29 en décembre, de sorte que les allocations sociales et les traitements publics seraient indexés en mars 2027 ; environ un million de salariés du privé sont indexés en janvier. Une réforme de l'index dans les négociations budgétaires pourrait encore modifier les coûts salariaux 2027. On a compté 1 130 faillites en octobre (Statbel).",
-   "geo": "L'UKMTO a signalé le 15 décembre un pétrolier touché par un projectile non identifié au large d'Oman, tandis que la marine iranienne et les Gardiens de la révolution affirment que d'autres pétroliers ont heurté des mines à l'est du détroit d'Ormuz, sans confirmation indépendante. Les États-Unis ont mené des frappes « d'autodéfense » contre un site de missiles des Gardiens sur l'île de Qeshm, et les Houthis ont revendiqué pour le quatrième jour des frappes de drones sur des stations de pompage de l'oléoduc Est-Ouest en Arabie saoudite. Le transport maritime dans le Golfe, les prix de l'énergie et les cyberattaques liées à des États restent les principaux canaux vers les entreprises belges.",
-   "politics": "Les négociations budgétaires ont échoué le 12 décembre sur environ 10 milliards d'euros d'économies d'ici 2029, dont environ 1 milliard encore disputé ; le Roi a accepté la démission de De Wever et le gouvernement expédie les affaires courantes. La N-VA a annoncé le 13 décembre qu'elle ne soutiendra pas de motion de dissolution à la plénière du 15 décembre, le MR et Les Engagés préfèrent aussi poursuivre les discussions et le CD&V estime qu'un nouveau gouvernement serait un « De Wever II », tandis que Vooruit veut un autre paquet d'économies. Sans dissolution, des élections dans les 40 jours sont écartées pour l'instant et aucun formateur n'est désigné.",
+   "geo": "L'UKMTO a signalé qu'un méthanier sortant a été touché le 14 décembre par un projectile non identifié à 11 milles nautiques à l'ouest de Khasab (Oman), avec un incendie en salle des machines et l'équipage sain et sauf ; le qatari Nakilat a indiqué que son navire Al Kharsaah avait été touché ce jour-là dans le détroit. La marine des Gardiens de la révolution affirme que deux autres pétroliers ont pris feu après avoir heurté des mines dans la nuit, sans confirmation indépendante, après des frappes américaines sur un site de missiles des Gardiens sur l'île de Qeshm. Le transport maritime dans le Golfe, les prix de l'énergie et les cyberattaques liées à des États restent les principaux canaux vers les entreprises belges.",
+   "politics": "Les négociations budgétaires ont échoué le 12 décembre sur environ 10 milliards d'euros d'économies d'ici 2029, dont environ 1 milliard encore disputé ; le Roi a accepté la démission de De Wever et le gouvernement expédie les affaires courantes. La N-VA ne soutient pas de motion de dissolution, tandis que Frank Vandenbroucke (Vooruit) a déclaré le 15 décembre que De Wever a demandé seul la démission et que c'est donc à lui de proposer la dissolution, des élections pouvant être une « catastrophe » ; Anders juge « faisable » une majorité avec lui au lieu de Vooruit. La Chambre siège du 15 au 17 décembre ; en cas de dissolution cette semaine, les élections pourraient avoir lieu le 24 ou le 31 janvier, sinon en mars.",
    "fiscal": "La coalition visait un effort de 10 milliards d'euros d'ici 2029 ; environ un milliard restait ouvert, notamment sur l'indexation et une contribution des plus riches. Avec un gouvernement en affaires courantes, aucun budget 2027 n'est adopté et des douzièmes provisoires sont probables dès janvier : ce qui est fixé par la loi ou un contrat continue, les nouvelles mesures attendent. Le taux belge à dix ans a monté le 14 décembre alors que les autres taux européens baissaient ; la Commission prévoit un déficit de 5,2 % cette année et une dette supérieure à 110 % du PIB.",
    "social": "Les syndicats ont vivement réagi à la chute du gouvernement le 12 décembre, mais aucune nouvelle grève nationale n'est annoncée cette semaine ; patronat et syndicats n'ont pas d'accord sur l'indexation des salaires et se revoient le 6 janvier. Le préavis de la CSC Transcom et du SLFP chez skeyes court jusqu'au 9 janvier, sans jour de grève fixé. 1 130 faillites en octobre (Statbel).",
    "fr": "Le 14 décembre, l'Assemblée a rejeté les quatre motions de censure de la gauche (130 et 172 voix sur le budget de la Sécurité sociale, 125 et 166 sur celui de l'État, 288 requises), le RN ne les votant pas ; Lecornu a ensuite engagé le 49.3 sur les deux volets dépenses. Deux nouvelles motions suivent le 17 décembre et l'adoption définitive est visée le 18 décembre. L'objectif de déficit reste de 5 % du PIB en 2027 et l'impôt sur les bénéfices des grandes entreprises augmente encore de 700 millions d'euros.",
-   "gl": "Le Brent a clôturé vers 78,80 euros le baril le 14 décembre, près de son plus bas depuis août, les prévisions d'excédent en 2027 l'emportant sur les nouvelles attaques dans le Golfe et sur une baisse de plus de 10 % de la production saoudienne en novembre (OPEP). L'Irak a relancé un oléoduc vers la Turquie et le Qatar dit que la médiation entre les États-Unis et l'Iran se poursuit. L'inflation de la zone euro a reculé à 3,7 % en novembre (estimation rapide d'Eurostat) ; la BCE se réunit le 17 décembre."
+   "gl": "Le Brent s'échangeait vers 78,60 euros le baril le 15 décembre, près de ses plus bas de quatre mois, après une baisse de plus de 7 % la semaine dernière, les prévisions d'excédent en 2027 l'emportant sur les nouvelles attaques dans le Golfe et sur une baisse de plus de 10 % de la production saoudienne en novembre (OPEP). Le Qatar dit que la médiation entre les États-Unis et l'Iran se poursuit. L'inflation de la zone euro a reculé à 3,7 % en novembre (estimation rapide d'Eurostat) ; la BCE se réunit le 17 décembre."
   }
  },
  "sources": [
@@ -508,12 +508,12 @@
    "u": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
   },
   {
-   "t": "Bruzz: after the fall of the De Wever government, N-VA does not want to dissolve the Chamber for now (13 Dec 2026)",
-   "u": "https://www.bruzz.be/actua/politiek/na-val-regering-de-wever-n-va-wil-kamer-voorlopig-niet-ontbinden-2026-12-13"
+   "t": "L'Avenir/Belga: Vandenbroucke, De Wever alone asked for the resignation, up to him to propose dissolution (15 Dec 2026)",
+   "u": "https://www.lavenir.net/actu/belgique/2026/12/15/chute-du-gouvernement-le-premier-ministre-de-wever-a-demande-seul-la-demission-a-lui-de-proposer-la-dissolution-selon-vandenbroucke-P6V5XIRLVZD25LZQLIQ5QZARFI/"
   },
   {
-   "t": "La Libre: live, De Wever summoned to the Chamber, party reactions (14 Dec 2026)",
-   "u": "https://www.lalibre.be/belgique/politique-belge/2026/12/14/direct-le-comportement-de-bart-de-wever-pointe-du-doigt-par-conner-rousseau-tu-vas-refuser-ce-que-je-vais-mettre-sur-la-table-QFGPXY7GRFDAPBWDFWXJLJFWIM/"
+   "t": "Bruzz/Belga: Alexia Bertrand calls a federal majority with Anders instead of Vooruit 'doable' (15 Dec 2026)",
+   "u": "https://www.bruzz.be/actua/politiek/alexia-bertrand-noemt-federale-meerderheid-met-anders-plaats-van-vooruit-doenbaar-2026-12-15"
   },
   {
    "t": "LCP: 2027 budget, all four left-wing censure motions rejected, two new 49.3 (14 Dec 2026)",
