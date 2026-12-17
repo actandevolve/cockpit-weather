@@ -1,24 +1,24 @@
 {
  "v": 5,
- "asof": "2026-12-16T11:42:33Z",
+ "asof": "2026-12-17T05:42:34Z",
  "region": "BE",
  "headline": {
-  "en": "Storm warning on politics and fiscal security: Belgium's caretaker government has no 2027 budget, provisional twelfths are being prepared and the 10-year yield stays near 4%.",
-  "nl": "Stormwaarschuwing voor politiek en fiscale zekerheid: de Belgische regering in lopende zaken heeft geen begroting 2027, voorlopige twaalfden worden voorbereid en de tienjarige rente blijft rond 4%.",
-  "fr": "Alerte tempête sur la politique et la sécurité fiscale : le gouvernement belge en affaires courantes n'a pas de budget 2027, des douzièmes provisoires sont en préparation et le taux à dix ans reste proche de 4 %."
+  "en": "Storm warning on politics and fiscal security: Belgium's caretaker government has no 2027 budget, while new tanker attacks in the Gulf pushed oil up and the ECB is expected to raise rates today.",
+  "nl": "Stormwaarschuwing voor politiek en fiscale zekerheid: de Belgische regering in lopende zaken heeft geen begroting 2027, terwijl nieuwe aanvallen op tankers in de Golf de olieprijs opdreven en de ECB vandaag wellicht de rente verhoogt.",
+  "fr": "Alerte tempête sur la politique et la sécurité fiscale : le gouvernement belge en affaires courantes n'a pas de budget 2027, tandis que de nouvelles attaques de pétroliers dans le Golfe ont fait grimper le pétrole et que la BCE devrait relever ses taux aujourd'hui."
  },
  "climate": {
   "geo": {
    "lv": 2,
    "be": {
-    "en": "Iran claims five tankers hit mines in the Strait of Hormuz since 14 December and a second Qatari LNG tanker was damaged, so shipping, energy and cyber risk stay high for Belgian firms.",
-    "nl": "Iran beweert dat sinds 14 december vijf tankers op mijnen liepen in de Straat van Hormuz en een tweede Qatarese lng-tanker raakte beschadigd, dus het scheepvaart-, energie- en cyberrisico blijft hoog voor Belgische bedrijven.",
-    "fr": "L'Iran affirme que cinq pétroliers ont heurté des mines dans le détroit d'Ormuz depuis le 14 décembre et un deuxième méthanier qatari a été endommagé : les risques maritimes, énergétiques et cyber restent élevés pour les entreprises belges."
+    "en": "New attacks on tankers near Hormuz, Fujairah and Basra on 16 December keep the strait effectively closed, so energy, shipping and cyber risk stay high for Belgian firms.",
+    "nl": "Nieuwe aanvallen op tankers bij Hormuz, Fujairah en Basra op 16 december houden de zeestraat feitelijk dicht, dus het energie-, scheepvaart- en cyberrisico blijft hoog voor Belgische bedrijven.",
+    "fr": "De nouvelles attaques de pétroliers près d'Ormuz, de Fujaïrah et de Bassora le 16 décembre maintiennent le détroit de fait fermé : les risques énergétiques, maritimes et cyber restent élevés pour les entreprises belges."
    },
    "gl": {
-    "en": "Brent hovered around €78 a barrel on 16 December, near four-month lows, as tankers resume Gulf voyages, flows near pre-war levels and shipping rates hit a three-month low.",
-    "nl": "Brent schommelde op 16 december rond 78 euro per vat, dicht bij het laagste peil in vier maanden, nu tankers hun vaarten in de Golf hervatten, de stromen bijna op vooroorlogs niveau zitten en de vrachttarieven op een drie maanden laagte staan.",
-    "fr": "Le Brent évoluait autour de 78 euros le baril le 16 décembre, près de ses plus bas de quatre mois, les pétroliers reprenant leurs trajets dans le Golfe, les flux revenant près du niveau d'avant-guerre et les taux de fret touchant un plus bas de trois mois."
+    "en": "Brent rose about 3.7% to roughly €80.50 a barrel on 16 December after the attacks, ending its slide to four-month lows; war-risk insurance for a Hormuz transit remains very expensive.",
+    "nl": "Brent steeg op 16 december na de aanvallen met ongeveer 3,7% tot zo'n 80,50 euro per vat, waarmee de daling naar het laagste peil in vier maanden stopte; oorlogsrisicoverzekering voor een doorvaart door Hormuz blijft zeer duur.",
+    "fr": "Le Brent a gagné environ 3,7 % à quelque 80,50 euros le baril le 16 décembre après les attaques, mettant fin à sa glissade vers ses plus bas de quatre mois ; l'assurance risque de guerre pour un passage à Ormuz reste très chère."
    }
   },
   "social": {
@@ -37,9 +37,9 @@
     "fr": "La BNB s'attend à ce que la croissance ralentisse à 0,2 % au quatrième trimestre, la consommation des ménages fléchissant ; l'inflation était de 5,09 % en novembre (Statbel) et le Bureau du Plan prévoit 5,6 % en décembre."
    },
    "gl": {
-    "en": "Euro area inflation eased to 3.7% in November (Eurostat flash, 1 December); the ECB decides on rates on 17 December with its deposit rate at 2.50%.",
-    "nl": "De inflatie in de eurozone zakte in november naar 3,7% (snelle raming Eurostat, 1 december); de ECB beslist op 17 december over de rente, met een depositorente van 2,50%.",
-    "fr": "L'inflation de la zone euro a reculé à 3,7 % en novembre (estimation rapide d'Eurostat, 1er décembre) ; la BCE décide de ses taux le 17 décembre, avec un taux de dépôt à 2,50 %."
+    "en": "Euro area inflation was 3.7% in November (Eurostat flash, 1 December); the ECB decides today and is widely expected to raise its deposit rate from 2.50% to 2.75%.",
+    "nl": "De inflatie in de eurozone bedroeg 3,7% in november (snelle raming Eurostat, 1 december); de ECB beslist vandaag en zal de depositorente naar verwachting optrekken van 2,50% naar 2,75%.",
+    "fr": "L'inflation de la zone euro était de 3,7 % en novembre (estimation rapide d'Eurostat, 1er décembre) ; la BCE décide aujourd'hui et devrait relever son taux de dépôt de 2,50 % à 2,75 %."
    }
   },
   "fiscal": {
@@ -51,9 +51,9 @@
    }
   },
   "fr": {
-   "en": "The French Assembly debates four left-wing censure motions on 16 December, which the RN says it will not back, before a possible final reading of the 2027 state budget.",
-   "nl": "De Franse Assemblee debatteert op 16 december over vier moties van wantrouwen van links, die het RN niet zal steunen, voor een mogelijke definitieve lezing van de staatsbegroting 2027.",
-   "fr": "L'Assemblée nationale débat le 16 décembre de quatre motions de censure de la gauche, que le RN dit ne pas voter, avant une possible lecture définitive du budget de l'État 2027."
+   "en": "The censure motions against Prime Minister Lecornu failed on 16 December, so the 2027 budget texts pass the Assembly and return to the Senate, with tax rises for large companies on the way.",
+   "nl": "De moties van wantrouwen tegen premier Lecornu haalden het op 16 december niet, dus de begrotingsteksten 2027 raken door de Assemblee en gaan terug naar de Senaat, met belastingverhogingen voor grote bedrijven in het vooruitzicht.",
+   "fr": "Les motions de censure contre le Premier ministre Lecornu ont échoué le 16 décembre : les textes budgétaires 2027 passent l'Assemblée et repartent au Sénat, avec des hausses d'impôts pour les grandes entreprises à la clé."
   }
  },
  "themes": {
@@ -76,9 +76,9 @@
     "fr": "La BNB voit la croissance ralentir à 0,2 % au T4 ; inflation 5,09 % en novembre (Statbel)."
    },
    "thr": {
-    "en": "Cooling household spending, dearer credit and clients who pay late could squeeze cash over the winter.",
-    "nl": "Een afkoelende gezinsconsumptie, duurder krediet en klanten die laat betalen zouden de kas deze winter kunnen knellen.",
-    "fr": "Le ralentissement de la consommation, un crédit plus cher et des clients qui paient tard pourraient serrer la trésorerie cet hiver."
+    "en": "Cooling household spending, a likely ECB rate rise and clients who pay late could squeeze cash over the winter.",
+    "nl": "Afkoelende gezinsconsumptie, een wellicht hogere ECB-rente en klanten die laat betalen zouden de kaspositie deze winter kunnen knellen.",
+    "fr": "Une consommation qui fléchit, une probable hausse des taux de la BCE et des clients qui paient en retard pourraient tendre la trésorerie cet hiver."
    },
    "opp": {
     "en": "A clear indexation clause in quotes and close follow-up of receivables could protect margins, and a firm with a solid cash buffer could win orders that weaker rivals cannot take.",
@@ -129,9 +129,9 @@
     "other": 0
    },
    "brief": {
-    "en": "Iran claims five tankers mined in Hormuz since 14 December; Brent still near four-month lows.",
-    "nl": "Iran claimt sinds 14 december vijf tankers op mijnen in Hormuz; Brent blijft nabij vier maanden laagte.",
-    "fr": "L'Iran revendique cinq pétroliers minés à Ormuz depuis le 14 décembre ; Brent proche de ses plus bas."
+    "en": "New tanker attacks near Hormuz, Fujairah and Basra on 16 December; Brent up about 3.7%.",
+    "nl": "Nieuwe aanvallen op tankers bij Hormuz, Fujairah en Basra op 16 december; Brent ongeveer 3,7% hoger.",
+    "fr": "Nouvelles attaques de pétroliers près d'Ormuz, Fujaïrah et Bassora le 16 décembre ; Brent en hausse d'environ 3,7 %."
    },
    "thr": {
     "en": "Fuel and freight costs could jump again with any new attack on Gulf shipping, and state-linked cyberattacks could hit a single payment or IT provider and halt sales overnight.",
@@ -245,19 +245,19 @@
     "other": 0
    },
    "brief": {
-    "en": "Four censure motions debated on 16 December; RN says it will not vote them.",
-    "nl": "Vier moties van wantrouwen op 16 december; RN zegt ze niet te zullen steunen.",
-    "fr": "Quatre motions de censure débattues le 16 décembre ; le RN dit ne pas les voter."
+    "en": "Censure motions failed on 16 December; 2027 budget texts pass the Assembly and go to the Senate.",
+    "nl": "Moties van wantrouwen gestrand op 16 december; begrotingsteksten 2027 gaan naar de Senaat.",
+    "fr": "Motions de censure rejetées le 16 décembre ; les textes budgétaires 2027 partent au Sénat."
    },
    "thr": {
     "en": "Higher taxes on large companies and households in the 2027 budget could lead French clients to order later and pay more slowly.",
-    "nl": "Hogere belastingen voor grote bedrijven en gezinnen in de begroting 2027 zouden Franse klanten later kunnen doen bestellen en trager doen betalen.",
-    "fr": "La hausse des impôts des grandes entreprises et des ménages dans le budget 2027 pourrait amener les clients français à commander plus tard et à payer plus lentement."
+    "nl": "Hogere belastingen voor grote bedrijven en gezinnen in de Franse begroting 2027 zouden Franse klanten later kunnen doen bestellen en trager doen betalen.",
+    "fr": "La hausse des impôts des grandes entreprises et des ménages dans le budget 2027 pourrait pousser les clients français à commander plus tard et à payer plus lentement."
    },
    "opp": {
-    "en": "A stable offer with prices fixed for 2027 could stand out for French clients waiting on their budget.",
-    "nl": "Een stabiel aanbod met vaste prijzen voor 2027 zou kunnen opvallen bij Franse klanten die op hun begroting wachten.",
-    "fr": "Une offre stable aux prix fixés pour 2027 pourrait se démarquer auprès des clients français qui attendent leur budget."
+    "en": "With the budget nearly settled, a stable offer with prices fixed for 2027 could win French clients who now know their tax bill.",
+    "nl": "Nu de begroting bijna rond is, zou een stabiel aanbod met vaste prijzen voor 2027 Franse klanten kunnen overtuigen die hun belastingfactuur nu kennen.",
+    "fr": "Le budget étant presque bouclé, une offre stable aux prix fixés pour 2027 pourrait séduire des clients français qui connaissent désormais leur facture fiscale."
    }
   }
  },
@@ -282,9 +282,9 @@
    "s": -1,
    "fn": "fleet",
    "ch": {
-    "en": "Statbel counted a record 633 bankruptcies in transport and storage from January to September; Brent hovered around €78 a barrel on 16 December amid Gulf attacks, and the Skeyes notice runs until 9 January.",
-    "nl": "Statbel telde van januari tot september een record van 633 faillissementen in vervoer en opslag; Brent schommelde op 16 december rond 78 euro per vat te midden van aanvallen in de Golf, en de aanzegging bij Skeyes loopt tot 9 januari.",
-    "fr": "Statbel a recensé un record de 633 faillites dans le transport et l'entreposage de janvier à septembre ; le Brent évoluait autour de 78 euros le baril le 16 décembre sur fond d'attaques dans le Golfe, et le préavis skeyes court jusqu'au 9 janvier."
+    "en": "Statbel counted a record 633 bankruptcies in transport and storage from January to September; Brent rose to roughly €80.50 a barrel on 16 December after new Gulf attacks, and the Skeyes notice runs until 9 January.",
+    "nl": "Statbel telde van januari tot september een record van 633 faillissementen in vervoer en opslag; Brent steeg op 16 december tot zo'n 80,50 euro per vat na nieuwe aanvallen in de Golf, en de aanzegging bij Skeyes loopt tot 9 januari.",
+    "fr": "Statbel a recensé un record de 633 faillites dans le transport et l'entreposage de janvier à septembre ; le Brent est monté à quelque 80,50 euros le baril le 16 décembre après de nouvelles attaques dans le Golfe, et le préavis skeyes court jusqu'au 9 janvier."
    },
    "op": {
     "en": "A clear fuel and index clause in rates, backed by route data, could turn cost increases into a fair, accepted price.",
@@ -398,7 +398,32 @@
    }
   }
  },
- "local": [],
+ "local": [
+  {
+   "rg": "wal",
+   "lv": 1,
+   "sec": [
+    "transport",
+    "hospitality",
+    "prof"
+   ],
+   "x": {
+    "en": "Police at Charleroi airport filed a strike notice on 16 December; actions in the coming days could slow border checks, so extra travel time could be wise.",
+    "nl": "De politie op de luchthaven van Charleroi diende op 16 december een stakingsaanzegging in; acties de komende dagen zouden grenscontroles kunnen vertragen, dus extra reistijd kan verstandig zijn.",
+    "fr": "La police de l'aéroport de Charleroi a déposé un préavis de grève le 16 décembre ; des actions ces prochains jours pourraient ralentir les contrôles frontaliers, prévoir plus de temps pourrait être prudent."
+   }
+  },
+  {
+   "rg": "wal",
+   "lv": 1,
+   "sec": [],
+   "x": {
+    "en": "Subcontracted TEC bus drivers could take action on 17 December with a demonstration in Namur; staff relying on those buses could arrive late.",
+    "nl": "Onderaannemende TEC-buschauffeurs zouden op 17 december actie kunnen voeren met een betoging in Namen; personeel dat op die bussen rekent, zou later kunnen aankomen.",
+    "fr": "Les chauffeurs de bus sous-traitants du TEC pourraient mener une action le 17 décembre avec une manifestation à Namur ; le personnel dépendant de ces bus pourrait arriver en retard."
+   }
+  }
+ ],
  "sector_sources": [
   {
    "t": "Brussels Times: Belgian construction industry fears sluggish growth in coming years, Embuild (9 Dec 2026)",
@@ -417,16 +442,16 @@
    "u": "https://www.lavenir.net/actu/belgique/politique/2026/12/12/chute-du-gouvernement-en-belgique-la-demission-de-larizona-est-une-folie-selon-lucm-AQ5HCHVE2RCNVMBM3JL73JRIO4/"
   },
   {
-   "t": "Iran International: Iran's navy says fifth tanker struck a mine in Strait of Hormuz (14 Dec 2026)",
-   "u": "https://www.iranintl.com/en/202612140760"
+   "t": "Particle: ECB expected to raise deposit rate to 2.75% on 17 December (17 Dec 2026)",
+   "u": "https://particle.news/story/ecb-to-raise-deposit-rate-to-275-at-thursday-meeting"
   },
   {
-   "t": "Energy Connects/Bloomberg: oil holds near four-month low as Hormuz flows remain resilient (16 Dec 2026)",
-   "u": "https://www.energyconnects.com/news/oil/2026/december/oil-holds-near-four-month-low-as-hormuz-flows-remain-resilient/"
+   "t": "Aviation24: police unions threaten strike action at Charleroi airport (16 Dec 2026)",
+   "u": "https://www.aviation24.be/airports/brussels-south-charleroi-crl/police-strike-action-christmas-holidays/"
   },
   {
-   "t": "Transport Topics/Bloomberg: oil prices extend decline as Hormuz flows remain resilient (15 Dec 2026)",
-   "u": "https://www.ttnews.com/articles/oil-prices-flows-resilient"
+   "t": "Strike Tracker: strikes in Belgium, TEC subcontractors action in Namur (16 Dec 2026)",
+   "u": "https://striketracker.app/strikes-in-belgium"
   }
  ],
  "levels": {
@@ -443,32 +468,32 @@
   "en": {
    "econ": "The NBB expects growth to slow to 0.2% in the fourth quarter as household spending cools. Inflation was 5.09% in November (Statbel) and the Planning Bureau expects 5.6% in December, with the pivot index crossed. Late payments and dearer credit weigh on cash.",
    "labour": "About one million employees get an indexed wage in January after the pivot index is crossed in December. On 15 December the Chamber voted to let employees take leave for compelling reasons by the hour. Employers and unions meet again on 6 January.",
-   "geo": "Iran claims five tankers struck mines in the Strait of Hormuz since 14 December, which could not be verified, and a second Qatari LNG tanker was damaged. Tankers are resuming Gulf voyages and shipping rates are at a three-month low, so Brent stays near four-month lows. State-linked cyberattacks remain a risk for payment and IT providers.",
+   "geo": "On 16 December Iran's Revolutionary Guards claimed four tankers ablaze near Hormuz, drones hit tankers near Basra and ships were attacked off Fujairah; not all claims could be verified. Brent rose about 3.7% to roughly €80.50 a barrel. State-linked cyberattacks remain a risk for payment and IT providers.",
    "politics": "The De Wever government has been caretaker since 12 December after failing to agree the 2027 budget, with the gap put at up to €13 billion. No dissolution, election date or new coalition has been announced. A bill for provisional twelfths covering January to March reached the Chamber plenary on 15 December.",
    "fiscal": "Without a 2027 budget, provisional twelfths are planned for January to March. The 10-year yield stood at 4.01% on 15 December (Debt Agency), still below France. The Commission sees a 5.2% deficit in 2026 and 5.5% in 2027, with debt at 113.4% of GDP in 2027.",
    "social": "No national strike is announced this week after the non-profit strike of 10 December. The Skeyes air-traffic notice runs until 9 January. Social partners meet again on 6 January on wages.",
-   "fr": "The French Assembly debates four left-wing censure motions on 16 December after Prime Minister Lecornu used article 49.3 on the 2027 budgets. The RN says it will not vote them, so they look set to fail. A final reading of the state budget could follow, after which the tax rises for large companies and households would take effect.",
-   "gl": "Euro area inflation eased to 3.7% in November (Eurostat flash). The ECB meets on 17 December with its deposit rate at 2.50%. Brent hovers around €78 a barrel as a 2027 oil surplus is expected."
+   "fr": "Two censure motions against Prime Minister Lecornu failed on 16 December, as the RN abstained, after he used article 49.3 on the spending parts of the 2027 budgets. The texts now go back to the Senate before final votes. Tax rises for large companies and households would then take effect.",
+   "gl": "Euro area inflation was 3.7% in November (Eurostat flash). The ECB decides today and is expected to raise its deposit rate to 2.75%, with new staff projections. Brent rose to roughly €80.50 a barrel on 16 December after new Gulf attacks."
   },
   "nl": {
    "econ": "De NBB verwacht dat de groei in het vierde kwartaal vertraagt tot 0,2% omdat de gezinsconsumptie afkoelt. De inflatie bedroeg 5,09% in november (Statbel) en het Planbureau verwacht 5,6% in december, met overschrijding van de spilindex. Late betalingen en duurder krediet wegen op de kas.",
    "labour": "Ongeveer een miljoen werknemers krijgen in januari een geïndexeerd loon na de overschrijding van de spilindex in december. Op 15 december keurde de Kamer goed dat werknemers verlof om dwingende redenen per uur kunnen opnemen. Werkgevers en vakbonden zien elkaar opnieuw op 6 januari.",
-   "geo": "Iran beweert dat sinds 14 december vijf tankers op mijnen liepen in de Straat van Hormuz, wat niet bevestigd is, en een tweede Qatarese lng-tanker raakte beschadigd. Tankers hervatten hun vaarten in de Golf en de vrachttarieven staan op een drie maanden laagte, dus Brent blijft dicht bij het laagste peil in vier maanden. Cyberaanvallen met staatsbanden blijven een risico voor betaal- en IT-leveranciers.",
+   "geo": "Op 16 december claimden de Iraanse Revolutionaire Garde vier brandende tankers bij Hormuz, troffen drones tankers bij Basra en werden schepen bij Fujairah aangevallen; niet alle claims zijn bevestigd. Brent steeg ongeveer 3,7% tot zo'n 80,50 euro per vat. Cyberaanvallen met staatsbanden blijven een risico voor betaal- en IT-leveranciers.",
    "politics": "De regering-De Wever zit sinds 12 december in lopende zaken nadat ze geen akkoord vond over de begroting 2027, met een gat tot 13 miljard euro. Er is geen ontbinding, verkiezingsdatum of nieuwe coalitie aangekondigd. Een wetsontwerp met voorlopige twaalfden voor januari tot maart kwam op 15 december in de plenaire Kamer.",
    "fiscal": "Zonder begroting 2027 zijn voorlopige twaalfden gepland voor januari tot maart. De tienjarige rente stond op 4,01% op 15 december (Agentschap van de Schuld), nog onder Frankrijk. De Commissie ziet een tekort van 5,2% in 2026 en 5,5% in 2027, met een schuld van 113,4% van het bbp in 2027.",
    "social": "Na de non-profitstaking van 10 december is voor deze week geen nationale staking aangekondigd. De aanzegging bij luchtverkeersleider Skeyes loopt tot 9 januari. De sociale partners overleggen opnieuw op 6 januari over de lonen.",
-   "fr": "De Franse Assemblee debatteert op 16 december over vier moties van wantrouwen van links nadat premier Lecornu artikel 49.3 inzette voor de begrotingen 2027. Het RN zegt ze niet te steunen, dus ze lijken te stranden. Daarna kan een definitieve lezing van de staatsbegroting volgen, waarna de belastingverhogingen voor grote bedrijven en gezinnen ingaan.",
-   "gl": "De inflatie in de eurozone zakte in november naar 3,7% (snelle raming Eurostat). De ECB vergadert op 17 december met een depositorente van 2,50%. Brent noteert rond 78 euro per vat omdat een olieoverschot in 2027 verwacht wordt."
+   "fr": "Twee moties van wantrouwen tegen premier Lecornu haalden het op 16 december niet omdat het RN zich onthield, nadat hij artikel 49.3 inzette voor de uitgavendelen van de begrotingen 2027. De teksten gaan nu terug naar de Senaat voor de eindstemmingen. Daarna gaan de belastingverhogingen voor grote bedrijven en gezinnen in.",
+   "gl": "De inflatie in de eurozone bedroeg 3,7% in november (snelle raming Eurostat). De ECB beslist vandaag en zal de depositorente naar verwachting optrekken naar 2,75%, met nieuwe stafprojecties. Brent steeg op 16 december tot zo'n 80,50 euro per vat na nieuwe aanvallen in de Golf."
   },
   "fr": {
    "econ": "La BNB s'attend à ce que la croissance ralentisse à 0,2 % au quatrième trimestre, la consommation des ménages fléchissant. L'inflation était de 5,09 % en novembre (Statbel) et le Bureau du Plan prévoit 5,6 % en décembre, avec le dépassement de l'indice-pivot. Les retards de paiement et un crédit plus cher pèsent sur la trésorerie.",
    "labour": "Environ un million de salariés verront leur salaire indexé en janvier après le dépassement de l'indice-pivot en décembre. Le 15 décembre, la Chambre a voté pour permettre aux salariés de prendre le congé pour motif impérieux à l'heure. Patronat et syndicats se revoient le 6 janvier.",
-   "geo": "L'Iran affirme que cinq pétroliers ont heurté des mines dans le détroit d'Ormuz depuis le 14 décembre, sans confirmation, et un deuxième méthanier qatari a été endommagé. Les pétroliers reprennent leurs trajets dans le Golfe et les taux de fret sont au plus bas depuis trois mois, si bien que le Brent reste près de ses plus bas de quatre mois. Les cyberattaques liées à des États restent un risque pour les prestataires de paiement et informatiques.",
+   "geo": "Le 16 décembre, les Gardiens de la révolution iraniens ont revendiqué quatre pétroliers en feu près d'Ormuz, des drones ont touché des pétroliers près de Bassora et des navires ont été attaqués au large de Fujaïrah ; toutes les revendications ne sont pas vérifiées. Le Brent a gagné environ 3,7 % à quelque 80,50 euros le baril. Les cyberattaques liées à des États restent un risque pour les prestataires de paiement et d'IT.",
    "politics": "Le gouvernement De Wever est en affaires courantes depuis le 12 décembre faute d'accord sur le budget 2027, l'écart étant chiffré jusqu'à 13 milliards d'euros. Aucune dissolution, date d'élection ou nouvelle coalition n'est annoncée. Un projet de douzièmes provisoires pour janvier à mars est arrivé en plénière de la Chambre le 15 décembre.",
    "fiscal": "Sans budget 2027, des douzièmes provisoires sont prévus pour janvier à mars. Le taux à dix ans était de 4,01 % le 15 décembre (Agence de la Dette), toujours sous la France. La Commission prévoit un déficit de 5,2 % en 2026 et 5,5 % en 2027, avec une dette de 113,4 % du PIB en 2027.",
    "social": "Aucune grève nationale n'est annoncée cette semaine après la grève du non-marchand du 10 décembre. Le préavis chez skeyes court jusqu'au 9 janvier. Les partenaires sociaux se revoient le 6 janvier sur les salaires.",
-   "fr": "L'Assemblée nationale débat le 16 décembre de quatre motions de censure de la gauche après le recours de Sébastien Lecornu au 49.3 sur les budgets 2027. Le RN dit ne pas les voter, elles semblent donc vouées à l'échec. Une lecture définitive du budget de l'État pourrait suivre, puis les hausses d'impôts des grandes entreprises et des ménages s'appliqueraient.",
-   "gl": "L'inflation de la zone euro a reculé à 3,7 % en novembre (estimation rapide d'Eurostat). La BCE se réunit le 17 décembre avec un taux de dépôt à 2,50 %. Le Brent s'échange autour de 78 euros le baril, un excédent pétrolier étant attendu en 2027."
+   "fr": "Deux motions de censure contre Sébastien Lecornu ont échoué le 16 décembre, le RN s'abstenant, après le recours au 49.3 sur les parties dépenses des budgets 2027. Les textes repartent au Sénat avant les votes finaux. Les hausses d'impôts des grandes entreprises et des ménages s'appliqueraient ensuite.",
+   "gl": "L'inflation de la zone euro était de 3,7 % en novembre (estimation rapide d'Eurostat). La BCE décide aujourd'hui et devrait relever son taux de dépôt à 2,75 %, avec de nouvelles projections. Le Brent est monté à quelque 80,50 euros le baril le 16 décembre après de nouvelles attaques dans le Golfe."
   }
  },
  "sources": [
@@ -493,8 +518,8 @@
    "u": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
   },
   {
-   "t": "ECB: euro reference rate, 1 EUR = 1.0733 USD (15 Dec 2026)",
-   "u": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+   "t": "ECB: euro reference rate, 1 EUR = 1.0704 USD (16 Dec 2026)",
+   "u": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
   },
   {
    "t": "L'Avenir/Belga: the Chamber eases leave for compelling reasons, Verlinden motion dropped (15 Dec 2026)",
@@ -505,12 +530,12 @@
    "u": "https://www.debtagency.be/nl"
   },
   {
-   "t": "Mancho: fall of the De Wever government, provisional credits for January–March (16 Dec 2026)",
-   "u": "https://mancho.be/2026/12/16/val-regering-de-wever-dit-zijn-de-echte-gevolgen-voor-onze-portefeuille/"
+   "t": "CTOL/Reuters: oil jumps over 3% as tanker attacks reach Gulf transfer hubs (16 Dec 2026)",
+   "u": "https://www.ctol.digital/news/strait-of-hormuz-tanker-attacks-gulf-oil-exports-freight-insurance-december-2026/"
   },
   {
-   "t": "Entrevue: Lecornu faces four new censure motions, RN will not vote them (16 Dec 2026)",
-   "u": "https://entrevue.fr/politique/budget-lecornu-affronte-quatre-nouvelles-motions-de-censure-le-rn-confirme/"
+   "t": "Boursorama/Reuters: censure motions against Lecornu on the budget fail (16 Dec 2026)",
+   "u": "https://www.boursorama.com/actualite-economique/actualites/france-les-motions-de-censure-contre-lecornu-sur-le-budget-echouent-elles-aussi-90904386d10204519248c1dfea53538f"
   }
  ]
 }
