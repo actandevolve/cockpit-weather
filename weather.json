@@ -1,32 +1,32 @@
 {
  "v": 5,
- "asof": "2026-12-17T11:41:26Z",
+ "asof": "2026-12-18T05:45:27Z",
  "region": "BE",
  "headline": {
-  "en": "Storm warning on politics and fiscal security: the caretaker government asks the Chamber today to vote provisional twelfths instead of a 2027 budget, while new tanker attacks lift oil and the ECB is expected to raise rates.",
-  "nl": "Stormwaarschuwing voor politiek en fiscale zekerheid: de regering in lopende zaken laat de Kamer vandaag voorlopige twaalfden stemmen in plaats van een begroting 2027, terwijl nieuwe aanvallen op tankers de olieprijs opdrijven en de ECB wellicht de rente verhoogt.",
-  "fr": "Alerte tempête sur la politique et la sécurité fiscale : le gouvernement en affaires courantes fait voter aujourd'hui des douzièmes provisoires à la Chambre au lieu d'un budget 2027, tandis que de nouvelles attaques de pétroliers font monter le pétrole et que la BCE devrait relever ses taux."
+  "en": "Storm warning on politics and fiscal security: De Wever opened the way to early elections, likely in spring, as the Chamber voted provisional twelfths for January to March, while the ECB raised rates and new tanker attacks lift oil.",
+  "nl": "Stormwaarschuwing voor politiek en fiscale zekerheid: De Wever opende de weg naar vervroegde verkiezingen, wellicht in de lente, terwijl de Kamer voorlopige twaalfden voor januari tot maart stemde, de ECB de rente verhoogde en nieuwe aanvallen op tankers de olieprijs opdrijven.",
+  "fr": "Alerte tempête sur la politique et la sécurité fiscale : De Wever a ouvert la voie à des élections anticipées, sans doute au printemps, tandis que la Chambre a voté des douzièmes provisoires de janvier à mars, que la BCE a relevé ses taux et que de nouvelles attaques de pétroliers font monter le pétrole."
  },
  "climate": {
   "geo": {
    "lv": 2,
    "be": {
-    "en": "New attacks on tankers near Hormuz, Fujairah and Basra on 16 December keep the strait effectively closed, so energy, shipping and cyber risk stay high for Belgian firms.",
-    "nl": "Nieuwe aanvallen op tankers bij Hormuz, Fujairah en Basra op 16 december houden de zeestraat feitelijk dicht, dus het energie-, scheepvaart- en cyberrisico blijft hoog voor Belgische bedrijven.",
-    "fr": "De nouvelles attaques de pétroliers près d'Ormuz, de Fujaïrah et de Bassora le 16 décembre maintiennent le détroit de fait fermé : les risques énergétiques, maritimes et cyber restent élevés pour les entreprises belges."
+    "en": "Five tanker attacks in the Gulf on 17 December pushed Brent up about 5% this week, so energy, freight and cyber risk stay high for Belgian firms; stolen hotel booking data now feeds credible phishing (Safeonweb).",
+    "nl": "Vijf aanvallen op tankers in de Golf op 17 december duwden Brent deze week ongeveer 5% hoger, dus energie-, vracht- en cyberrisico blijven hoog voor Belgische bedrijven; gestolen hotelboekingsgegevens voeden nu geloofwaardige phishing (Safeonweb).",
+    "fr": "Cinq attaques de pétroliers dans le Golfe le 17 décembre ont fait grimper le Brent d'environ 5 % cette semaine : énergie, fret et risque cyber restent élevés pour les entreprises belges, et des données de réservations hôtelières volées alimentent un phishing crédible (Safeonweb)."
    },
    "gl": {
-    "en": "After attacks on three tankers off the United Arab Emirates, Brent rose again on 17 December to about €82 a barrel; war-risk insurance for a Hormuz transit remains very expensive.",
-    "nl": "Na aanvallen op drie tankers voor de kust van de Verenigde Arabische Emiraten steeg Brent op 17 december opnieuw tot ongeveer 82 euro per vat; oorlogsrisicoverzekering voor een doorvaart door Hormuz blijft erg duur.",
-    "fr": "Après des attaques contre trois pétroliers au large des Émirats arabes unis, le Brent a encore monté le 17 décembre à environ 82 euros le baril ; l'assurance risque de guerre pour un passage par Ormuz reste très chère."
+    "en": "Attacks on Gulf shipping are the most frequent since the Iran war began, yet Gulf exports stay near pre-war levels and the IEA still expects a supply surplus in 2027.",
+    "nl": "De aanvallen op de scheepvaart in de Golf zijn de talrijkste sinds het begin van de oorlog met Iran, maar de export uit de Golf blijft dicht bij het vooroorlogse niveau en het IEA verwacht in 2027 nog steeds een aanbodoverschot.",
+    "fr": "Les attaques contre la navigation dans le Golfe sont les plus nombreuses depuis le début de la guerre avec l'Iran, mais les exportations du Golfe restent proches du niveau d'avant-guerre et l'AIE prévoit toujours un excédent d'offre en 2027."
    }
   },
   "social": {
    "lv": 1,
    "be": {
-    "en": "No national strike is announced this week; employers and unions meet again on 6 January on wages, the Skeyes strike notice runs until 9 January, and bankruptcies stood at 1,130 in October (Statbel).",
-    "nl": "Voor deze week is geen nationale staking aangekondigd; werkgevers en vakbonden zien elkaar op 6 januari opnieuw over de lonen, de stakingsaanzegging bij Skeyes loopt tot 9 januari en in oktober waren er 1.130 faillissementen (Statbel).",
-    "fr": "Aucune grève nationale n'est annoncée cette semaine ; patronat et syndicats se revoient le 6 janvier sur les salaires, le préavis de grève chez skeyes court jusqu'au 9 janvier et l'on comptait 1 130 faillites en octobre (Statbel)."
+    "en": "No national strike is announced this week; the Skeyes air-traffic notice runs until 9 January, social partners meet again on 6 January, and bankruptcies stood at 1,130 in October (Statbel).",
+    "nl": "Er is deze week geen nationale staking aangekondigd; de stakingsaanzegging bij Skeyes loopt tot 9 januari, de sociale partners zien elkaar opnieuw op 6 januari en er waren 1.130 faillissementen in oktober (Statbel).",
+    "fr": "Aucune grève nationale n'est annoncée cette semaine ; le préavis chez Skeyes court jusqu'au 9 janvier, les partenaires sociaux se revoient le 6 janvier et l'on comptait 1 130 faillites en octobre (Statbel)."
    }
   },
   "econ": {
@@ -34,26 +34,26 @@
    "be": {
     "en": "The NBB expects growth to slow to 0.2% in the fourth quarter as household spending cools; inflation was 5.09% in November (Statbel) and the Planning Bureau sees 5.6% in December.",
     "nl": "De NBB verwacht dat de groei in het vierde kwartaal vertraagt tot 0,2% omdat de gezinsconsumptie afkoelt; de inflatie bedroeg 5,09% in november (Statbel) en het Planbureau verwacht 5,6% in december.",
-    "fr": "La BNB s'attend à ce que la croissance ralentisse à 0,2 % au quatrième trimestre, la consommation des ménages fléchissant ; l'inflation était de 5,09 % en novembre (Statbel) et le Bureau du Plan prévoit 5,6 % en décembre."
+    "fr": "La BNB s'attend à un ralentissement de la croissance à 0,2 % au quatrième trimestre, la consommation des ménages se tassant ; l'inflation était de 5,09 % en novembre (Statbel) et le Bureau du Plan prévoit 5,6 % en décembre."
    },
    "gl": {
-    "en": "Euro area inflation was 3.7% in November (Eurostat flash, 1 December); the ECB decides today and is widely expected to raise its deposit rate from 2.50% to 2.75%.",
-    "nl": "De inflatie in de eurozone bedroeg 3,7% in november (snelle raming Eurostat, 1 december); de ECB beslist vandaag en zal de depositorente naar verwachting optrekken van 2,50% naar 2,75%.",
-    "fr": "L'inflation de la zone euro était de 3,7 % en novembre (estimation rapide d'Eurostat, 1er décembre) ; la BCE décide aujourd'hui et devrait relever son taux de dépôt de 2,50 % à 2,75 %."
+    "en": "The ECB raised its deposit rate from 2.50% to 2.75% on 17 December, effective 23 December, and its staff now see euro area inflation at 3.1% in 2027 and growth at 1.4%.",
+    "nl": "De ECB verhoogde op 17 december haar depositorente van 2,50% naar 2,75%, van kracht op 23 december, en haar economen zien de inflatie in de eurozone nu op 3,1% in 2027 en de groei op 1,4%.",
+    "fr": "La BCE a relevé le 17 décembre son taux de dépôt de 2,50 % à 2,75 %, avec effet au 23 décembre, et ses services prévoient désormais une inflation de 3,1 % en 2027 dans la zone euro et une croissance de 1,4 %."
    }
   },
   "fiscal": {
    "lv": 3,
    "be": {
-    "en": "The government has been caretaker since 12 December with no 2027 budget; the Chamber votes on 17 December on provisional twelfths for January to March, the 10-year yield stood at 4.01% (Debt Agency, 15 December) and the Commission sees a 5.2% deficit this year.",
-    "nl": "De regering is sinds 12 december in lopende zaken zonder begroting 2027; de Kamer stemt op 17 december over voorlopige twaalfden voor januari tot maart, de 10-jarige rente stond op 4,01% (Federaal Agentschap van de Schuld, 15 december) en de Commissie verwacht dit jaar een tekort van 5,2%.",
-    "fr": "Le gouvernement est en affaires courantes depuis le 12 décembre sans budget 2027 ; la Chambre vote le 17 décembre les douzièmes provisoires pour janvier à mars, le taux à 10 ans était de 4,01 % (Agence fédérale de la Dette, 15 décembre) et la Commission prévoit un déficit de 5,2 % cette année."
+    "en": "The Chamber adopted provisional twelfths for January to March on 17 December and De Wever opened the way to early elections, which experts place around mid-March; the 10-year yield stood at 4.01% (Debt Agency, 15 December) and the Commission sees a 5.2% deficit this year.",
+    "nl": "De Kamer keurde op 17 december voorlopige twaalfden voor januari tot maart goed en De Wever opende de weg naar vervroegde verkiezingen, die experts rond half maart situeren; de 10-jarige rente stond op 4,01% (Schuldagentschap, 15 december) en de Commissie verwacht dit jaar een tekort van 5,2%.",
+    "fr": "La Chambre a adopté le 17 décembre des douzièmes provisoires de janvier à mars et De Wever a ouvert la voie à des élections anticipées, que les experts situent vers la mi-mars ; le taux à 10 ans était de 4,01 % (Agence de la Dette, 15 décembre) et la Commission prévoit un déficit de 5,2 % cette année."
    }
   },
   "fr": {
-   "en": "The censure motions against Prime Minister Lecornu failed on 16 December, so the 2027 budget texts pass the Assembly and return to the Senate, with tax rises for large companies on the way.",
-   "nl": "De moties van wantrouwen tegen premier Lecornu haalden het op 16 december niet, dus de begrotingsteksten 2027 raken door de Assemblee en gaan terug naar de Senaat, met belastingverhogingen voor grote bedrijven in het vooruitzicht.",
-   "fr": "Les motions de censure contre le Premier ministre Lecornu ont échoué le 16 décembre : les textes budgétaires 2027 passent l'Assemblée et repartent au Sénat, avec des hausses d'impôts pour les grandes entreprises à la clé."
+   "en": "France's 2027 budget is still not final after the failed joint committee; if it is not promulgated by 1 January, a special law would keep taxes running, as in the past two years.",
+   "nl": "De Franse begroting 2027 is nog altijd niet definitief na de mislukte bemiddelingscommissie; als ze niet vóór 1 januari wordt afgekondigd, houdt een bijzondere wet de belastinginning gaande, zoals de voorbije twee jaar.",
+   "fr": "Le budget français 2027 n'est toujours pas définitif après l'échec de la commission mixte paritaire ; s'il n'est pas promulgué au 1er janvier, une loi spéciale permettrait de continuer à lever l'impôt, comme les deux dernières années."
   }
  },
  "themes": {
@@ -71,19 +71,19 @@
     "other": 0
    },
    "brief": {
-    "en": "NBB sees growth slowing to 0.2% in Q4; inflation 5.09% in November (Statbel).",
-    "nl": "NBB ziet groei vertragen tot 0,2% in K4; inflatie 5,09% in november (Statbel).",
-    "fr": "La BNB voit la croissance ralentir à 0,2 % au T4 ; inflation 5,09 % en novembre (Statbel)."
+    "en": "ECB deposit rate up to 2.75%; NBB sees Q4 growth at 0.2%; inflation 5.09% (Statbel).",
+    "nl": "ECB-depositorente naar 2,75%; NBB ziet groei van 0,2% in Q4; inflatie 5,09% (Statbel).",
+    "fr": "Taux de dépôt BCE à 2,75 % ; croissance de 0,2 % au T4 (BNB) ; inflation 5,09 % (Statbel)."
    },
    "thr": {
-    "en": "Cooling household spending, a likely ECB rate rise and clients who pay late could squeeze cash over the winter.",
-    "nl": "Afkoelende gezinsconsumptie, een wellicht hogere ECB-rente en klanten die laat betalen zouden de kaspositie deze winter kunnen knellen.",
-    "fr": "Une consommation qui fléchit, une probable hausse des taux de la BCE et des clients qui paient en retard pourraient tendre la trésorerie cet hiver."
+    "en": "Dearer credit from 23 December, cooling household spending and clients who pay late could squeeze cash over the winter.",
+    "nl": "Duurder krediet vanaf 23 december, een afkoelende gezinsconsumptie en klanten die laat betalen, zouden de kas deze winter kunnen knellen.",
+    "fr": "Un crédit plus cher dès le 23 décembre, une consommation des ménages en repli et des clients qui paient tard pourraient serrer la trésorerie cet hiver."
    },
    "opp": {
     "en": "A clear indexation clause in quotes and close follow-up of receivables could protect margins, and a firm with a solid cash buffer could win orders that weaker rivals cannot take.",
-    "nl": "Een duidelijke indexeringsclausule in offertes en een strakke opvolging van de vorderingen zouden de marges kunnen beschermen, en een bedrijf met een stevige kasbuffer zou orders kunnen binnenhalen die zwakkere concurrenten niet aankunnen.",
-    "fr": "Une clause d'indexation claire dans les devis et un suivi serré des créances pourraient protéger les marges, et une entreprise disposant d'un solide coussin de trésorerie pourrait décrocher des commandes que des concurrents plus fragiles ne peuvent pas prendre."
+    "nl": "Een duidelijke indexeringsclausule in offertes en een strakke opvolging van vorderingen zouden marges kunnen beschermen, en een bedrijf met een stevige kasbuffer zou orders kunnen binnenhalen die zwakkere concurrenten niet aankunnen.",
+    "fr": "Une clause d'indexation claire dans les offres et un suivi serré des créances pourraient protéger les marges, et une entreprise disposant d'un solide coussin de trésorerie pourrait décrocher des commandes que des concurrents plus fragiles ne peuvent pas prendre."
    }
   },
   "labour": {
@@ -100,19 +100,19 @@
     "other": 0
    },
    "brief": {
-    "en": "Pivot index expected in December (Planning Bureau); Chamber voted hourly leave for compelling reasons on 15 December.",
-    "nl": "Spilindex verwacht in december (Planbureau); Kamer liet op 15 december verlof om dwingende redenen per uur toe.",
-    "fr": "Indice-pivot attendu en décembre (Bureau du Plan) ; la Chambre a permis le 15 décembre le congé pour motif impérieux à l'heure."
+    "en": "Pivot index expected in December (Planning Bureau); wages indexed in January; social partners meet 6 January.",
+    "nl": "Spilindex verwacht in december (Planbureau); lonen geïndexeerd in januari; sociale partners overleggen op 6 januari.",
+    "fr": "Indice pivot attendu en décembre (Bureau du Plan) ; salaires indexés en janvier ; partenaires sociaux réunis le 6 janvier."
    },
    "thr": {
-    "en": "January indexation raises payroll before revenue follows, while an index reform could still change 2027 wage costs once a government is in place.",
-    "nl": "De indexering in januari verhoogt de loonkost voor de omzet volgt, terwijl een indexhervorming de loonkosten voor 2027 nog kan wijzigen zodra er een regering is.",
-    "fr": "L'indexation de janvier alourdit la masse salariale avant que le chiffre d'affaires ne suive, et une réforme de l'index pourrait encore modifier les coûts salariaux 2027 une fois un gouvernement en place."
+    "en": "January indexation raises payroll before revenue follows, while early elections could leave the index and pension reforms open until well after spring.",
+    "nl": "De indexering in januari verhoogt de loonmassa voor de omzet volgt, terwijl vervroegde verkiezingen de hervorming van index en pensioenen tot ruim na de lente open zouden kunnen laten.",
+    "fr": "L'indexation de janvier alourdit la masse salariale avant que le chiffre d'affaires ne suive, et des élections anticipées pourraient laisser la réforme de l'index et des pensions en suspens bien après le printemps."
    },
    "opp": {
     "en": "Clear communication on total pay and flexible leave could help retain staff while purchasing power is under pressure.",
-    "nl": "Duidelijke communicatie over het totale loonpakket en flexibel verlof zou kunnen helpen om personeel te behouden nu de koopkracht onder druk staat.",
-    "fr": "Une communication claire sur la rémunération globale et des congés flexibles pourrait aider à fidéliser le personnel alors que le pouvoir d'achat est sous pression."
+    "nl": "Heldere communicatie over het totale loonpakket en flexibel verlof zou kunnen helpen om personeel te behouden nu de koopkracht onder druk staat.",
+    "fr": "Une communication claire sur la rémunération globale et des congés flexibles pourraient aider à garder le personnel alors que le pouvoir d'achat est sous pression."
    }
   },
   "geo": {
@@ -129,18 +129,18 @@
     "other": 0
    },
    "brief": {
-    "en": "Attacks on three tankers off the UAE; Brent near €82 a barrel on 17 December.",
-    "nl": "Aanvallen op drie tankers voor de Emiraten; Brent rond 82 euro per vat op 17 december.",
-    "fr": "Attaques contre trois pétroliers au large des Émirats ; Brent vers 82 euros le baril le 17 décembre."
+    "en": "Five tanker attacks in the Gulf on 17 December; Brent up about 5% this week.",
+    "nl": "Vijf aanvallen op tankers in de Golf op 17 december; Brent deze week ongeveer 5% hoger.",
+    "fr": "Cinq attaques de pétroliers dans le Golfe le 17 décembre ; le Brent prend environ 5 % sur la semaine."
    },
    "thr": {
-    "en": "Fuel and freight costs could jump again with any new attack on Gulf shipping, and state-linked cyberattacks could hit a single payment or IT provider and halt sales overnight.",
-    "nl": "Brandstof- en vrachtkosten zouden opnieuw kunnen stijgen bij elke nieuwe aanval op de scheepvaart in de Golf, en cyberaanvallen met staatsbanden zouden één betaal- of IT-leverancier kunnen treffen en de verkoop van de ene dag op de andere stilleggen.",
-    "fr": "Les coûts du carburant et du fret pourraient remonter à chaque nouvelle attaque contre la navigation dans le Golfe, et des cyberattaques liées à des États pourraient toucher un seul prestataire de paiement ou informatique et bloquer les ventes du jour au lendemain."
+    "en": "Fuel and freight costs could jump with each new attack on Gulf shipping, and stolen customer data could feed phishing that looks like a real booking or invoice.",
+    "nl": "Brandstof- en vrachtkosten zouden bij elke nieuwe aanval op de scheepvaart in de Golf kunnen opspringen, en gestolen klantgegevens zouden phishing kunnen voeden die op een echte boeking of factuur lijkt.",
+    "fr": "Les coûts du carburant et du fret pourraient bondir à chaque nouvelle attaque dans le Golfe, et des données clients volées pourraient alimenter un phishing qui ressemble à une vraie réservation ou facture."
    },
    "opp": {
     "en": "Demand for energy savings and secure digital services could grow as companies seek to reduce their exposure.",
-    "nl": "De vraag naar energiebesparing en veilige digitale diensten zou kunnen groeien nu bedrijven hun blootstelling willen beperken.",
+    "nl": "De vraag naar energiebesparing en veilige digitale diensten zou kunnen groeien nu bedrijven hun blootstelling willen verkleinen.",
     "fr": "La demande d'économies d'énergie et de services numériques sécurisés pourrait croître, les entreprises cherchant à réduire leur exposition."
    }
   },
@@ -158,19 +158,19 @@
     "other": 0
    },
    "brief": {
-    "en": "Caretaker government since 12 December; Chamber votes provisional twelfths for January–March on 17 December.",
-    "nl": "Regering in lopende zaken sinds 12 december; Kamer stemt op 17 december voorlopige twaalfden voor januari–maart.",
-    "fr": "Gouvernement en affaires courantes depuis le 12 décembre ; la Chambre vote le 17 décembre les douzièmes de janvier à mars."
+    "en": "De Wever opened the way to early elections on 17 December; experts expect a vote around mid-March.",
+    "nl": "De Wever opende op 17 december de weg naar vervroegde verkiezingen; experts verwachten een stembusgang rond half maart.",
+    "fr": "De Wever a ouvert le 17 décembre la voie à des élections anticipées ; les experts attendent un scrutin vers la mi-mars."
    },
    "thr": {
-    "en": "Weeks of stalemate, then possibly early elections and a long formation, could freeze public orders and new measures and leave 2027 tax and wage rules open well into spring.",
-    "nl": "Weken van patstelling, daarna mogelijk vervroegde verkiezingen en een lange formatie, zouden overheidsopdrachten en nieuwe maatregelen kunnen bevriezen en de fiscale en loonregels voor 2027 tot diep in de lente open laten.",
-    "fr": "Des semaines de blocage, puis peut-être des élections anticipées et une longue formation, pourraient geler les marchés publics et les nouvelles mesures et laisser ouvertes les règles fiscales et salariales 2027 jusqu'au printemps."
+    "en": "A campaign followed by a long formation could freeze public orders and new measures and leave 2027 tax and wage rules open until summer or later.",
+    "nl": "Een campagne gevolgd door een lange formatie zou overheidsopdrachten en nieuwe maatregelen kunnen bevriezen en de fiscale en loonregels voor 2027 tot de zomer of later open kunnen laten.",
+    "fr": "Une campagne suivie d'une longue formation pourrait geler les marchés publics et les nouvelles mesures et laisser les règles fiscales et salariales de 2027 en suspens jusqu'à l'été, voire au-delà."
    },
    "opp": {
     "en": "Uncertainty on taxes and pensions could raise demand for clear advice, and firms ready with two scenarios could act first once the outcome is known.",
-    "nl": "Onzekerheid over belastingen en pensioenen zou de vraag naar helder advies kunnen doen stijgen, en bedrijven met twee scenario's klaar zouden als eerste kunnen handelen zodra de uitkomst bekend is.",
-    "fr": "L'incertitude sur les impôts et les pensions pourrait accroître la demande de conseils clairs, et les entreprises prêtes avec deux scénarios pourraient agir les premières une fois l'issue connue."
+    "nl": "Onzekerheid over belastingen en pensioenen zou de vraag naar helder advies kunnen verhogen, en bedrijven met twee scenario's klaar zouden als eersten kunnen handelen zodra de uitkomst bekend is.",
+    "fr": "L'incertitude sur la fiscalité et les pensions pourrait accroître la demande de conseils clairs, et les entreprises prêtes avec deux scénarios pourraient agir les premières une fois l'issue connue."
    }
   },
   "fiscal": {
@@ -187,19 +187,19 @@
     "other": 0
    },
    "brief": {
-    "en": "Twelfths vote on 17 December; federal services told to limit new commitments; 10-year yield 4.01%.",
-    "nl": "Stemming twaalfden op 17 december; federale diensten moeten nieuwe vastleggingen beperken; 10-jarige rente 4,01%.",
-    "fr": "Vote des douzièmes le 17 décembre ; services fédéraux priés de limiter les nouveaux engagements ; taux à 10 ans 4,01 %."
+    "en": "Chamber adopted provisional twelfths for January–March on 17 December; 10-year yield 4.01%.",
+    "nl": "Kamer keurde op 17 december voorlopige twaalfden voor januari–maart goed; 10-jarige rente 4,01%.",
+    "fr": "La Chambre a adopté le 17 décembre des douzièmes provisoires pour janvier–mars ; taux à 10 ans 4,01 %."
    },
    "thr": {
-    "en": "Under provisional twelfths federal services would keep new commitments to a strict minimum, so new support schemes and public orders could wait, while VAT, indexation and owners' taxes could change at short notice once a deal comes.",
-    "nl": "Onder voorlopige twaalfden houden federale diensten nieuwe vastleggingen tot het strikte minimum, dus nieuwe steunmaatregelen en overheidsopdrachten zouden kunnen wachten, terwijl btw, indexering en belastingen voor zaakvoerders snel kunnen wijzigen zodra er een akkoord komt.",
-    "fr": "Sous douzièmes provisoires, les services fédéraux limiteraient les nouveaux engagements au strict minimum : nouvelles aides et commandes publiques pourraient attendre, tandis que TVA, indexation et fiscalité des dirigeants pourraient changer à bref délai une fois un accord trouvé."
+    "en": "Under provisional twelfths federal spending stays at last year's monthly level, so new support schemes and public orders could wait, while a new government could change VAT and other taxes at short notice after the elections.",
+    "nl": "Onder voorlopige twaalfden blijven de federale uitgaven op het maandniveau van vorig jaar, dus nieuwe steunregelingen en overheidsopdrachten zouden kunnen wachten, terwijl een nieuwe regering na de verkiezingen btw en andere belastingen snel zou kunnen wijzigen.",
+    "fr": "Sous douzièmes provisoires, les dépenses fédérales restent au niveau mensuel de l'an dernier : nouvelles aides et marchés publics pourraient attendre, et un nouveau gouvernement pourrait modifier la TVA et d'autres impôts à bref délai après les élections."
    },
    "opp": {
     "en": "Questions on 2027 taxes could drive demand for advice, and a firm with a clear cash plan could keep investing while others wait.",
-    "nl": "Vragen over de belastingen in 2027 zouden de vraag naar advies kunnen aanwakkeren, en een bedrijf met een duidelijk kasplan zou kunnen blijven investeren terwijl anderen wachten.",
-    "fr": "Les questions sur la fiscalité 2027 pourraient stimuler la demande de conseil, et une entreprise avec un plan de trésorerie clair pourrait continuer à investir pendant que d'autres attendent."
+    "nl": "Vragen over de belastingen in 2027 zouden de vraag naar advies kunnen aanwakkeren, en een bedrijf met een helder kasplan zou kunnen blijven investeren terwijl anderen wachten.",
+    "fr": "Les questions sur la fiscalité 2027 pourraient stimuler la demande de conseil, et une entreprise dotée d'un plan de trésorerie clair pourrait continuer à investir pendant que d'autres attendent."
    }
   },
   "social": {
@@ -216,19 +216,19 @@
     "other": 0
    },
    "brief": {
-    "en": "No national strike this week; social partners meet on 6 January; Skeyes notice runs until 9 January.",
-    "nl": "Geen nationale staking deze week; sociale partners overleggen op 6 januari; aanzegging Skeyes loopt tot 9 januari.",
-    "fr": "Pas de grève nationale cette semaine ; partenaires sociaux le 6 janvier ; préavis skeyes jusqu'au 9 janvier."
+    "en": "No national strike this week; Skeyes notice runs until 9 January; social partners meet 6 January.",
+    "nl": "Geen nationale staking deze week; aanzegging bij Skeyes loopt tot 9 januari; sociaal overleg op 6 januari.",
+    "fr": "Pas de grève nationale cette semaine ; préavis Skeyes jusqu'au 9 janvier ; concertation sociale le 6 janvier."
    },
    "thr": {
     "en": "An air-traffic strike day could still be called before 9 January and halt flights and air freight at short notice.",
-    "nl": "Een stakingsdag bij de luchtverkeersleiding zou nog voor 9 januari kunnen vallen en vluchten en luchtvracht op korte termijn stilleggen.",
-    "fr": "Une journée de grève du contrôle aérien pourrait encore être décidée avant le 9 janvier et bloquer vols et fret aérien à bref délai."
+    "nl": "Een stakingsdag bij de luchtverkeersleiding zou nog vóór 9 januari kunnen vallen en vluchten en luchtvracht op korte termijn stilleggen.",
+    "fr": "Une journée de grève du contrôle aérien pourrait encore tomber avant le 9 janvier et paralyser vols et fret aérien à bref délai."
    },
    "opp": {
     "en": "A company with travel, remote-work and delivery alternatives ready for the holidays could keep serving clients while others cancel.",
     "nl": "Een bedrijf met alternatieven voor reizen, telewerk en levering klaar voor de feestdagen zou klanten kunnen blijven bedienen terwijl anderen annuleren.",
-    "fr": "Une entreprise disposant d'alternatives de déplacement, de télétravail et de livraison pour les fêtes pourrait continuer à servir ses clients pendant que d'autres annulent."
+    "fr": "Une entreprise ayant des solutions de rechange pour les déplacements, le télétravail et les livraisons pendant les fêtes pourrait continuer à servir ses clients pendant que d'autres annulent."
    }
   },
   "fr": {
@@ -245,19 +245,19 @@
     "other": 0
    },
    "brief": {
-    "en": "Censure motions failed on 16 December; 2027 budget texts pass the Assembly and go to the Senate.",
-    "nl": "Moties van wantrouwen gestrand op 16 december; begrotingsteksten 2027 gaan naar de Senaat.",
-    "fr": "Motions de censure rejetées le 16 décembre ; les textes budgétaires 2027 partent au Sénat."
+    "en": "France's 2027 budget not yet final; a special law could bridge from 1 January.",
+    "nl": "Franse begroting 2027 nog niet definitief; een bijzondere wet zou vanaf 1 januari kunnen overbruggen.",
+    "fr": "Budget français 2027 pas encore définitif ; une loi spéciale pourrait faire la jonction dès le 1er janvier."
    },
    "thr": {
-    "en": "Higher taxes on large companies and households in the 2027 budget could lead French clients to order later and pay more slowly.",
-    "nl": "Hogere belastingen voor grote bedrijven en gezinnen in de Franse begroting 2027 zouden Franse klanten later kunnen doen bestellen en trager doen betalen.",
-    "fr": "La hausse des impôts des grandes entreprises et des ménages dans le budget 2027 pourrait pousser les clients français à commander plus tard et à payer plus lentement."
+    "en": "Higher taxes in the 2027 budget and a late final vote could lead French clients to order later and pay more slowly.",
+    "nl": "Hogere belastingen in de begroting 2027 en een late eindstemming zouden Franse klanten later kunnen doen bestellen en trager doen betalen.",
+    "fr": "Des impôts plus élevés dans le budget 2027 et un vote final tardif pourraient amener les clients français à commander plus tard et à payer plus lentement."
    },
    "opp": {
-    "en": "With the budget nearly settled, a stable offer with prices fixed for 2027 could win French clients who now know their tax bill.",
-    "nl": "Nu de begroting bijna rond is, zou een stabiel aanbod met vaste prijzen voor 2027 Franse klanten kunnen overtuigen die hun belastingfactuur nu kennen.",
-    "fr": "Le budget étant presque bouclé, une offre stable aux prix fixés pour 2027 pourrait séduire des clients français qui connaissent désormais leur facture fiscale."
+    "en": "A stable offer with prices fixed for 2027 could appeal to French clients looking for predictability while their own budget stays open.",
+    "nl": "Een stabiel aanbod met vaste prijzen voor 2027 zou Franse klanten kunnen aanspreken die voorspelbaarheid zoeken nu hun eigen begroting nog open ligt.",
+    "fr": "Une offre stable aux prix fixés pour 2027 pourrait séduire des clients français en quête de prévisibilité tant que leur propre budget reste ouvert."
    }
   }
  },
@@ -267,14 +267,14 @@
    "s": -1,
    "fn": "fin",
    "ch": {
-    "en": "Embuild (9 December) expects construction to grow only 0.9% in 2026 and 0.6% in 2027, with new homes down 1.1%, and the NBB says the slump is spreading to renovation.",
-    "nl": "Embuild (9 december) verwacht dat de bouw in 2026 maar 0,9% en in 2027 maar 0,6% groeit, met 1,1% minder nieuwbouwwoningen, en de NBB ziet de malaise overslaan naar renovatie.",
-    "fr": "Embuild (9 décembre) prévoit une croissance de la construction de seulement 0,9 % en 2026 et 0,6 % en 2027, avec 1,1 % de logements neufs en moins, et la BNB voit le marasme gagner la rénovation."
+    "en": "Embuild (9 December) expects construction to grow only 0.9% in 2026 and 0.6% in 2027, and the ECB rate rise of 17 December makes mortgages and project finance dearer again.",
+    "nl": "Embuild (9 december) verwacht slechts 0,9% groei in de bouw in 2026 en 0,6% in 2027, en de renteverhoging van de ECB op 17 december maakt hypotheken en projectfinanciering opnieuw duurder.",
+    "fr": "Embuild (9 décembre) ne prévoit que 0,9 % de croissance de la construction en 2026 et 0,6 % en 2027, et la hausse des taux de la BCE du 17 décembre renchérit à nouveau crédits hypothécaires et financements de projets."
    },
    "op": {
-    "en": "A clear, priced energy-renovation offer, or a position on public and infrastructure work, could keep the order book filled while private projects stall.",
-    "nl": "Een helder, geprijsd aanbod voor energierenovatie, of een positie in openbare en infrastructuurwerken, zou het orderboek gevuld kunnen houden terwijl private projecten stilvallen.",
-    "fr": "Une offre claire et chiffrée de rénovation énergétique, ou une place dans les travaux publics et d'infrastructure, pourrait garnir le carnet de commandes pendant que les projets privés stagnent."
+    "en": "A clear, priced energy-renovation offer, or a position on infrastructure and grid work, could keep the order book filled while private projects stall.",
+    "nl": "Een helder, geprijsd aanbod voor energierenovatie, of een positie in infrastructuur- en netwerken, zou het orderboek gevuld kunnen houden terwijl private projecten stilvallen.",
+    "fr": "Une offre de rénovation énergétique claire et chiffrée, ou une position sur les travaux d'infrastructure et de réseau, pourrait garder le carnet de commandes rempli pendant que les projets privés stagnent."
    }
   },
   "transport": {
@@ -282,14 +282,14 @@
    "s": -1,
    "fn": "fleet",
    "ch": {
-    "en": "Statbel counted a record 633 bankruptcies in transport and storage from January to September; Brent climbed to about €82 a barrel on 17 December after new tanker attacks, and the Skeyes notice runs until 9 January.",
-    "nl": "Statbel telde van januari tot september een record van 633 faillissementen in vervoer en opslag; Brent steeg op 17 december tot ongeveer 82 euro per vat na nieuwe aanvallen op tankers, en de aanzegging bij Skeyes loopt tot 9 januari.",
-    "fr": "Statbel a recensé un record de 633 faillites dans le transport et l'entreposage de janvier à septembre ; le Brent est monté à environ 82 euros le baril le 17 décembre après de nouvelles attaques de pétroliers, et le préavis skeyes court jusqu'au 9 janvier."
+    "en": "Statbel counted a record 633 bankruptcies in transport and storage from January to September; Brent rose about 5% this week after five tanker attacks, and the Skeyes notice runs until 9 January.",
+    "nl": "Statbel telde een record van 633 faillissementen in vervoer en opslag van januari tot september; Brent steeg deze week ongeveer 5% na vijf aanvallen op tankers, en de aanzegging bij Skeyes loopt tot 9 januari.",
+    "fr": "Statbel a recensé un record de 633 faillites dans le transport et l'entreposage de janvier à septembre ; le Brent a pris environ 5 % cette semaine après cinq attaques de pétroliers, et le préavis Skeyes court jusqu'au 9 janvier."
    },
    "op": {
     "en": "A clear fuel and index clause in rates, backed by route data, could turn cost increases into a fair, accepted price.",
-    "nl": "Een duidelijke brandstof- en indexclausule in de tarieven, onderbouwd met routedata, zou kostenstijgingen kunnen omzetten in een eerlijke, aanvaarde prijs.",
-    "fr": "Une clause carburant et index claire dans les tarifs, étayée par des données de trajets, pourrait transformer les hausses de coûts en un prix juste et accepté."
+    "nl": "Een duidelijke brandstof- en indexclausule in de tarieven, gestaafd met routedata, zou kostenstijgingen kunnen omzetten in een eerlijke, aanvaarde prijs.",
+    "fr": "Une clause carburant et indexation claire dans les tarifs, appuyée par des données de trajets, pourrait transformer les hausses de coûts en un prix juste et accepté."
    }
   },
   "retail": {
@@ -297,29 +297,29 @@
    "s": -1,
    "fn": "mkt",
    "ch": {
-    "en": "The NBB expects household spending to slow in the fourth quarter as energy prices erode purchasing power, and Comeos warned on 12 December that the political crisis must not put the economy on pause.",
-    "nl": "De NBB verwacht dat de gezinsconsumptie in het vierde kwartaal vertraagt omdat energieprijzen de koopkracht aantasten, en Comeos waarschuwde op 12 december dat de politieke crisis de economie niet op pauze mag zetten.",
-    "fr": "La BNB s'attend à un ralentissement de la consommation au quatrième trimestre, les prix de l'énergie rognant le pouvoir d'achat, et Comeos a averti le 12 décembre que la crise politique ne doit pas mettre l'économie en pause."
+    "en": "The NBB expects household spending to slow in the fourth quarter as energy prices erode purchasing power, and the prospect of elections in spring adds to consumer caution.",
+    "nl": "De NBB verwacht dat de gezinsconsumptie in het vierde kwartaal vertraagt omdat energieprijzen de koopkracht aantasten, en het vooruitzicht van verkiezingen in de lente versterkt de voorzichtigheid van consumenten.",
+    "fr": "La BNB s'attend à un ralentissement de la consommation des ménages au quatrième trimestre, les prix de l'énergie rongeant le pouvoir d'achat, et la perspective d'élections au printemps renforce la prudence des consommateurs."
    },
    "op": {
     "en": "Service, advice and local trust could win year-end sales more surely than a discount war.",
     "nl": "Service, advies en lokaal vertrouwen zouden de eindejaarsverkoop zekerder kunnen binnenhalen dan een kortingsoorlog.",
-    "fr": "Le service, le conseil et la confiance locale pourraient gagner les ventes de fin d'année plus sûrement qu'une guerre des prix."
+    "fr": "Le service, le conseil et la confiance locale pourraient remporter les ventes de fin d'année plus sûrement qu'une guerre des prix."
    }
   },
   "hospitality": {
    "lv": 3,
    "s": -1,
-   "fn": "fin",
+   "fn": "dig",
    "ch": {
-    "en": "Wage indexation in January and expensive energy squeeze margins, and with the government in caretaker mode the fate of the horeca social-contribution cut, worth nearly €22 million a year, stays open.",
-    "nl": "De loonindexering in januari en dure energie knellen de marges, en met de regering in lopende zaken blijft het lot van de verlaagde sociale bijdragen voor de horeca, bijna 22 miljoen euro per jaar, open.",
-    "fr": "L'indexation des salaires en janvier et l'énergie chère pèsent sur les marges, et avec le gouvernement en affaires courantes le sort de la réduction de cotisations sociales horeca, près de 22 millions d'euros par an, reste ouvert."
+    "en": "Wage indexation in January and dear energy squeeze margins, and guest data stolen from hotel software supplier Lighthouse (some 750 to 1,000 hotels in Belgium and the Netherlands) now feeds credible booking phishing.",
+    "nl": "Loonindexering in januari en dure energie knellen de marges, en gastgegevens gestolen bij hotelsoftwareleverancier Lighthouse (zo'n 750 tot 1.000 hotels in België en Nederland) voeden nu geloofwaardige boekingsphishing.",
+    "fr": "L'indexation des salaires en janvier et l'énergie chère serrent les marges, et des données de clients volées chez le fournisseur de logiciels hôteliers Lighthouse (quelque 750 à 1 000 hôtels en Belgique et aux Pays-Bas) alimentent un phishing crédible sur les réservations."
    },
    "op": {
-    "en": "Knowing the margin per dish and labour cost per shift could help a business act quickly whatever the outcome on charges, VAT or wages.",
-    "nl": "Inzicht in de marge per gerecht en de loonkost per shift zou een zaak kunnen helpen snel te handelen, wat de uitkomst over lasten, btw of lonen ook wordt.",
-    "fr": "Connaître la marge par plat et le coût salarial par service pourrait aider un établissement à réagir vite, quelle que soit l'issue sur les charges, la TVA ou les salaires."
+    "en": "Telling guests clearly how bookings and payments are confirmed could protect trust and turn security into a reason to book direct.",
+    "nl": "Gasten duidelijk laten weten hoe boekingen en betalingen bevestigd worden, zou het vertrouwen kunnen beschermen en veiligheid tot een reden kunnen maken om rechtstreeks te boeken.",
+    "fr": "Indiquer clairement aux clients comment réservations et paiements sont confirmés pourrait préserver la confiance et faire de la sécurité une raison de réserver en direct."
    }
   },
   "prof": {
@@ -327,14 +327,14 @@
    "s": 1,
    "fn": "strat",
    "ch": {
-    "en": "The NBB autumn investment survey (3 December) sees the business-services investment indicator rising to 32 in 2027 from 25, yet clients delay decisions while the government is in caretaker mode without a budget.",
-    "nl": "De najaarsenquête over investeringen van de NBB (3 december) ziet de investeringsindicator voor zakelijke diensten stijgen van 25 naar 32 in 2027, maar klanten stellen beslissingen uit zolang de regering in lopende zaken zit zonder begroting.",
-    "fr": "L'enquête d'automne de la BNB sur les investissements (3 décembre) voit l'indicateur des services aux entreprises passer de 25 à 32 en 2027, mais les clients reportent leurs décisions tant que le gouvernement est en affaires courantes sans budget."
+    "en": "The NBB autumn investment survey (3 December) sees the business-services investment indicator rising to 32 in 2027 from 25, yet clients may delay decisions until after elections expected in spring.",
+    "nl": "De najaarsenquête van de NBB naar investeringen (3 december) ziet de investeringsindicator voor zakelijke diensten stijgen van 25 naar 32 in 2027, maar klanten zouden beslissingen kunnen uitstellen tot na de verkiezingen die in de lente verwacht worden.",
+    "fr": "L'enquête d'automne de la BNB sur les investissements (3 décembre) voit l'indicateur d'investissement des services aux entreprises passer de 25 à 32 en 2027, mais les clients pourraient reporter leurs décisions après les élections attendues au printemps."
    },
    "op": {
-    "en": "A clear offer on the 2027 changes in VAT, indexation and pensions could win clients looking for certainty.",
-    "nl": "Een helder aanbod over de wijzigingen in 2027 rond btw, indexering en pensioenen zou klanten kunnen overtuigen die zekerheid zoeken.",
-    "fr": "Une offre claire sur les changements 2027 en matière de TVA, d'indexation et de pensions pourrait séduire des clients en quête de certitude."
+    "en": "A clear offer on scenarios for 2027 taxes, indexation and pensions could win clients looking for certainty before the elections.",
+    "nl": "Een helder aanbod rond scenario's voor belastingen, indexering en pensioenen in 2027 zou klanten kunnen winnen die vóór de verkiezingen zekerheid zoeken.",
+    "fr": "Une offre claire de scénarios sur la fiscalité, l'indexation et les pensions en 2027 pourrait gagner des clients en quête de certitude avant les élections."
    }
   },
   "industry": {
@@ -342,13 +342,13 @@
    "s": -1,
    "fn": "chg",
    "ch": {
-    "en": "The NBB reports low utilisation and job losses in energy-intensive industry, and Coface (9 December) sees chemicals and metals hit by weak demand and Chinese overcapacity, while defence, data centres and grid work support some segments.",
-    "nl": "De NBB meldt een lage bezettingsgraad en jobverlies in de energie-intensieve industrie, en Coface (9 december) ziet chemie en metaal geraakt door zwakke vraag en Chinese overcapaciteit, terwijl defensie, datacenters en netwerken sommige segmenten steunen.",
-    "fr": "La BNB signale une faible utilisation des capacités et des pertes d'emplois dans l'industrie énergivore, et Coface (9 décembre) voit la chimie et la métallurgie touchées par une demande faible et la surcapacité chinoise, tandis que la défense, les centres de données et les réseaux soutiennent certains segments."
+    "en": "The NBB reports low utilisation and job losses in energy-intensive industry, Coface (9 December) sees chemicals and metals hit by weak demand and Chinese overcapacity, and oil rose again this week.",
+    "nl": "De NBB meldt een lage bezettingsgraad en jobverlies in de energie-intensieve industrie, Coface (9 december) ziet chemie en metaal getroffen door zwakke vraag en Chinese overcapaciteit, en olie steeg deze week opnieuw.",
+    "fr": "La BNB fait état d'un faible taux d'utilisation et de pertes d'emplois dans l'industrie énergivore, Coface (9 décembre) voit la chimie et la métallurgie touchées par une demande faible et la surcapacité chinoise, et le pétrole a encore grimpé cette semaine."
    },
    "op": {
     "en": "Efficient energy use and capacity that could be steered towards defence, data-centre or grid work could become a real edge when demand returns.",
-    "nl": "Een efficiënt energiegebruik en capaciteit die naar defensie, datacenters of netwerken kan worden gestuurd, zouden een echt voordeel kunnen worden wanneer de vraag terugkeert.",
+    "nl": "Efficiënt energiegebruik en capaciteit die naar defensie, datacenters of netwerken kan worden gestuurd, zouden een echt voordeel kunnen worden wanneer de vraag terugkeert.",
     "fr": "Une utilisation efficace de l'énergie et des capacités orientables vers la défense, les centres de données ou les réseaux pourraient devenir un vrai atout quand la demande reviendra."
    }
   },
@@ -357,14 +357,14 @@
    "s": -1,
    "fn": "fin",
    "ch": {
-    "en": "After the national non-profit strike of 10 December for more staff and investment, the government's fall leaves 2027 care budgets uncertain under provisional twelfths.",
-    "nl": "Na de nationale staking in de non-profit van 10 december voor meer personeel en investeringen laat de val van de regering de zorgbudgetten voor 2027 onzeker onder voorlopige twaalfden.",
-    "fr": "Après la grève nationale du non-marchand du 10 décembre pour plus de personnel et d'investissements, la chute du gouvernement laisse les budgets de soins 2027 incertains sous douzièmes provisoires."
+    "en": "After the national non-profit strike of 10 December, provisional twelfths from January to March and elections expected in spring leave 2027 care budgets open.",
+    "nl": "Na de nationale staking in de non-profit van 10 december laten voorlopige twaalfden van januari tot maart en de verwachte verkiezingen in de lente de zorgbudgetten voor 2027 open.",
+    "fr": "Après la grève nationale du non-marchand du 10 décembre, les douzièmes provisoires de janvier à mars et les élections attendues au printemps laissent les budgets des soins 2027 en suspens."
    },
    "op": {
     "en": "Shared administration and digital processes could free up care time and make an organisation more resilient to tight budgets.",
-    "nl": "Gedeelde administratie en digitale processen zouden zorgtijd kunnen vrijmaken en een organisatie weerbaarder maken tegen krappe budgetten.",
-    "fr": "Une administration partagée et des processus numériques pourraient libérer du temps de soins et rendre une organisation plus résistante aux budgets serrés."
+    "nl": "Gedeelde administratie en digitale processen zouden zorgtijd kunnen vrijmaken en een organisatie weerbaarder kunnen maken tegen krappe budgetten.",
+    "fr": "Une administration partagée et des processus numériques pourraient libérer du temps de soin et rendre une organisation plus résistante aux budgets serrés."
    }
   },
   "tech": {
@@ -372,13 +372,13 @@
    "s": 1,
    "fn": "mkt",
    "ch": {
-    "en": "Agoria said on 12 December that the government's resignation 'could not come at a worse time', after counting 20,000 lost jobs in the technology industry in three years.",
-    "nl": "Agoria zei op 12 december dat het ontslag van de regering 'op geen slechter moment kon komen', na 20.000 verloren banen in de technologische industrie in drie jaar.",
-    "fr": "Agoria a déclaré le 12 décembre que la démission du gouvernement 'ne pouvait pas tomber plus mal', après 20 000 emplois perdus dans l'industrie technologique en trois ans."
+    "en": "Agoria counted 20,000 lost jobs in the technology industry in three years, while the hotel data leak and Gulf-linked cyber risk push firms to review their security.",
+    "nl": "Agoria telde 20.000 verloren banen in de technologische industrie in drie jaar, terwijl het datalek in de hotelsector en cyberrisico rond de Golf bedrijven ertoe aanzetten hun beveiliging te herbekijken.",
+    "fr": "Agoria a compté 20 000 emplois perdus dans l'industrie technologique en trois ans, tandis que la fuite de données hôtelières et le risque cyber lié au Golfe poussent les entreprises à revoir leur sécurité."
    },
    "op": {
     "en": "A concrete automation or cybersecurity offer with a quick payback could appeal to companies under cost and risk pressure.",
-    "nl": "Een concreet aanbod rond automatisering of cyberbeveiliging met een snelle terugverdientijd zou bedrijven onder kosten- en risicodruk kunnen aanspreken.",
+    "nl": "Een concreet automatiserings- of cyberbeveiligingsaanbod met snelle terugverdientijd zou bedrijven onder kosten- en risicodruk kunnen aanspreken.",
     "fr": "Une offre concrète d'automatisation ou de cybersécurité à retour rapide pourrait séduire les entreprises sous pression de coûts et de risques."
    }
   },
@@ -387,18 +387,28 @@
    "s": 0,
    "fn": "strat",
    "ch": {
-    "en": "The NBB sees growth slowing to 0.2% in the fourth quarter and the government has been in caretaker mode since 12 December without a budget, with no dissolution in sight.",
-    "nl": "De NBB ziet de groei in het vierde kwartaal vertragen tot 0,2% en de regering zit sinds 12 december in lopende zaken zonder begroting, zonder ontbinding in zicht.",
-    "fr": "La BNB voit la croissance ralentir à 0,2 % au quatrième trimestre et le gouvernement est en affaires courantes depuis le 12 décembre sans budget, sans dissolution en vue."
+    "en": "The NBB sees growth slowing to 0.2% in the fourth quarter, the ECB raised rates on 17 December and early elections now look likely in spring.",
+    "nl": "De NBB ziet de groei vertragen tot 0,2% in het vierde kwartaal, de ECB verhoogde op 17 december de rente en vervroegde verkiezingen lijken nu waarschijnlijk in de lente.",
+    "fr": "La BNB voit la croissance ralentir à 0,2 % au quatrième trimestre, la BCE a relevé ses taux le 17 décembre et des élections anticipées semblent désormais probables au printemps."
    },
    "op": {
     "en": "A company that plans in two scenarios and adjusts prices early could move first once the political outcome is clear.",
-    "nl": "Een bedrijf dat in twee scenario's plant en zijn prijzen tijdig aanpast, zou als eerste kunnen bewegen zodra de politieke uitkomst duidelijk is.",
+    "nl": "Een bedrijf dat in twee scenario's plant en zijn prijzen tijdig bijstuurt, zou als eerste kunnen bewegen zodra de politieke uitkomst duidelijk is.",
     "fr": "Une entreprise qui planifie en deux scénarios et ajuste ses prix à temps pourrait bouger la première dès que l'issue politique sera claire."
    }
   }
  },
  "local": [
+  {
+   "rg": "vl",
+   "lv": 2,
+   "sec": [],
+   "x": {
+    "en": "De Lijn unions strike across Flanders on Monday 21 December, coast tram included; staff and customers relying on buses and trams could arrive late.",
+    "nl": "De vakbonden van De Lijn staken maandag 21 december in heel Vlaanderen, kusttram inbegrepen; wie op bus of tram rekent, zou later kunnen aankomen.",
+    "fr": "Les syndicats de De Lijn font grève le lundi 21 décembre dans toute la Flandre, tram côtier compris ; les usagers des bus et trams pourraient arriver en retard."
+   }
+  },
   {
    "rg": "wal",
    "lv": 1,
@@ -408,29 +418,9 @@
     "prof"
    ],
    "x": {
-    "en": "Police at Charleroi airport filed a strike notice on 16 December; actions in the coming days could slow border checks, so extra travel time could be wise.",
-    "nl": "De politie op de luchthaven van Charleroi diende op 16 december een stakingsaanzegging in; acties de komende dagen zouden grenscontroles kunnen vertragen, dus extra reistijd kan verstandig zijn.",
-    "fr": "La police de l'aéroport de Charleroi a déposé un préavis de grève le 16 décembre ; des actions ces prochains jours pourraient ralentir les contrôles frontaliers, prévoir plus de temps pourrait être prudent."
-   }
-  },
-  {
-   "rg": "wal",
-   "lv": 1,
-   "sec": [],
-   "x": {
-    "en": "Subcontracted TEC bus drivers could take action on 17 December with a demonstration in Namur; staff relying on those buses could arrive late.",
-    "nl": "Onderaannemende TEC-buschauffeurs zouden op 17 december actie kunnen voeren met een betoging in Namen; personeel dat op die bussen rekent, zou later kunnen aankomen.",
-    "fr": "Les chauffeurs de bus sous-traitants du TEC pourraient mener une action le 17 décembre avec une manifestation à Namur ; le personnel dépendant de ces bus pourrait arriver en retard."
-   }
-  },
-  {
-   "rg": "vl",
-   "lv": 2,
-   "sec": [],
-   "x": {
-    "en": "The three De Lijn unions strike across Flanders from Monday 21 December; staff and customers relying on buses and trams could arrive late or not at all.",
-    "nl": "De drie vakbonden van De Lijn staken vanaf maandag 21 december in Vlaanderen; personeel en klanten die op bus en tram rekenen, zouden later of niet kunnen aankomen.",
-    "fr": "Les trois syndicats de De Lijn font grève en Flandre à partir du lundi 21 décembre ; le personnel et les clients dépendant des bus et trams pourraient arriver en retard ou pas du tout."
+    "en": "Charleroi airport police filed a strike notice on 16 December; actions before Christmas could slow border checks, so extra travel time could help.",
+    "nl": "De politie op de luchthaven van Charleroi diende op 16 december een stakingsaanzegging in; acties voor Kerstmis zouden grenscontroles kunnen vertragen, dus extra reistijd kan verstandig zijn.",
+    "fr": "La police de l'aéroport de Charleroi a déposé un préavis le 16 décembre ; des actions avant Noël pourraient ralentir les contrôles, prévoir plus de temps serait prudent."
    }
   }
  ],
@@ -452,24 +442,20 @@
    "u": "https://www.lavenir.net/actu/belgique/politique/2026/12/12/chute-du-gouvernement-en-belgique-la-demission-de-larizona-est-une-folie-selon-lucm-AQ5HCHVE2RCNVMBM3JL73JRIO4/"
   },
   {
-   "t": "Particle: ECB expected to raise deposit rate to 2.75% on 17 December (17 Dec 2026)",
-   "u": "https://particle.news/story/ecb-to-raise-deposit-rate-to-275-at-thursday-meeting"
+   "t": "Security.NL: new hotel data leak hits tens of thousands of guests, Lighthouse, Safeonweb warning (11 Dec 2026)",
+   "u": "https://www.security.nl/posting/965433/Nieuw+datalek+hotelsector+raakt+gegevens+van+tienduizenden+gasten"
+  },
+  {
+   "t": "Lokaal Nieuws: coast tram may not run during De Lijn strike on Monday 21 December (17 Dec 2026)",
+   "u": "https://www.lokaalnieuws.online/2026/12/17/kusttram-staking-de-lijn-maandag-21-december-schoubs/"
   },
   {
    "t": "Aviation24: police unions threaten strike action at Charleroi airport (16 Dec 2026)",
    "u": "https://www.aviation24.be/airports/brussels-south-charleroi-crl/police-strike-action-christmas-holidays/"
   },
   {
-   "t": "Strike Tracker: strikes in Belgium, TEC subcontractors action in Namur (16 Dec 2026)",
-   "u": "https://striketracker.app/strikes-in-belgium"
-  },
-  {
-   "t": "DH/Belga: federal budget, Van Peteghem hopes to avoid a period of derailment, twelfths vote on 17 December (15 Dec 2026)",
-   "u": "https://www.dhnet.be/dernieres-depeches/2026/12/15/budget-federal-van-peteghem-espere-ne-pas-entrer-dans-une-periode-de-deraillement-3BSXDFES6VA5RPNMN73MGVRLBQ/"
-  },
-  {
-   "t": "Pitane Blue/VRT NWS: unions halt De Lijn from 21 December (17 Dec 2026)",
-   "u": "https://pitane.blue/2026/12/17/politieke-storm-vakbonden-leggen-de-lijn-plat-uit-protest-tegen-vertrek-ann-schoubs/"
+   "t": "BX1: the Chamber adopts the first tranche of provisional twelfths for 2027 (17 Dec 2026)",
+   "u": "https://bx1.be/categories/politique/la-chambre-adopte-la-premiere-tranche-de-douziemes-provisoires-pour-2027/"
   }
  ],
  "levels": {
@@ -484,44 +470,48 @@
  },
  "l": {
   "en": {
-   "econ": "The NBB expects growth to slow to 0.2% in the fourth quarter as household spending cools. Inflation was 5.09% in November (Statbel) and the Planning Bureau expects 5.6% in December, with the pivot index crossed. Late payments and dearer credit weigh on cash.",
-   "labour": "About one million employees get an indexed wage in January after the pivot index is crossed in December. On 15 December the Chamber voted to let employees take leave for compelling reasons by the hour. Employers and unions meet again on 6 January.",
-   "geo": "On 16 December Iran's Revolutionary Guards claimed four tankers ablaze near Hormuz, drones hit tankers near Basra and ships were attacked off Fujairah; not all claims could be verified. Brent rose about 3.7% to roughly €80.50 a barrel. State-linked cyberattacks remain a risk for payment and IT providers. On 17 December, after attacks on three tankers off the UAE, Brent rose further to about €82.",
-   "politics": "The De Wever government has been caretaker since 12 December after failing to agree the 2027 budget, with the gap put at up to €13 billion. No dissolution, election date or new coalition has been announced. A bill for provisional twelfths covering January to March reached the Chamber plenary on 15 December.",
-   "fiscal": "Without a 2027 budget, provisional twelfths are planned for January to March. The 10-year yield stood at 4.01% on 15 December (Debt Agency), still below France. The Commission sees a 5.2% deficit in 2026 and 5.5% in 2027, with debt at 113.4% of GDP in 2027.",
-   "social": "No national strike is announced this week after the non-profit strike of 10 December. The Skeyes air-traffic notice runs until 9 January. Social partners meet again on 6 January on wages.",
-   "fr": "Two censure motions against Prime Minister Lecornu failed on 16 December, as the RN abstained, after he used article 49.3 on the spending parts of the 2027 budgets. The texts now go back to the Senate before final votes. Tax rises for large companies and households would then take effect.",
-   "gl": "Euro area inflation was 3.7% in November (Eurostat flash). The ECB decides today and is expected to raise its deposit rate to 2.75%, with new staff projections. Brent rose to about €82 a barrel on 17 December after new tanker attacks."
+   "econ": "The NBB expects growth to slow to 0.2% in the fourth quarter as household spending cools. Inflation was 5.09% in November (Statbel) and the Planning Bureau expects 5.6% in December, with the pivot index crossed. The ECB rate rise makes credit dearer from 23 December.",
+   "labour": "About one million employees get an indexed wage in January after the pivot index is crossed in December. Employers and unions meet again on 6 January. Early elections could leave index and pension reforms open for months.",
+   "geo": "UK Maritime Trade Operations reported five tanker attacks in the Gulf on 17 December, the most since the Iran war began. Brent held near its high on 18 December, up about 5% on the week. Safeonweb warns of credible phishing using stolen hotel booking data.",
+   "politics": "On 17 December caretaker Prime Minister De Wever said a revival of his coalition looks very hard and opened the way to elections through a declaration of constitutional revision. Parliament is on holiday until early January; experts place elections around 14 or 21 March. MR still hopes for a budget, while PS calls elections the only logical way out.",
+   "fiscal": "The Chamber adopted provisional twelfths for January to March on 17 December, the third year in a row that starts this way. The 10-year yield stood at 4.01% on 15 December (Debt Agency). The Commission sees a 5.2% deficit in 2026 and 5.5% in 2027, with debt at 113.4% of GDP in 2027.",
+   "social": "No national strike is announced this week. The Skeyes air-traffic notice runs until 9 January. Social partners meet again on 6 January on wages.",
+   "fr": "The joint committee on France's 2027 budget failed on 9 December and the Senate rejected the text again on 16 December. The government targets a 5.0% deficit in 2027. Without promulgation by 1 January, a special law would keep tax collection going.",
+   "gl": "The ECB raised its three key rates by 0.25 point on 17 December, taking the deposit rate to 2.75% from 23 December. Its staff see euro area inflation at 3.1% in 2026 and 2027 and growth at 1.4% in 2027. Gulf tanker attacks keep oil volatile."
   },
   "nl": {
-   "econ": "De NBB verwacht dat de groei in het vierde kwartaal vertraagt tot 0,2% omdat de gezinsconsumptie afkoelt. De inflatie bedroeg 5,09% in november (Statbel) en het Planbureau verwacht 5,6% in december, met overschrijding van de spilindex. Late betalingen en duurder krediet wegen op de kas.",
-   "labour": "Ongeveer een miljoen werknemers krijgen in januari een geïndexeerd loon na de overschrijding van de spilindex in december. Op 15 december keurde de Kamer goed dat werknemers verlof om dwingende redenen per uur kunnen opnemen. Werkgevers en vakbonden zien elkaar opnieuw op 6 januari.",
-   "geo": "Op 16 december claimden de Iraanse Revolutionaire Garde vier brandende tankers bij Hormuz, troffen drones tankers bij Basra en werden schepen bij Fujairah aangevallen; niet alle claims zijn bevestigd. Brent steeg ongeveer 3,7% tot zo'n 80,50 euro per vat. Cyberaanvallen met staatsbanden blijven een risico voor betaal- en IT-leveranciers. Op 17 december, na aanvallen op drie tankers voor de Emiraten, steeg Brent verder tot ongeveer 82 euro.",
-   "politics": "De regering-De Wever zit sinds 12 december in lopende zaken nadat ze geen akkoord vond over de begroting 2027, met een gat tot 13 miljard euro. Er is geen ontbinding, verkiezingsdatum of nieuwe coalitie aangekondigd. Een wetsontwerp met voorlopige twaalfden voor januari tot maart kwam op 15 december in de plenaire Kamer.",
-   "fiscal": "Zonder begroting 2027 zijn voorlopige twaalfden gepland voor januari tot maart. De tienjarige rente stond op 4,01% op 15 december (Agentschap van de Schuld), nog onder Frankrijk. De Commissie ziet een tekort van 5,2% in 2026 en 5,5% in 2027, met een schuld van 113,4% van het bbp in 2027.",
-   "social": "Na de non-profitstaking van 10 december is voor deze week geen nationale staking aangekondigd. De aanzegging bij luchtverkeersleider Skeyes loopt tot 9 januari. De sociale partners overleggen opnieuw op 6 januari over de lonen.",
-   "fr": "Twee moties van wantrouwen tegen premier Lecornu haalden het op 16 december niet omdat het RN zich onthield, nadat hij artikel 49.3 inzette voor de uitgavendelen van de begrotingen 2027. De teksten gaan nu terug naar de Senaat voor de eindstemmingen. Daarna gaan de belastingverhogingen voor grote bedrijven en gezinnen in.",
-   "gl": "De inflatie in de eurozone bedroeg 3,7% in november (snelle raming Eurostat). De ECB beslist vandaag en zal de depositorente naar verwachting optrekken naar 2,75%, met nieuwe stafprojecties. Brent steeg op 17 december tot ongeveer 82 euro per vat na nieuwe aanvallen op tankers."
+   "econ": "De NBB verwacht dat de groei in het vierde kwartaal vertraagt tot 0,2% omdat de gezinsconsumptie afkoelt. De inflatie bedroeg 5,09% in november (Statbel) en het Planbureau verwacht 5,6% in december, met overschrijding van de spilindex. Door de renteverhoging van de ECB wordt krediet vanaf 23 december duurder.",
+   "labour": "Ongeveer een miljoen werknemers krijgen in januari een geïndexeerd loon na de overschrijding van de spilindex in december. Werkgevers en vakbonden zien elkaar opnieuw op 6 januari. Vervroegde verkiezingen zouden de hervorming van index en pensioenen maandenlang open kunnen laten.",
+   "geo": "UK Maritime Trade Operations meldde op 17 december vijf aanvallen op tankers in de Golf, het hoogste aantal sinds het begin van de oorlog met Iran. Brent bleef op 18 december dicht bij zijn hoogtepunt, ongeveer 5% hoger over de week. Safeonweb waarschuwt voor geloofwaardige phishing met gestolen hotelboekingsgegevens.",
+   "politics": "Ontslagnemend premier De Wever zei op 17 december dat een herstart van zijn coalitie erg moeilijk lijkt en opende de weg naar verkiezingen via een verklaring tot herziening van de Grondwet. Het parlement heeft vakantie tot begin januari; experts situeren verkiezingen rond 14 of 21 maart. MR hoopt nog op een begroting, PS noemt verkiezingen de enige logische uitweg.",
+   "fiscal": "De Kamer keurde op 17 december voorlopige twaalfden voor januari tot maart goed, het derde jaar op rij dat zo begint. De 10-jarige rente stond op 4,01% op 15 december (Schuldagentschap). De Commissie verwacht een tekort van 5,2% in 2026 en 5,5% in 2027, met een schuld van 113,4% van het bbp in 2027.",
+   "social": "Er is deze week geen nationale staking aangekondigd. De aanzegging bij Skeyes loopt tot 9 januari. De sociale partners overleggen opnieuw op 6 januari over de lonen.",
+   "fr": "De bemiddelingscommissie over de Franse begroting 2027 mislukte op 9 december en de Senaat verwierp de tekst opnieuw op 16 december. De regering mikt op een tekort van 5,0% in 2027. Zonder afkondiging vóór 1 januari zou een bijzondere wet de belastinginning gaande houden.",
+   "gl": "De ECB verhoogde op 17 december haar drie basisrentes met 0,25 procentpunt, waardoor de depositorente vanaf 23 december 2,75% bedraagt. Haar economen zien de inflatie in de eurozone op 3,1% in 2026 en 2027 en de groei op 1,4% in 2027. Aanvallen op tankers in de Golf houden de olieprijs volatiel."
   },
   "fr": {
-   "econ": "La BNB s'attend à ce que la croissance ralentisse à 0,2 % au quatrième trimestre, la consommation des ménages fléchissant. L'inflation était de 5,09 % en novembre (Statbel) et le Bureau du Plan prévoit 5,6 % en décembre, avec le dépassement de l'indice-pivot. Les retards de paiement et un crédit plus cher pèsent sur la trésorerie.",
-   "labour": "Environ un million de salariés verront leur salaire indexé en janvier après le dépassement de l'indice-pivot en décembre. Le 15 décembre, la Chambre a voté pour permettre aux salariés de prendre le congé pour motif impérieux à l'heure. Patronat et syndicats se revoient le 6 janvier.",
-   "geo": "Le 16 décembre, les Gardiens de la révolution iraniens ont revendiqué quatre pétroliers en feu près d'Ormuz, des drones ont touché des pétroliers près de Bassora et des navires ont été attaqués au large de Fujaïrah ; toutes les revendications ne sont pas vérifiées. Le Brent a gagné environ 3,7 % à quelque 80,50 euros le baril. Les cyberattaques liées à des États restent un risque pour les prestataires de paiement et d'IT. Le 17 décembre, après des attaques contre trois pétroliers au large des Émirats, le Brent a encore monté à environ 82 euros.",
-   "politics": "Le gouvernement De Wever est en affaires courantes depuis le 12 décembre faute d'accord sur le budget 2027, l'écart étant chiffré jusqu'à 13 milliards d'euros. Aucune dissolution, date d'élection ou nouvelle coalition n'est annoncée. Un projet de douzièmes provisoires pour janvier à mars est arrivé en plénière de la Chambre le 15 décembre.",
-   "fiscal": "Sans budget 2027, des douzièmes provisoires sont prévus pour janvier à mars. Le taux à dix ans était de 4,01 % le 15 décembre (Agence de la Dette), toujours sous la France. La Commission prévoit un déficit de 5,2 % en 2026 et 5,5 % en 2027, avec une dette de 113,4 % du PIB en 2027.",
-   "social": "Aucune grève nationale n'est annoncée cette semaine après la grève du non-marchand du 10 décembre. Le préavis chez skeyes court jusqu'au 9 janvier. Les partenaires sociaux se revoient le 6 janvier sur les salaires.",
-   "fr": "Deux motions de censure contre Sébastien Lecornu ont échoué le 16 décembre, le RN s'abstenant, après le recours au 49.3 sur les parties dépenses des budgets 2027. Les textes repartent au Sénat avant les votes finaux. Les hausses d'impôts des grandes entreprises et des ménages s'appliqueraient ensuite.",
-   "gl": "L'inflation de la zone euro était de 3,7 % en novembre (estimation rapide d'Eurostat). La BCE décide aujourd'hui et devrait relever son taux de dépôt à 2,75 %, avec de nouvelles projections. Le Brent est monté à environ 82 euros le baril le 17 décembre après de nouvelles attaques de pétroliers."
+   "econ": "La BNB s'attend à un ralentissement de la croissance à 0,2 % au quatrième trimestre, la consommation des ménages se tassant. L'inflation était de 5,09 % en novembre (Statbel) et le Bureau du Plan prévoit 5,6 % en décembre, avec dépassement de l'indice pivot. La hausse des taux de la BCE renchérit le crédit dès le 23 décembre.",
+   "labour": "Environ un million de salariés recevront un salaire indexé en janvier après le dépassement de l'indice pivot en décembre. Employeurs et syndicats se revoient le 6 janvier. Des élections anticipées pourraient laisser les réformes de l'index et des pensions en suspens pendant des mois.",
+   "geo": "UK Maritime Trade Operations a signalé cinq attaques de pétroliers dans le Golfe le 17 décembre, un record depuis le début de la guerre avec l'Iran. Le Brent restait proche de son sommet le 18 décembre, en hausse d'environ 5 % sur la semaine. Safeonweb met en garde contre un phishing crédible utilisant des données de réservations hôtelières volées.",
+   "politics": "Le 17 décembre, le Premier ministre démissionnaire De Wever a jugé une relance de sa coalition très difficile et ouvert la voie à des élections via une déclaration de révision de la Constitution. Le Parlement est en congé jusqu'à début janvier ; les experts situent les élections vers le 14 ou le 21 mars. Le MR espère encore un budget, le PS parle de la seule issue logique.",
+   "fiscal": "La Chambre a adopté le 17 décembre des douzièmes provisoires pour janvier à mars, troisième année consécutive qui commence ainsi. Le taux à 10 ans était de 4,01 % le 15 décembre (Agence de la Dette). La Commission prévoit un déficit de 5,2 % en 2026 et 5,5 % en 2027, avec une dette de 113,4 % du PIB en 2027.",
+   "social": "Aucune grève nationale n'est annoncée cette semaine. Le préavis chez Skeyes court jusqu'au 9 janvier. Les partenaires sociaux se revoient le 6 janvier sur les salaires.",
+   "fr": "La commission mixte paritaire sur le budget français 2027 a échoué le 9 décembre et le Sénat a de nouveau rejeté le texte le 16 décembre. Le gouvernement vise un déficit de 5,0 % en 2027. Sans promulgation au 1er janvier, une loi spéciale permettrait de continuer à lever l'impôt.",
+   "gl": "La BCE a relevé ses trois taux directeurs de 0,25 point le 17 décembre, portant le taux de dépôt à 2,75 % dès le 23 décembre. Ses services prévoient une inflation de 3,1 % en 2026 et 2027 dans la zone euro et une croissance de 1,4 % en 2027. Les attaques de pétroliers dans le Golfe maintiennent le pétrole volatil."
   }
  },
  "sources": [
+  {
+   "t": "ECB: monetary policy decisions, deposit rate raised to 2.75% (17 Dec 2026)",
+   "u": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+  },
   {
    "t": "Statbel: health index by month, November 2026 (be.STAT, 27 Nov 2026)",
    "u": "https://bestat.statbel.fgov.be/bestat/api/views/d9a303dc-d393-4686-8fe2-234e03a857b8/result/HTML"
   },
   {
-   "t": "Statbel: number of bankruptcies per economic activity, October 2026 (be.STAT, 13 Nov 2026)",
-   "u": "https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=6f20761b-a0f9-44d6-835a-168417863f4e"
+   "t": "Statbel: number of bankruptcies per economic activity, last 13 months to October 2026 (be.STAT, 13 Nov 2026)",
+   "u": "https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=6688feb8-d6ce-49b7-a864-7a541af1587f"
   },
   {
    "t": "Federal Planning Bureau: inflation forecasts, 5.6% in December, pivot index December 2026 (1 Dec 2026)",
@@ -532,28 +522,24 @@
    "u": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-economies/belgium/economic-forecast-belgium_en"
   },
   {
-   "t": "Eurostat: euro area annual inflation down to 3.7%, flash estimate November 2026 (1 Dec 2026)",
-   "u": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
-  },
-  {
-   "t": "ECB: euro reference rate, 1 EUR = 1.0704 USD (16 Dec 2026)",
-   "u": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
-  },
-  {
-   "t": "L'Avenir/Belga: the Chamber eases leave for compelling reasons, Verlinden motion dropped (15 Dec 2026)",
-   "u": "https://www.lavenir.net/actu/belgique/2026/12/15/la-chambre-commence-par-les-votes-reportes-et-assouplit-le-conge-pour-motif-imperieux-la-motion-sur-la-ministre-de-la-justice-tombe-a-leau-QUHI6O4DAZEC7AYY5VGK3UQAW4/"
-  },
-  {
    "t": "Federal Debt Agency: key data, 10-year rate 4.01% (15 Dec 2026)",
    "u": "https://www.debtagency.be/nl"
   },
   {
-   "t": "Grafa: Brent crude climbs further amid tanker attacks (17 Dec 2026)",
-   "u": "https://grafa.com/en/news/united-states/brent-crude-hits-88-05-amid-tanker-attacks"
+   "t": "RTBF: De Wever opens the way to new elections, when could they be held? (17 Dec 2026)",
+   "u": "https://www.rtbf.be/article/bart-de-wever-ouvre-la-voie-a-de-nouvelles-elections-quand-pourraient-elles-etre-organisees-11831815"
   },
   {
-   "t": "Boursorama/Reuters: censure motions against Lecornu on the budget fail (16 Dec 2026)",
-   "u": "https://www.boursorama.com/actualite-economique/actualites/france-les-motions-de-censure-contre-lecornu-sur-le-budget-echouent-elles-aussi-90904386d10204519248c1dfea53538f"
+   "t": "RTBF: party reactions to De Wever's speech towards elections (17 Dec 2026)",
+   "u": "https://www.rtbf.be/article/cholera-quel-echec-seule-issue-logique-le-monde-politique-reagit-au-discours-vers-les-elections-de-bart-de-wever-11831770"
+  },
+  {
+   "t": "Trading Economics: Brent steadies after two-day rally on Gulf tanker attacks (18 Dec 2026)",
+   "u": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "t": "Public Sénat: Budget 2027, no agreement between deputies and senators (9 Dec 2026)",
+   "u": "https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee"
   }
  ]
 }
