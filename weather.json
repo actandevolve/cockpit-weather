@@ -1,32 +1,32 @@
 {
  "v": 5,
- "asof": "2026-12-18T05:45:27Z",
+ "asof": "2026-12-18T11:36:32Z",
  "region": "BE",
  "headline": {
-  "en": "Storm warning on politics and fiscal security: De Wever opened the way to early elections, likely in spring, as the Chamber voted provisional twelfths for January to March, while the ECB raised rates and new tanker attacks lift oil.",
-  "nl": "Stormwaarschuwing voor politiek en fiscale zekerheid: De Wever opende de weg naar vervroegde verkiezingen, wellicht in de lente, terwijl de Kamer voorlopige twaalfden voor januari tot maart stemde, de ECB de rente verhoogde en nieuwe aanvallen op tankers de olieprijs opdrijven.",
-  "fr": "Alerte tempête sur la politique et la sécurité fiscale : De Wever a ouvert la voie à des élections anticipées, sans doute au printemps, tandis que la Chambre a voté des douzièmes provisoires de janvier à mars, que la BCE a relevé ses taux et que de nouvelles attaques de pétroliers font monter le pétrole."
+  "en": "Storm warning on politics and fiscal security: De Wever opened the way to early elections, likely in spring, under provisional twelfths for January to March, while the ECB raised rates and a record day of Gulf tanker attacks keeps oil high.",
+  "nl": "Stormwaarschuwing voor politiek en fiscale zekerheid: De Wever opende de weg naar vervroegde verkiezingen, wellicht in de lente, onder voorlopige twaalfden voor januari tot maart, terwijl de ECB de rente verhoogde en een recorddag van aanvallen op tankers in de Golf de olieprijs hoog houdt.",
+  "fr": "Alerte tempête sur la politique et la sécurité fiscale : De Wever a ouvert la voie à des élections anticipées, sans doute au printemps, sous douzièmes provisoires de janvier à mars, tandis que la BCE a relevé ses taux et qu'une journée record d'attaques de pétroliers dans le Golfe maintient le pétrole à un niveau élevé."
  },
  "climate": {
   "geo": {
    "lv": 2,
    "be": {
-    "en": "Five tanker attacks in the Gulf on 17 December pushed Brent up about 5% this week, so energy, freight and cyber risk stay high for Belgian firms; stolen hotel booking data now feeds credible phishing (Safeonweb).",
-    "nl": "Vijf aanvallen op tankers in de Golf op 17 december duwden Brent deze week ongeveer 5% hoger, dus energie-, vracht- en cyberrisico blijven hoog voor Belgische bedrijven; gestolen hotelboekingsgegevens voeden nu geloofwaardige phishing (Safeonweb).",
-    "fr": "Cinq attaques de pétroliers dans le Golfe le 17 décembre ont fait grimper le Brent d'environ 5 % cette semaine : énergie, fret et risque cyber restent élevés pour les entreprises belges, et des données de réservations hôtelières volées alimentent un phishing crédible (Safeonweb)."
+    "en": "A record day of tanker attacks in the Gulf on 17 December left Brent about 5% higher on the week, so energy, freight and cyber risk stay high for Belgian firms; stolen hotel booking data now feeds credible phishing (Safeonweb).",
+    "nl": "Een recorddag van aanvallen op tankers in de Golf op 17 december liet Brent over de week ongeveer 5% hoger noteren, dus energie-, vracht- en cyberrisico blijven hoog voor Belgische bedrijven; gestolen hotelboekingsgegevens voeden nu geloofwaardige phishing (Safeonweb).",
+    "fr": "Une journée record d'attaques de pétroliers dans le Golfe le 17 décembre a laissé le Brent en hausse d'environ 5 % sur la semaine : énergie, fret et risque cyber restent élevés pour les entreprises belges, et des données de réservations hôtelières volées alimentent un phishing crédible (Safeonweb)."
    },
    "gl": {
-    "en": "Attacks on Gulf shipping are the most frequent since the Iran war began, yet Gulf exports stay near pre-war levels and the IEA still expects a supply surplus in 2027.",
-    "nl": "De aanvallen op de scheepvaart in de Golf zijn de talrijkste sinds het begin van de oorlog met Iran, maar de export uit de Golf blijft dicht bij het vooroorlogse niveau en het IEA verwacht in 2027 nog steeds een aanbodoverschot.",
-    "fr": "Les attaques contre la navigation dans le Golfe sont les plus nombreuses depuis le début de la guerre avec l'Iran, mais les exportations du Golfe restent proches du niveau d'avant-guerre et l'AIE prévoit toujours un excédent d'offre en 2027."
+    "en": "17 December saw the most tanker strikes in a single day since the Iran war began, yet analysts see a higher risk premium rather than a real cut in flows through Hormuz.",
+    "nl": "Op 17 december werden meer tankers getroffen dan op eender welke dag sinds het begin van de oorlog met Iran, maar analisten zien vooral een hogere risicopremie en geen echte daling van de stromen door Hormuz.",
+    "fr": "Le 17 décembre a connu le plus grand nombre de frappes de pétroliers en un jour depuis le début de la guerre avec l'Iran, mais les analystes y voient surtout une prime de risque plus élevée plutôt qu'une vraie baisse des flux par Ormuz."
    }
   },
   "social": {
    "lv": 1,
    "be": {
-    "en": "No national strike is announced this week; the Skeyes air-traffic notice runs until 9 January, social partners meet again on 6 January, and bankruptcies stood at 1,130 in October (Statbel).",
-    "nl": "Er is deze week geen nationale staking aangekondigd; de stakingsaanzegging bij Skeyes loopt tot 9 januari, de sociale partners zien elkaar opnieuw op 6 januari en er waren 1.130 faillissementen in oktober (Statbel).",
-    "fr": "Aucune grève nationale n'est annoncée cette semaine ; le préavis chez Skeyes court jusqu'au 9 janvier, les partenaires sociaux se revoient le 6 janvier et l'on comptait 1 130 faillites en octobre (Statbel)."
+    "en": "No national strike is announced this week; the Skeyes air-traffic notice runs until 9 January, social partners meet again on 6 January, and bankruptcies eased to 1,045 in November from 1,131 in October (Statbel).",
+    "nl": "Er is deze week geen nationale staking aangekondigd; de stakingsaanzegging bij Skeyes loopt tot 9 januari, de sociale partners zien elkaar opnieuw op 6 januari en het aantal faillissementen daalde tot 1.045 in november, tegenover 1.131 in oktober (Statbel).",
+    "fr": "Aucune grève nationale n'est annoncée cette semaine ; le préavis chez Skeyes court jusqu'au 9 janvier, les partenaires sociaux se revoient le 6 janvier et les faillites ont reculé à 1 045 en novembre, contre 1 131 en octobre (Statbel)."
    }
   },
   "econ": {
@@ -129,9 +129,9 @@
     "other": 0
    },
    "brief": {
-    "en": "Five tanker attacks in the Gulf on 17 December; Brent up about 5% this week.",
-    "nl": "Vijf aanvallen op tankers in de Golf op 17 december; Brent deze week ongeveer 5% hoger.",
-    "fr": "Cinq attaques de pétroliers dans le Golfe le 17 décembre ; le Brent prend environ 5 % sur la semaine."
+    "en": "Record day of Gulf tanker attacks on 17 December; Brent up about 5% this week.",
+    "nl": "Recorddag van aanvallen op tankers in de Golf op 17 december; Brent deze week ongeveer 5% hoger.",
+    "fr": "Journée record d'attaques de pétroliers dans le Golfe le 17 décembre ; le Brent prend environ 5 % sur la semaine."
    },
    "thr": {
     "en": "Fuel and freight costs could jump with each new attack on Gulf shipping, and stolen customer data could feed phishing that looks like a real booking or invoice.",
@@ -282,9 +282,9 @@
    "s": -1,
    "fn": "fleet",
    "ch": {
-    "en": "Statbel counted a record 633 bankruptcies in transport and storage from January to September; Brent rose about 5% this week after five tanker attacks, and the Skeyes notice runs until 9 January.",
-    "nl": "Statbel telde een record van 633 faillissementen in vervoer en opslag van januari tot september; Brent steeg deze week ongeveer 5% na vijf aanvallen op tankers, en de aanzegging bij Skeyes loopt tot 9 januari.",
-    "fr": "Statbel a recensé un record de 633 faillites dans le transport et l'entreposage de janvier à septembre ; le Brent a pris environ 5 % cette semaine après cinq attaques de pétroliers, et le préavis Skeyes court jusqu'au 9 janvier."
+    "en": "Statbel counted a record 633 bankruptcies in transport and storage from January to September and 80 more in November; Brent rose about 5% this week after a record day of tanker attacks, and the Skeyes notice runs until 9 January.",
+    "nl": "Statbel telde een record van 633 faillissementen in vervoer en opslag van januari tot september en nog 80 in november; Brent steeg deze week ongeveer 5% na een recorddag van aanvallen op tankers, en de aanzegging bij Skeyes loopt tot 9 januari.",
+    "fr": "Statbel a recensé un record de 633 faillites dans le transport et l'entreposage de janvier à septembre, puis 80 en novembre ; le Brent a pris environ 5 % cette semaine après une journée record d'attaques de pétroliers, et le préavis Skeyes court jusqu'au 9 janvier."
    },
    "op": {
     "en": "A clear fuel and index clause in rates, backed by route data, could turn cost increases into a fair, accepted price.",
@@ -312,9 +312,9 @@
    "s": -1,
    "fn": "dig",
    "ch": {
-    "en": "Wage indexation in January and dear energy squeeze margins, and guest data stolen from hotel software supplier Lighthouse (some 750 to 1,000 hotels in Belgium and the Netherlands) now feeds credible booking phishing.",
-    "nl": "Loonindexering in januari en dure energie knellen de marges, en gastgegevens gestolen bij hotelsoftwareleverancier Lighthouse (zo'n 750 tot 1.000 hotels in België en Nederland) voeden nu geloofwaardige boekingsphishing.",
-    "fr": "L'indexation des salaires en janvier et l'énergie chère serrent les marges, et des données de clients volées chez le fournisseur de logiciels hôteliers Lighthouse (quelque 750 à 1 000 hôtels en Belgique et aux Pays-Bas) alimentent un phishing crédible sur les réservations."
+    "en": "Statbel counted 183 bankruptcies in hospitality in November, wage indexation in January squeezes margins, and guest data stolen from hotel software supplier Lighthouse now feeds credible booking phishing.",
+    "nl": "Statbel telde 183 faillissementen in de horeca in november, de loonindexering in januari knelt de marges, en gastgegevens gestolen bij hotelsoftwareleverancier Lighthouse voeden nu geloofwaardige boekingsphishing.",
+    "fr": "Statbel a compté 183 faillites dans l'horeca en novembre, l'indexation des salaires en janvier serre les marges, et des données de clients volées chez le fournisseur de logiciels hôteliers Lighthouse alimentent un phishing crédible sur les réservations."
    },
    "op": {
     "en": "Telling guests clearly how bookings and payments are confirmed could protect trust and turn security into a reason to book direct.",
@@ -422,6 +422,20 @@
     "nl": "De politie op de luchthaven van Charleroi diende op 16 december een stakingsaanzegging in; acties voor Kerstmis zouden grenscontroles kunnen vertragen, dus extra reistijd kan verstandig zijn.",
     "fr": "La police de l'aéroport de Charleroi a déposé un préavis le 16 décembre ; des actions avant Noël pourraient ralentir les contrôles, prévoir plus de temps serait prudent."
    }
+  },
+  {
+   "rg": "vl",
+   "lv": 1,
+   "sec": [
+    "transport",
+    "hospitality",
+    "prof"
+   ],
+   "x": {
+    "en": "Border checks at Brussels Airport in Zaventem cause queues of up to four hours for non-EU arrivals over the holidays; visitors could arrive late.",
+    "nl": "Grenscontroles op Brussels Airport in Zaventem veroorzaken tijdens de feestdagen wachtrijen tot vier uur voor reizigers van buiten de EU; bezoekers zouden later kunnen aankomen.",
+    "fr": "Les contrôles frontaliers à Brussels Airport, à Zaventem, causent pendant les fêtes jusqu'à quatre heures d'attente aux voyageurs hors UE ; des visiteurs pourraient arriver en retard."
+   }
   }
  ],
  "sector_sources": [
@@ -456,6 +470,10 @@
   {
    "t": "BX1: the Chamber adopts the first tranche of provisional twelfths for 2027 (17 Dec 2026)",
    "u": "https://bx1.be/categories/politique/la-chambre-adopte-la-premiere-tranche-de-douziemes-provisoires-pour-2027/"
+  },
+  {
+   "t": "Brussels Times: airline groups warn of Christmas disruption from Brussels Airport border delays (16 Dec 2026)",
+   "u": "https://www.brusselstimes.com/2452538/airline-groups-warn-of-christmas-disruption-from-brussels-airport-border-delays"
   }
  ],
  "levels": {
@@ -471,8 +489,8 @@
  "l": {
   "en": {
    "econ": "The NBB expects growth to slow to 0.2% in the fourth quarter as household spending cools. Inflation was 5.09% in November (Statbel) and the Planning Bureau expects 5.6% in December, with the pivot index crossed. The ECB rate rise makes credit dearer from 23 December.",
-   "labour": "About one million employees get an indexed wage in January after the pivot index is crossed in December. Employers and unions meet again on 6 January. Early elections could leave index and pension reforms open for months.",
-   "geo": "UK Maritime Trade Operations reported five tanker attacks in the Gulf on 17 December, the most since the Iran war began. Brent held near its high on 18 December, up about 5% on the week. Safeonweb warns of credible phishing using stolen hotel booking data.",
+   "labour": "About one million employees get an indexed wage in January after the pivot index is crossed in December. Bankruptcies fell to 1,045 in November from 1,131 in October (Statbel), and employers and unions meet again on 6 January. Early elections could leave index and pension reforms open for months.",
+   "geo": "A record number of tankers was hit across the Gulf on 17 December, the most in one day since the Iran war began. Brent eased slightly on 18 December but stayed about 5% up on the week, as analysts see a risk premium rather than a real supply cut. Safeonweb warns of credible phishing using stolen hotel booking data.",
    "politics": "On 17 December caretaker Prime Minister De Wever said a revival of his coalition looks very hard and opened the way to elections through a declaration of constitutional revision. Parliament is on holiday until early January; experts place elections around 14 or 21 March. MR still hopes for a budget, while PS calls elections the only logical way out.",
    "fiscal": "The Chamber adopted provisional twelfths for January to March on 17 December, the third year in a row that starts this way. The 10-year yield stood at 4.01% on 15 December (Debt Agency). The Commission sees a 5.2% deficit in 2026 and 5.5% in 2027, with debt at 113.4% of GDP in 2027.",
    "social": "No national strike is announced this week. The Skeyes air-traffic notice runs until 9 January. Social partners meet again on 6 January on wages.",
@@ -481,8 +499,8 @@
   },
   "nl": {
    "econ": "De NBB verwacht dat de groei in het vierde kwartaal vertraagt tot 0,2% omdat de gezinsconsumptie afkoelt. De inflatie bedroeg 5,09% in november (Statbel) en het Planbureau verwacht 5,6% in december, met overschrijding van de spilindex. Door de renteverhoging van de ECB wordt krediet vanaf 23 december duurder.",
-   "labour": "Ongeveer een miljoen werknemers krijgen in januari een geïndexeerd loon na de overschrijding van de spilindex in december. Werkgevers en vakbonden zien elkaar opnieuw op 6 januari. Vervroegde verkiezingen zouden de hervorming van index en pensioenen maandenlang open kunnen laten.",
-   "geo": "UK Maritime Trade Operations meldde op 17 december vijf aanvallen op tankers in de Golf, het hoogste aantal sinds het begin van de oorlog met Iran. Brent bleef op 18 december dicht bij zijn hoogtepunt, ongeveer 5% hoger over de week. Safeonweb waarschuwt voor geloofwaardige phishing met gestolen hotelboekingsgegevens.",
+   "labour": "Ongeveer een miljoen werknemers krijgen in januari een geïndexeerd loon na de overschrijding van de spilindex in december. Het aantal faillissementen daalde tot 1.045 in november, tegenover 1.131 in oktober (Statbel), en werkgevers en vakbonden zien elkaar opnieuw op 6 januari. Vervroegde verkiezingen zouden de hervorming van index en pensioenen maandenlang open kunnen laten.",
+   "geo": "Op 17 december werden in de Golf meer tankers getroffen dan op eender welke dag sinds het begin van de oorlog met Iran. Brent gaf op 18 december licht toe maar bleef over de week ongeveer 5% hoger, omdat analisten eerder een risicopremie dan een echte aanbodsdaling zien. Safeonweb waarschuwt voor geloofwaardige phishing met gestolen hotelboekingsgegevens.",
    "politics": "Ontslagnemend premier De Wever zei op 17 december dat een herstart van zijn coalitie erg moeilijk lijkt en opende de weg naar verkiezingen via een verklaring tot herziening van de Grondwet. Het parlement heeft vakantie tot begin januari; experts situeren verkiezingen rond 14 of 21 maart. MR hoopt nog op een begroting, PS noemt verkiezingen de enige logische uitweg.",
    "fiscal": "De Kamer keurde op 17 december voorlopige twaalfden voor januari tot maart goed, het derde jaar op rij dat zo begint. De 10-jarige rente stond op 4,01% op 15 december (Schuldagentschap). De Commissie verwacht een tekort van 5,2% in 2026 en 5,5% in 2027, met een schuld van 113,4% van het bbp in 2027.",
    "social": "Er is deze week geen nationale staking aangekondigd. De aanzegging bij Skeyes loopt tot 9 januari. De sociale partners overleggen opnieuw op 6 januari over de lonen.",
@@ -491,8 +509,8 @@
   },
   "fr": {
    "econ": "La BNB s'attend à un ralentissement de la croissance à 0,2 % au quatrième trimestre, la consommation des ménages se tassant. L'inflation était de 5,09 % en novembre (Statbel) et le Bureau du Plan prévoit 5,6 % en décembre, avec dépassement de l'indice pivot. La hausse des taux de la BCE renchérit le crédit dès le 23 décembre.",
-   "labour": "Environ un million de salariés recevront un salaire indexé en janvier après le dépassement de l'indice pivot en décembre. Employeurs et syndicats se revoient le 6 janvier. Des élections anticipées pourraient laisser les réformes de l'index et des pensions en suspens pendant des mois.",
-   "geo": "UK Maritime Trade Operations a signalé cinq attaques de pétroliers dans le Golfe le 17 décembre, un record depuis le début de la guerre avec l'Iran. Le Brent restait proche de son sommet le 18 décembre, en hausse d'environ 5 % sur la semaine. Safeonweb met en garde contre un phishing crédible utilisant des données de réservations hôtelières volées.",
+   "labour": "Environ un million de salariés recevront un salaire indexé en janvier après le dépassement de l'indice pivot en décembre. Les faillites ont reculé à 1 045 en novembre contre 1 131 en octobre (Statbel), et employeurs et syndicats se revoient le 6 janvier. Des élections anticipées pourraient laisser les réformes de l'index et des pensions en suspens pendant des mois.",
+   "geo": "Le 17 décembre, un nombre record de pétroliers ont été frappés dans le Golfe, du jamais vu en un jour depuis le début de la guerre avec l'Iran. Le Brent s'est légèrement replié le 18 décembre mais restait en hausse d'environ 5 % sur la semaine, les analystes y voyant une prime de risque plutôt qu'une vraie baisse de l'offre. Safeonweb met en garde contre un phishing crédible utilisant des données de réservations hôtelières volées.",
    "politics": "Le 17 décembre, le Premier ministre démissionnaire De Wever a jugé une relance de sa coalition très difficile et ouvert la voie à des élections via une déclaration de révision de la Constitution. Le Parlement est en congé jusqu'à début janvier ; les experts situent les élections vers le 14 ou le 21 mars. Le MR espère encore un budget, le PS parle de la seule issue logique.",
    "fiscal": "La Chambre a adopté le 17 décembre des douzièmes provisoires pour janvier à mars, troisième année consécutive qui commence ainsi. Le taux à 10 ans était de 4,01 % le 15 décembre (Agence de la Dette). La Commission prévoit un déficit de 5,2 % en 2026 et 5,5 % en 2027, avec une dette de 113,4 % du PIB en 2027.",
    "social": "Aucune grève nationale n'est annoncée cette semaine. Le préavis chez Skeyes court jusqu'au 9 janvier. Les partenaires sociaux se revoient le 6 janvier sur les salaires.",
@@ -510,8 +528,8 @@
    "u": "https://bestat.statbel.fgov.be/bestat/api/views/d9a303dc-d393-4686-8fe2-234e03a857b8/result/HTML"
   },
   {
-   "t": "Statbel: number of bankruptcies per economic activity, last 13 months to October 2026 (be.STAT, 13 Nov 2026)",
-   "u": "https://bestat.statbel.fgov.be/bestat/crosstable.xhtml?view=6688feb8-d6ce-49b7-a864-7a541af1587f"
+   "t": "Statbel: bankruptcies per month and economic activity, last 13 months to November 2026 (be.STAT, Dec 2026)",
+   "u": "https://bestat.statbel.fgov.be/bestat/api/views/6688feb8-d6ce-49b7-a864-7a541af1587f/result/PDF"
   },
   {
    "t": "Federal Planning Bureau: inflation forecasts, 5.6% in December, pivot index December 2026 (1 Dec 2026)",
@@ -530,8 +548,8 @@
    "u": "https://www.rtbf.be/article/bart-de-wever-ouvre-la-voie-a-de-nouvelles-elections-quand-pourraient-elles-etre-organisees-11831815"
   },
   {
-   "t": "RTBF: party reactions to De Wever's speech towards elections (17 Dec 2026)",
-   "u": "https://www.rtbf.be/article/cholera-quel-echec-seule-issue-logique-le-monde-politique-reagit-au-discours-vers-les-elections-de-bart-de-wever-11831770"
+   "t": "Reuters via Free Malaysia Today: outgoing Belgian PM opens way to early elections (18 Dec 2026)",
+   "u": "https://www.freemalaysiatoday.com/category/world/2026/12/18/outgoing-belgian-pm-opens-way-to-early-elections-after-govt-collapse"
   },
   {
    "t": "Trading Economics: Brent steadies after two-day rally on Gulf tanker attacks (18 Dec 2026)",
