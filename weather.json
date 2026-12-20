@@ -1,24 +1,24 @@
 {
  "v": 5,
- "asof": "2026-12-20T05:42:10Z",
+ "asof": "2026-12-20T11:41:34Z",
  "region": "BE",
  "headline": {
-  "en": "Storm warning on politics and fiscal security: the caretaker government still has no route to a budget, with elections now the likeliest outcome, and the NBB sees the deficit widening to 6.4% by 2029, while Gulf tanker attacks keep oil near €84 a barrel.",
-  "nl": "Stormwaarschuwing voor politiek en fiscale zekerheid: de regering in lopende zaken heeft nog geen weg naar een begroting en verkiezingen worden het waarschijnlijkste scenario, de NBB ziet het tekort tot 6,4% oplopen in 2029, en aanvallen op tankers in de Golf houden olie rond 84 euro per vat.",
-  "fr": "Alerte tempête sur la politique et la sécurité fiscale : le gouvernement en affaires courantes n'a toujours pas de voie vers un budget et des élections deviennent l'issue la plus probable, la BNB voit le déficit grimper à 6,4 % en 2029, et les attaques de pétroliers dans le Golfe maintiennent le pétrole vers 84 euros le baril."
+  "en": "Storm warning on politics and fiscal security: the caretaker government still has no route to a budget, with elections now the likeliest outcome, and the NBB sees the deficit widening to 6.4% by 2029, while Iran claims new tanker fires near Hormuz with oil near €84 a barrel.",
+  "nl": "Stormwaarschuwing voor politiek en fiscale zekerheid: de regering in lopende zaken heeft nog geen weg naar een begroting en verkiezingen worden het waarschijnlijkste scenario, de NBB ziet het tekort tot 6,4% oplopen in 2029, en Iran meldt nieuwe tankerbranden bij Hormuz met olie rond 84 euro per vat.",
+  "fr": "Alerte tempête sur la politique et la sécurité fiscale : le gouvernement en affaires courantes n'a toujours pas de voie vers un budget et des élections deviennent l'issue la plus probable, la BNB voit le déficit grimper à 6,4 % en 2029, et l'Iran annonce de nouveaux incendies de pétroliers près d'Ormuz avec un pétrole vers 84 euros le baril."
  },
  "climate": {
   "geo": {
    "lv": 2,
    "be": {
-    "en": "Brent closed at about €84.10 a barrel on 18 December, up 5.5% over the week after Iran hit at least eight tankers in 24 hours, and the NBB notes that gas and electricity prices have climbed substantially since the summer; cyber risk and booking phishing stay high (Safeonweb).",
-    "nl": "Brent sloot op 18 december op ongeveer 84,10 euro per vat, 5,5% hoger over de week nadat Iran binnen 24 uur minstens acht tankers trof, en de NBB stelt dat gas- en elektriciteitsprijzen sinds de zomer fors gestegen zijn; cyberrisico en boekingsphishing blijven hoog (Safeonweb).",
-    "fr": "Le Brent a clôturé le 18 décembre à environ 84,10 euros le baril, en hausse de 5,5 % sur la semaine après que l'Iran a frappé au moins huit pétroliers en 24 heures, et la BNB relève que les prix du gaz et de l'électricité ont nettement augmenté depuis l'été ; le risque cyber et le phishing aux réservations restent élevés (Safeonweb)."
+    "en": "Brent closed at about €84.10 a barrel on 18 December, up about 6% over the week, and Iran claimed on 19 December that four more tankers caught fire near Hormuz (unverified); the NBB notes gas and electricity prices have climbed substantially since the summer, and cyber risk and booking phishing stay high (Safeonweb).",
+    "nl": "Brent sloot op 18 december op ongeveer 84,10 euro per vat, zowat 6% hoger over de week, en Iran meldde op 19 december dat nog vier tankers in brand vlogen bij Hormuz (niet bevestigd); de NBB stelt dat gas- en elektriciteitsprijzen sinds de zomer fors gestegen zijn, en cyberrisico en boekingsphishing blijven hoog (Safeonweb).",
+    "fr": "Le Brent a clôturé le 18 décembre à environ 84,10 euros le baril, en hausse d'environ 6 % sur la semaine, et l'Iran a affirmé le 19 décembre que quatre autres pétroliers avaient pris feu près d'Ormuz (non confirmé) ; la BNB relève une nette hausse des prix du gaz et de l'électricité depuis l'été, et le risque cyber et le phishing aux réservations restent élevés (Safeonweb)."
    },
    "gl": {
-    "en": "Iranian attacks have cut crude flows through the Strait of Hormuz to about 60% of pre-war levels in early December (Vortexa), and strikes now reach ship-to-ship transfers off Oman and Fujairah; Brent rose about 6% over the week.",
-    "nl": "Iraanse aanvallen drukten de ruwe-oliestroom door de Straat van Hormuz begin december tot ongeveer 60% van het vooroorlogse niveau (Vortexa), en de aanvallen treffen nu ook overslag van schip tot schip voor de kust van Oman en Fujairah; Brent steeg over de week met ongeveer 6%.",
-    "fr": "Les attaques iraniennes ont réduit le flux de brut par le détroit d'Ormuz à environ 60 % du niveau d'avant-guerre début décembre (Vortexa), et visent désormais les transbordements au large d'Oman et de Fujaïrah ; le Brent a pris environ 6 % sur la semaine."
+    "en": "At least 14 ships have been hit in the Gulf in a week, Iran suspended all Hormuz traffic overnight on 19–20 December citing storms, and war-risk insurance per transit has soared; analysts still see €93 a barrel as unlikely without damage to onshore sites.",
+    "nl": "In een week zijn minstens 14 schepen in de Golf getroffen, Iran schortte in de nacht van 19 op 20 december al het verkeer door Hormuz op wegens stormweer, en de oorlogsverzekering per doorvaart is fors gestegen; analisten achten 93 euro per vat nog onwaarschijnlijk zonder schade aan installaties op land.",
+    "fr": "Au moins 14 navires ont été touchés dans le Golfe en une semaine, l'Iran a suspendu tout trafic à Ormuz dans la nuit du 19 au 20 décembre en invoquant des tempêtes, et l'assurance risque de guerre par transit a flambé ; les analystes jugent encore 93 euros le baril improbable sans dégâts à des sites à terre."
    }
   },
   "social": {
@@ -129,9 +129,9 @@
     "other": 0
    },
    "brief": {
-    "en": "Brent closed near €84.10 on 18 December, up 5.5% in a week after Gulf tanker attacks.",
-    "nl": "Brent sloot op 18 december rond 84,10 euro, 5,5% hoger in een week na aanvallen op tankers in de Golf.",
-    "fr": "Le Brent a clôturé le 18 décembre vers 84,10 euros, en hausse de 5,5 % en une semaine après des attaques de pétroliers."
+    "en": "Brent near €84.10 after a 6% weekly rise; Iran claims four more tanker fires near Hormuz.",
+    "nl": "Brent rond 84,10 euro na een weekstijging van 6%; Iran meldt nog vier tankerbranden bij Hormuz.",
+    "fr": "Brent vers 84,10 euros après 6 % de hausse hebdomadaire ; l'Iran annonce quatre nouveaux pétroliers en feu."
    },
    "thr": {
     "en": "Fuel and freight costs could jump with each new attack on Gulf shipping, and stolen customer data could feed phishing that looks like a real booking or invoice.",
@@ -472,8 +472,8 @@
    "u": "https://www.delijn.be/en/content/staking-vakbondsactie"
   },
   {
-   "t": "Israel Hayom: Iran's push to close Hormuz, flows at about 60% of pre-war (Vortexa) (19 Dec 2026)",
-   "u": "https://www.israelhayom.com/2026/12/19/will-trumps-lifeline-be-cut-off-irans-push-to-close-hormuz-is-paying-off/"
+   "t": "Invezz: Brent climbs as Iran escalates ship attacks, at least 14 ships hit (20 Dec 2026)",
+   "u": "https://invezz.com/news/2026/12/20/brent-crude-climbs-as-iran-escalates-ship-attacks-but-a-crash-is-still-possible/"
   }
  ],
  "levels": {
@@ -490,7 +490,7 @@
   "en": {
    "econ": "The NBB's December projections see Belgian growth at 0.8% in 2026 and 0.9% in 2027, with inflation averaging 3.7% and 3.8% and peaking only in early 2027. Business confidence recovered to -12.4 in December, but consumers remain cautious at -13 and the ECB deposit rate rises to 2.75% on 23 December.",
    "labour": "The NBB expects unemployment to stay around 6.2%, but the number of employees fell in 2026 and job creation picks up only from 2028. Wages are indexed in January and the health index could rise 4.4% in 2027, so payroll costs keep climbing.",
-   "geo": "Iranian attacks cut Hormuz crude flows to about 60% of pre-war levels in early December (Vortexa) and lifted Brent about 6% over the week to roughly €84 a barrel on 18 December. Energy, freight and cyber risks remain the main channels to Belgian firms.",
+   "geo": "Iran escalated attacks on Gulf shipping, with at least 14 ships hit in a week, and on 19 December claimed four more tanker fires near Hormuz (unverified); Brent rose about 6% over the week to roughly €84 a barrel on 18 December. Energy, freight and cyber risks remain the main channels to Belgian firms.",
    "politics": "The De Wever government is in caretaker mode after its resignation. Elections, which first require a list of constitutional articles to revise, now look likelier than a budget deal; on 19 December Vooruit leader Conner Rousseau said a new five-party majority could be found quickly after a vote, while MR and Les Engagés still hope to relaunch the coalition.",
    "fiscal": "Provisional twelfths cover January to March. The NBB warns that public finances are on an unsustainable path: without new measures the deficit would widen from 4.7% of GDP in 2026 to 6.4% in 2029 and debt would reach 117%. The 10-year yield stood at 4.01% on 15 December.",
    "social": "No national strike is announced this week. The Skeyes air-traffic notice runs until 9 January. Social partners meet again on 6 January on wages.",
@@ -500,7 +500,7 @@
   "nl": {
    "econ": "De decemberprojecties van de NBB zien de Belgische groei op 0,8% in 2026 en 0,9% in 2027, met een gemiddelde inflatie van 3,7% en 3,8% die pas begin 2027 piekt. Het ondernemersvertrouwen herstelde tot -12,4 in december, maar consumenten blijven voorzichtig op -13 en de ECB-depositorente stijgt op 23 december tot 2,75%.",
    "labour": "De NBB verwacht dat de werkloosheid rond 6,2% blijft, maar het aantal werknemers daalde in 2026 en de jobcreatie trekt pas vanaf 2028 aan. De lonen worden in januari geïndexeerd en de gezondheidsindex kan in 2027 met 4,4% stijgen, dus de loonkost blijft klimmen.",
-   "geo": "Iraanse aanvallen drukten de oliestroom door Hormuz begin december tot ongeveer 60% van het vooroorlogse niveau (Vortexa) en tilden Brent over de week ongeveer 6% hoger tot zowat 84 euro per vat op 18 december. Energie, vracht en cyber blijven de voornaamste kanalen naar Belgische bedrijven.",
+   "geo": "Iran voerde de aanvallen op de scheepvaart in de Golf op, met minstens 14 getroffen schepen in een week, en meldde op 19 december nog vier tankerbranden bij Hormuz (niet bevestigd); Brent steeg over de week ongeveer 6% tot zowat 84 euro per vat op 18 december. Energie, vracht en cyber blijven de voornaamste kanalen naar Belgische bedrijven.",
    "politics": "De regering-De Wever is in lopende zaken na haar ontslag. Verkiezingen, die eerst een lijst van te herziene grondwetsartikelen vereisen, lijken nu waarschijnlijker dan een begrotingsakkoord; Vooruit-voorzitter Conner Rousseau zei op 19 december dat na een stembusgang snel een nieuwe vijfpartijenmeerderheid kan worden gevonden, terwijl MR en Les Engagés de coalitie nog willen herlanceren.",
    "fiscal": "Voorlopige twaalfden dekken januari tot maart. De NBB waarschuwt dat de overheidsfinanciën op een onhoudbaar pad zitten: zonder nieuwe maatregelen loopt het tekort op van 4,7% van het bbp in 2026 tot 6,4% in 2029 en bereikt de schuld 117%. De 10-jarige rente stond op 15 december op 4,01%.",
    "social": "Er is deze week geen nationale staking aangekondigd. De aanzegging bij Skeyes loopt tot 9 januari. De sociale partners overleggen opnieuw op 6 januari over de lonen.",
@@ -510,7 +510,7 @@
   "fr": {
    "econ": "Les projections de décembre de la BNB voient la croissance belge à 0,8 % en 2026 et 0,9 % en 2027, avec une inflation moyenne de 3,7 % puis 3,8 % qui ne culminerait qu'au début 2027. La confiance des entreprises est remontée à -12,4 en décembre, mais les consommateurs restent prudents à -13 et le taux de dépôt de la BCE passe à 2,75 % le 23 décembre.",
    "labour": "La BNB prévoit un chômage autour de 6,2 %, mais le nombre de salariés a reculé en 2026 et la création d'emplois ne reprend qu'à partir de 2028. Les salaires sont indexés en janvier et l'indice santé pourrait grimper de 4,4 % en 2027 : la masse salariale continue d'augmenter.",
-   "geo": "Les attaques iraniennes ont réduit le flux de brut par Ormuz à environ 60 % du niveau d'avant-guerre début décembre (Vortexa) et fait monter le Brent d'environ 6 % sur la semaine, à quelque 84 euros le baril le 18 décembre. Énergie, fret et cyber restent les principaux canaux vers les entreprises belges.",
+   "geo": "L'Iran a intensifié ses attaques contre la navigation dans le Golfe, avec au moins 14 navires touchés en une semaine, et a affirmé le 19 décembre que quatre autres pétroliers avaient pris feu près d'Ormuz (non confirmé) ; le Brent a pris environ 6 % sur la semaine, à quelque 84 euros le baril le 18 décembre. Énergie, fret et cyber restent les principaux canaux vers les entreprises belges.",
    "politics": "Le gouvernement De Wever est en affaires courantes après sa démission. Des élections, qui exigent d'abord une liste d'articles de la Constitution à réviser, semblent désormais plus probables qu'un accord budgétaire ; le 19 décembre, le président de Vooruit Conner Rousseau a estimé qu'une nouvelle majorité à cinq pourrait être trouvée rapidement après un scrutin, tandis que le MR et Les Engagés espèrent encore relancer la coalition.",
    "fiscal": "Des douzièmes provisoires couvrent janvier à mars. La BNB avertit que les finances publiques suivent une trajectoire insoutenable : sans nouvelles mesures, le déficit passerait de 4,7 % du PIB en 2026 à 6,4 % en 2029 et la dette atteindrait 117 %. Le taux à 10 ans était de 4,01 % le 15 décembre.",
    "social": "Aucune grève nationale n'est annoncée cette semaine. Le préavis chez Skeyes court jusqu'au 9 janvier. Les partenaires sociaux se revoient le 6 janvier sur les salaires.",
@@ -537,7 +537,7 @@
   },
   {
    "t": "ECB: euro reference rate, 1 EUR = 1.0704 USD (18 Dec 2026)",
-   "u": "https://www.ecb.europa.eu/stats/policy%5Fand%5Fexchange%5Frates/euro%5Freference%5Fexchange%5Frates/html/eurofxref-graph-usd.en.html"
+   "u": "https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf"
   },
   {
    "t": "Statbel: health index by month, November 2026 (be.STAT, 27 Nov 2026)",
@@ -552,8 +552,8 @@
    "u": "https://www.insee.fr/fr/statistiques/fichier/9204521/ndc-dec-2026.pdf"
   },
   {
-   "t": "The National: oil prices post 5% weekly gain as Iran escalates Hormuz attacks (19 Dec 2026)",
-   "u": "https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+   "t": "ANC Stock Investments: oil's biggest weekly gain in two months, Brent settles Friday, Hormuz tanker claims (20 Dec 2026)",
+   "u": "https://ancstockinvestments.com/blog/2026/12/20/oil-price-biggest-weekly-gain-hormuz-tanker-attacks/"
   },
   {
    "t": "Archyde (citing RTL): Rousseau outlines a possible five-party coalition after the fall of the De Wever government (19 Dec 2026)",
