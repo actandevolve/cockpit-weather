@@ -1,32 +1,32 @@
 {
  "v": 5,
- "asof": "2026-12-21T11:42:00Z",
+ "asof": "2026-12-22T05:42:00Z",
  "region": "BE",
  "headline": {
-  "en": "Storm warning on politics and fiscal security: Vooruit has ruled out reviving the coalition and experts are drafting the constitutional revision list for elections, with 14 March mentioned, while the next government must find €25 billion and oil holds around €84 a barrel.",
-  "nl": "Stormwaarschuwing voor politiek en fiscale zekerheid: Vooruit sluit een herstart van de coalitie uit en experts werken aan de lijst van te herziene grondwetsartikelen voor verkiezingen, met 14 maart als mogelijke datum, terwijl de volgende regering 25 miljard euro moet vinden en olie rond 84 euro per vat blijft.",
-  "fr": "Alerte tempête sur la politique et la sécurité fiscale : Vooruit exclut une relance de la coalition et des experts préparent la liste d'articles de la Constitution à réviser en vue d'élections, le 14 mars étant évoqué, tandis que le prochain gouvernement devra trouver 25 milliards d'euros et que le pétrole reste vers 84 euros le baril."
+  "en": "Storm warning on geopolitics, politics and fiscal security: a wave of cyberattacks hit FPS Finance, bpost and Carrefour Belgium, Brent nears €84.80 a barrel, and early elections are being prepared while the next government must find €25 billion.",
+  "nl": "Stormwaarschuwing voor geopolitiek, politiek en fiscale zekerheid: een golf van cyberaanvallen trof FOD Financiën, bpost en Carrefour België, Brent nadert 84,80 euro per vat, en vervroegde verkiezingen worden voorbereid terwijl de volgende regering 25 miljard euro moet vinden.",
+  "fr": "Alerte tempête sur la géopolitique, la politique et la sécurité fiscale : une vague de cyberattaques a touché le SPF Finances, bpost et Carrefour Belgique, le Brent approche 84,80 euros le baril, et des élections anticipées se préparent alors que le prochain gouvernement devra trouver 25 milliards d'euros."
  },
  "climate": {
   "geo": {
-   "lv": 2,
+   "lv": 3,
    "be": {
-    "en": "Brent traded around €84 a barrel on the morning of 21 December after a 6.2% weekly gain, as Iran widened attacks to tankers transferring oil at sea; the NBB notes gas and electricity prices have climbed substantially since the summer, and cyber risk and booking phishing stay high (Safeonweb).",
-    "nl": "Brent noteerde op de ochtend van 21 december rond 84 euro per vat na een weekwinst van 6,2%, nu Iran zijn aanvallen uitbreidt tot tankers die op zee olie overslaan; de NBB stelt dat gas- en elektriciteitsprijzen sinds de zomer fors gestegen zijn, en cyberrisico en boekingsphishing blijven hoog (Safeonweb).",
-    "fr": "Le Brent s'échangeait vers 84 euros le baril le matin du 21 décembre après une hausse hebdomadaire de 6,2 %, l'Iran étendant ses attaques aux pétroliers qui transbordent du brut en mer ; la BNB relève une nette hausse des prix du gaz et de l'électricité depuis l'été, et le risque cyber et le phishing aux réservations restent élevés (Safeonweb)."
+    "en": "A wave of cyber incidents hit FPS Finance (data on about 600,000 people), bpost's parcel-label system, Carrefour Belgium's loyalty card and Eurostar in recent days, and the CCB warns of more attacks and very credible phishing; Brent traded near €84.80 a barrel early on 22 December.",
+    "nl": "Een golf van cyberincidenten trof de voorbije dagen FOD Financiën (gegevens van ongeveer 600.000 mensen), het verzendlabelsysteem van bpost, de klantenkaart van Carrefour België en Eurostar, en het CCB waarschuwt voor meer aanvallen en zeer geloofwaardige phishing; Brent noteerde vroeg op 22 december rond 84,80 euro per vat.",
+    "fr": "Une vague d'incidents cyber a touché ces derniers jours le SPF Finances (données d'environ 600 000 personnes), le système d'étiquettes colis de bpost, la carte de fidélité de Carrefour Belgique et Eurostar, et le CCB met en garde contre d'autres attaques et un phishing très crédible ; le Brent s'échangeait vers 84,80 euros le baril tôt le 22 décembre."
    },
    "gl": {
-    "en": "After last week's record wave of attacks on Gulf shipping, Iran targeted ship-to-ship oil transfers outside the Gulf over the weekend and the Houthis hit a pier near a Saudi refinery at Jazan; most Gulf producers still ship close to pre-war levels.",
-    "nl": "Na de recordgolf van aanvallen op de scheepvaart in de Golf vorige week viseerde Iran dit weekend olieoverslag tussen schepen buiten de Golf en troffen de Houthi's een pier bij een Saoedische raffinaderij in Jazan; de meeste Golfproducenten verschepen nog bijna zoveel als voor de oorlog.",
-    "fr": "Après la vague record d'attaques contre la navigation dans le Golfe la semaine dernière, l'Iran a visé ce week-end des transbordements de pétrole hors du Golfe et les Houthis ont frappé une jetée près d'une raffinerie saoudienne à Jazan ; la plupart des producteurs du Golfe expédient encore presque autant qu'avant la guerre."
+    "en": "A bulk carrier and a tanker were hit by projectiles in the Strait of Hormuz on 21 December and a projectile struck a Saudi port the day before, yet Saudi crude exports rose 16.5% in October, so the oil rise remains a risk premium rather than lost supply.",
+    "nl": "Een bulkschip en een tanker werden op 21 december in de Straat van Hormuz door projectielen geraakt en een dag eerder trof een projectiel een Saoedische haven, maar de Saoedische ruwe-olie-export steeg in oktober met 16,5%, zodat de oliestijging eerder een risicopremie is dan verloren aanbod.",
+    "fr": "Un vraquier et un pétrolier ont été touchés par des projectiles dans le détroit d'Ormuz le 21 décembre et un projectile a frappé un port saoudien la veille, mais les exportations saoudiennes de brut ont progressé de 16,5 % en octobre : la hausse du pétrole reste une prime de risque plutôt qu'une perte d'offre."
    }
   },
   "social": {
    "lv": 1,
    "be": {
-    "en": "No national strike is announced this week and the Skeyes air-traffic notice runs until 9 January; the NBB expects unemployment to stay at 6.2% in 2026 and 2027, though the number of employees fell this year, and bankruptcies eased to 1,045 in November (Statbel).",
-    "nl": "Er is deze week geen nationale staking aangekondigd en de stakingsaanzegging bij Skeyes loopt tot 9 januari; de NBB verwacht dat de werkloosheid in 2026 en 2027 op 6,2% blijft, al daalde het aantal werknemers dit jaar, en het aantal faillissementen zakte tot 1.045 in november (Statbel).",
-    "fr": "Aucune grève nationale n'est annoncée cette semaine et le préavis chez Skeyes court jusqu'au 9 janvier ; la BNB prévoit un chômage stable à 6,2 % en 2026 et 2027, même si le nombre de salariés a reculé cette année, et les faillites ont baissé à 1 045 en novembre (Statbel)."
+    "en": "No national strike is announced this week and the Skeyes air-traffic notice runs until 9 January; the NBB expects unemployment to stay at 6.2% in 2026 and 2027, and Statbel counted 1,045 bankruptcies in November, fewer than in October but a record for a November.",
+    "nl": "Er is deze week geen nationale staking aangekondigd en de stakingsaanzegging bij Skeyes loopt tot 9 januari; de NBB verwacht dat de werkloosheid in 2026 en 2027 op 6,2% blijft, en Statbel telde 1.045 faillissementen in november, minder dan in oktober maar een record voor een novembermaand.",
+    "fr": "Aucune grève nationale n'est annoncée cette semaine et le préavis chez Skeyes court jusqu'au 9 janvier ; la BNB prévoit un chômage stable à 6,2 % en 2026 et 2027, et Statbel a compté 1 045 faillites en novembre, moins qu'en octobre mais un record pour un mois de novembre."
    }
   },
   "econ": {
@@ -45,15 +45,15 @@
   "fiscal": {
    "lv": 3,
    "be": {
-    "en": "The government is in caretaker mode with provisional twelfths for January to March, Vooruit has ruled out reviving the coalition, and cabinet experts began work on 21 December on a constitutional revision list that would dissolve parliament, with 14 March mentioned for elections. The NBB sees the deficit rising from 4.7% of GDP in 2026 to 6.4% in 2029 without new measures, and its governor says €25 billion must be found over five years; the 10-year yield stood at 4.01% (Debt Agency, 15 December).",
-    "nl": "De regering is in lopende zaken met voorlopige twaalfden voor januari tot maart, Vooruit sluit een herstart van de coalitie uit, en kabinetsexperts begonnen op 21 december aan een lijst van te herziene grondwetsartikelen die het parlement zou ontbinden, met 14 maart als genoemde verkiezingsdatum. De NBB ziet het tekort zonder nieuwe maatregelen oplopen van 4,7% van het bbp in 2026 tot 6,4% in 2029, en haar gouverneur zegt dat er over vijf jaar 25 miljard euro gevonden moet worden; de 10-jarige rente stond op 4,01% (Schuldagentschap, 15 december).",
-    "fr": "Le gouvernement est en affaires courantes avec des douzièmes provisoires de janvier à mars, Vooruit exclut une relance de la coalition, et des experts des cabinets ont entamé le 21 décembre une liste d'articles de la Constitution à réviser qui dissoudrait le Parlement, le 14 mars étant évoqué pour les élections. La BNB voit le déficit passer de 4,7 % du PIB en 2026 à 6,4 % en 2029 sans nouvelles mesures, et son gouverneur estime qu'il faudra trouver 25 milliards d'euros en cinq ans ; le taux à 10 ans était de 4,01 % (Agence de la Dette, 15 décembre)."
+    "en": "The government is in caretaker mode with provisional twelfths for January to March; cabinet experts began drafting a constitutional revision declaration on 21 December that would dissolve parliament, a Chamber committee meets on 6 January and 14 March is mentioned for elections, while MR still resists. The NBB sees the deficit rising from 4.7% of GDP in 2026 to 6.4% in 2029 without new measures, its governor says €25 billion must be found over five years, and the 10-year yield stood at 4.01% (Debt Agency, 15 December).",
+    "nl": "De regering is in lopende zaken met voorlopige twaalfden voor januari tot maart; kabinetsexperts begonnen op 21 december aan een herzieningsverklaring van de Grondwet die het parlement zou ontbinden, een Kamercommissie vergadert op 6 januari en 14 maart wordt genoemd voor verkiezingen, terwijl MR zich blijft verzetten. De NBB ziet het tekort zonder nieuwe maatregelen oplopen van 4,7% van het bbp in 2026 tot 6,4% in 2029, haar gouverneur zegt dat er over vijf jaar 25 miljard euro gevonden moet worden, en de 10-jarige rente stond op 4,01% (Schuldagentschap, 15 december).",
+    "fr": "Le gouvernement est en affaires courantes avec des douzièmes provisoires de janvier à mars ; des experts des cabinets ont entamé le 21 décembre une déclaration de révision de la Constitution qui dissoudrait le Parlement, une commission de la Chambre se réunit le 6 janvier et le 14 mars est évoqué pour les élections, le MR restant réticent. La BNB voit le déficit passer de 4,7 % du PIB en 2026 à 6,4 % en 2029 sans nouvelles mesures, son gouverneur estime qu'il faudra trouver 25 milliards d'euros en cinq ans, et le taux à 10 ans était de 4,01 % (Agence de la Dette, 15 décembre)."
    }
   },
   "fr": {
-   "en": "France adopted its 2027 budgets on 18 December, and the Banque de France (18 December) sees growth of only 0.2% in 2026 and 0.5% in 2027, with unemployment peaking at 8.4% in 2027.",
-   "nl": "Frankrijk keurde op 18 december zijn begrotingen 2027 goed, en de Banque de France (18 december) verwacht slechts 0,2% groei in 2026 en 0,5% in 2027, met een werkloosheid die in 2027 piekt op 8,4%.",
-   "fr": "La France a adopté ses budgets 2027 le 18 décembre, et la Banque de France (18 décembre) ne prévoit que 0,2 % de croissance en 2026 et 0,5 % en 2027, avec un chômage culminant à 8,4 % en 2027."
+   "en": "France adopted its 2027 budgets on 18 December; INSEE (16 December) reports a 0.2% fall in activity in the third quarter and expects persistent gloom in early 2027, and the Banque de France sees growth of 0.5% in 2027.",
+   "nl": "Frankrijk keurde op 18 december zijn begrotingen 2027 goed; INSEE (16 december) meldt een daling van de activiteit met 0,2% in het derde kwartaal en verwacht aanhoudende somberheid begin 2027, en de Banque de France ziet 0,5% groei in 2027.",
+   "fr": "La France a adopté ses budgets 2027 le 18 décembre ; l'INSEE (16 décembre) relève un recul de l'activité de 0,2 % au troisième trimestre et prévoit une morosité persistante début 2027, et la Banque de France table sur 0,5 % de croissance en 2027."
   }
  },
  "themes": {
@@ -100,9 +100,9 @@
     "other": 0
    },
    "brief": {
-    "en": "NBB: unemployment steady at 6.2%, but fewer employees in 2026; wages indexed in January.",
-    "nl": "NBB: werkloosheid stabiel op 6,2%, maar minder werknemers in 2026; lonen geïndexeerd in januari.",
-    "fr": "BNB : chômage stable à 6,2 %, mais moins de salariés en 2026 ; salaires indexés en janvier."
+    "en": "Record November with 1,045 bankruptcies and 2,786 jobs lost (Statbel); wages indexed in January.",
+    "nl": "Recordnovember met 1.045 faillissementen en 2.786 verloren banen (Statbel); lonen geïndexeerd in januari.",
+    "fr": "Novembre record avec 1 045 faillites et 2 786 emplois perdus (Statbel) ; salaires indexés en janvier."
    },
    "thr": {
     "en": "January indexation raises payroll before revenue follows, and the NBB sees the health index rising 4.4% in 2027, so further wage indexations could come while sales stay flat.",
@@ -116,32 +116,32 @@
    }
   },
   "geo": {
-   "lv": 2,
+   "lv": 3,
    "sec": {
     "build": 1,
     "transport": -1,
-    "retail": 0,
+    "retail": -1,
     "hospitality": -1,
     "prof": 0,
     "industry": -1,
-    "health": 0,
+    "health": -1,
     "tech": 1,
     "other": 0
    },
    "brief": {
-    "en": "Brent around €84 on 21 December; Iran now also targets oil transfers at sea outside the Gulf.",
-    "nl": "Brent rond 84 euro op 21 december; Iran viseert nu ook olieoverslag op zee buiten de Golf.",
-    "fr": "Brent vers 84 euros le 21 décembre ; l'Iran vise aussi les transbordements en mer hors du Golfe."
+    "en": "Cyberattacks hit FPS Finance, bpost and Carrefour Belgium; Brent near €84.80 on 22 December.",
+    "nl": "Cyberaanvallen treffen FOD Financiën, bpost en Carrefour België; Brent rond 84,80 euro op 22 december.",
+    "fr": "Cyberattaques contre le SPF Finances, bpost et Carrefour Belgique ; Brent vers 84,80 euros le 22 décembre."
    },
    "thr": {
-    "en": "Fuel and freight costs could jump with each new attack on Gulf shipping, and stolen customer data could feed phishing that looks like a real booking or invoice.",
-    "nl": "Brandstof- en vrachtkosten zouden bij elke nieuwe aanval op de scheepvaart in de Golf kunnen opspringen, en gestolen klantgegevens zouden phishing kunnen voeden die op een echte boeking of factuur lijkt.",
-    "fr": "Les coûts du carburant et du fret pourraient bondir à chaque nouvelle attaque dans le Golfe, et des données clients volées pourraient alimenter un phishing qui ressemble à une vraie réservation ou facture."
+    "en": "Stolen names, addresses and bank account numbers could feed phishing that looks like a real tax, delivery or payment message, while each new attack on Gulf shipping could lift fuel and freight costs.",
+    "nl": "Gestolen namen, adressen en rekeningnummers zouden phishing kunnen voeden die lijkt op een echt bericht van de belastingen, een levering of een betaling, terwijl elke nieuwe aanval op de scheepvaart in de Golf brandstof- en vrachtkosten kan opdrijven.",
+    "fr": "Des noms, adresses et numéros de compte volés pourraient alimenter un phishing qui ressemble à un vrai message du fisc, d'une livraison ou d'un paiement, tandis que chaque nouvelle attaque dans le Golfe pourrait faire grimper carburant et fret."
    },
    "opp": {
-    "en": "Demand for energy savings and secure digital services could grow as companies seek to reduce their exposure.",
-    "nl": "De vraag naar energiebesparing en veilige digitale diensten zou kunnen groeien nu bedrijven hun blootstelling willen verkleinen.",
-    "fr": "La demande d'économies d'énergie et de services numériques sécurisés pourrait croître, les entreprises cherchant à réduire leur exposition."
+    "en": "Demand for energy savings and secure digital services could grow as companies seek to cut their exposure to energy prices and cyber risk.",
+    "nl": "De vraag naar energiebesparing en veilige digitale diensten zou kunnen groeien nu bedrijven hun blootstelling aan energieprijzen en cyberrisico willen verkleinen.",
+    "fr": "La demande d'économies d'énergie et de services numériques sécurisés pourrait croître, les entreprises cherchant à réduire leur exposition aux prix de l'énergie et au risque cyber."
    }
   },
   "politics": {
@@ -245,9 +245,9 @@
     "other": 0
    },
    "brief": {
-    "en": "Banque de France: French growth 0.2% in 2026, 0.5% in 2027; unemployment peaks at 8.4%.",
-    "nl": "Banque de France: Franse groei 0,2% in 2026, 0,5% in 2027; werkloosheid piekt op 8,4%.",
-    "fr": "Banque de France : croissance de 0,2 % en 2026 et 0,5 % en 2027 ; chômage au pic de 8,4 %."
+    "en": "INSEE: French activity fell 0.2% in Q3, gloom persists in early 2027; budgets 2027 adopted.",
+    "nl": "INSEE: Franse activiteit daalde 0,2% in het derde kwartaal, somberheid begin 2027; begrotingen 2027 goedgekeurd.",
+    "fr": "INSEE : activité en recul de 0,2 % au 3e trimestre, morosité début 2027 ; budgets 2027 adoptés."
    },
    "thr": {
     "en": "Weak French demand and higher levies in the 2027 budgets could make French industrial clients order later and pay more slowly.",
@@ -282,9 +282,9 @@
    "s": -1,
    "fn": "fleet",
    "ch": {
-    "en": "Statbel counted a record 633 bankruptcies in transport and storage from January to September and 80 more in November; Brent stood around €84 on 21 December as Iran widened its tanker attacks, and the Skeyes notice runs until 9 January.",
-    "nl": "Statbel telde van januari tot september een record van 633 faillissementen in vervoer en opslag en nog 80 in november; Brent stond op 21 december rond 84 euro nu Iran zijn aanvallen op tankers uitbreidt, en de Skeyes-aanzegging loopt tot 9 januari.",
-    "fr": "Statbel a recensé un record de 633 faillites dans le transport et l'entreposage de janvier à septembre et 80 de plus en novembre ; le Brent se maintenait le 21 décembre vers 84 euros avec l'extension des attaques iraniennes contre les pétroliers, et le préavis Skeyes court jusqu'au 9 janvier."
+    "en": "Statbel counts 795 bankruptcies in transport and storage in the first eleven months, a record; Brent traded near €84.80 on 22 December after new strikes on ships in Hormuz, and the Skeyes notice runs until 9 January.",
+    "nl": "Statbel telt 795 faillissementen in vervoer en opslag in de eerste elf maanden, een record; Brent noteerde rond 84,80 euro op 22 december na nieuwe aanvallen op schepen in Hormuz, en de Skeyes-aanzegging loopt tot 9 januari.",
+    "fr": "Statbel compte 795 faillites dans le transport et l'entreposage sur les onze premiers mois, un record ; le Brent s'échangeait vers 84,80 euros le 22 décembre après de nouvelles frappes contre des navires à Ormuz, et le préavis Skeyes court jusqu'au 9 janvier."
    },
    "op": {
     "en": "A clear fuel and index clause in rates, backed by route data, could turn cost increases into a fair, accepted price.",
@@ -293,18 +293,18 @@
    }
   },
   "retail": {
-   "lv": 2,
+   "lv": 3,
    "s": -1,
-   "fn": "mkt",
+   "fn": "log",
    "ch": {
-    "en": "Trade confidence picked up to -9.2 in December (NBB), but consumer confidence stays at -13 and the NBB expects household real disposable income to fall 1.4% in 2026.",
-    "nl": "Het vertrouwen in de handel herstelde tot -9,2 in december (NBB), maar het consumentenvertrouwen blijft op -13 en de NBB verwacht dat het reëel beschikbaar inkomen van de gezinnen in 2026 met 1,4% daalt.",
-    "fr": "La confiance dans le commerce est remontée à -9,2 en décembre (BNB), mais celle des consommateurs reste à -13 et la BNB prévoit une baisse de 1,4 % du revenu disponible réel des ménages en 2026."
+    "en": "bpost's label system for webshops went down after a cyberattack on the evening of 18 December, about a quarter of its usual year-end volume, and some webshops still could not ship on 21 December; Carrefour Belgium's loyalty-card data was also accessed.",
+    "nl": "Het labelsysteem van bpost voor webshops viel uit na een cyberaanval op de avond van 18 december, ongeveer een kwart van het gebruikelijke eindejaarsvolume, en sommige webshops konden op 21 december nog altijd niet verzenden; ook klantenkaartgegevens van Carrefour België werden ingezien.",
+    "fr": "Le système d'étiquettes de bpost pour les e-shops est tombé après une cyberattaque le soir du 18 décembre, soit environ un quart du volume habituel de fin d'année, et certains e-shops ne pouvaient toujours pas expédier le 21 décembre ; des données de la carte de fidélité de Carrefour Belgique ont aussi été consultées."
    },
    "op": {
-    "en": "Service, advice and local trust could win year-end sales more surely than a discount war.",
-    "nl": "Service, advies en lokaal vertrouwen zouden de eindejaarsverkoop zekerder kunnen binnenhalen dan een kortingsoorlog.",
-    "fr": "Le service, le conseil et la confiance locale pourraient remporter les ventes de fin d'année plus sûrement qu'une guerre des prix."
+    "en": "Honest delivery dates, a pick-up option in store and a clear message on how customer data is protected could win the last Christmas orders from rivals who stay silent.",
+    "nl": "Eerlijke leverdata, een afhaaloptie in de winkel en een duidelijke boodschap over hoe klantgegevens beschermd worden, zouden de laatste kerstbestellingen kunnen winnen van concurrenten die zwijgen.",
+    "fr": "Des dates de livraison honnêtes, un retrait en magasin et un message clair sur la protection des données clients pourraient remporter les dernières commandes de Noël face aux concurrents qui se taisent."
    }
   },
   "hospitality": {
@@ -372,9 +372,9 @@
    "s": 1,
    "fn": "mkt",
    "ch": {
-    "en": "Agoria counted 20,000 lost jobs in the technology industry in three years, while the hotel data leak and Gulf-linked cyber risk push firms to review their security.",
-    "nl": "Agoria telde 20.000 verloren banen in de technologische industrie in drie jaar, terwijl het datalek in de hotelsector en cyberrisico rond de Golf bedrijven ertoe aanzetten hun beveiliging te herbekijken.",
-    "fr": "Agoria a compté 20 000 emplois perdus dans l'industrie technologique en trois ans, tandis que la fuite de données hôtelières et le risque cyber lié au Golfe poussent les entreprises à revoir leur sécurité."
+    "en": "Agoria counted 20,000 lost jobs in the technology industry in three years, while cyberattacks on FPS Finance, bpost and Carrefour Belgium push firms to review their security and the CCB warns of more.",
+    "nl": "Agoria telde 20.000 verloren banen in de technologische industrie in drie jaar, terwijl cyberaanvallen op FOD Financiën, bpost en Carrefour België bedrijven ertoe aanzetten hun beveiliging te herbekijken en het CCB voor meer waarschuwt.",
+    "fr": "Agoria a compté 20 000 emplois perdus dans l'industrie technologique en trois ans, tandis que les cyberattaques contre le SPF Finances, bpost et Carrefour Belgique poussent les entreprises à revoir leur sécurité et que le CCB en annonce d'autres."
    },
    "op": {
     "en": "A concrete automation or cybersecurity offer with a quick payback could appeal to companies under cost and risk pressure.",
@@ -399,16 +399,6 @@
   }
  },
  "local": [
-  {
-   "rg": "vl",
-   "lv": 2,
-   "sec": [],
-   "x": {
-    "en": "De Lijn unions strike across Flanders today, Monday 21 December, with fewer buses and trams, including the coast tram; staff relying on them could arrive late.",
-    "nl": "De vakbonden van De Lijn staken vandaag, maandag 21 december, in heel Vlaanderen, met minder bussen en trams, ook de kusttram; personeel dat erop rekent, zou later kunnen aankomen.",
-    "fr": "Les syndicats de De Lijn font grève aujourd'hui, lundi 21 décembre, dans toute la Flandre, avec moins de bus et de trams, tram côtier compris ; le personnel qui en dépend pourrait arriver en retard."
-   }
-  },
   {
    "rg": "wal",
    "lv": 1,
@@ -440,10 +430,6 @@
  ],
  "sector_sources": [
   {
-   "t": "Statbel: bankruptcies per month and economic activity, last 13 months to November 2026 (be.STAT, Dec 2026)",
-   "u": "https://bestat.statbel.fgov.be/bestat/api/views/6688feb8-d6ce-49b7-a864-7a541af1587f/result/PDF"
-  },
-  {
    "t": "Brussels Times: Belgian construction industry fears sluggish growth in coming years, Embuild (9 Dec 2026)",
    "u": "https://www.brusselstimes.com/2442636/belgian-construction-industry-fears-sluggish-growth-in-coming-years"
   },
@@ -460,26 +446,30 @@
    "u": "https://belinfos.be/aeroport-charleroi-preavis-greve-police-17-decembre-2026/"
   },
   {
-   "t": "PrimeXBT (Reuters): Oil holds steady as Houthi and tanker attacks keep traders cautious (21 Dec 2026)",
-   "u": "https://primexbt.com/news/oil-holds-steady-as-houthi-and-tanker-attacks-keep-traders-cautious"
-  },
-  {
-   "t": "De Lijn: strikes and union actions, disruption on 21 December (checked 21 Dec 2026)",
-   "u": "https://delijn.be/en/content/staking-vakbondsactie"
-  },
-  {
    "t": "Ouest-France: last censure motions rejected, 2027 budget definitively adopted (18 Dec 2026)",
    "u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/les-ultimes-motions-de-censures-contre-le-gouvernement-rejetees-a-lassemblee-le-budget-2027-est-desormais-definitivement-adopte-ddebbe10-fb00-11f1-a606-fb5dc38b9a4b"
   },
   {
-   "t": "Brussels Times: Constitutional reform, the cobblestone-paved road to new elections (21 Dec 2026)",
-   "u": "https://www.brusselstimes.com/belgium/2456548/constitutional-reform-the-cobblestone-paved-road-to-new-elections"
+   "t": "FashionUnited: bpost restores parcel traffic after cyberattack, not all webshops can ship yet (21 Dec 2026)",
+   "u": "https://fashionunited.be/nieuws/business/bpost-herstelt-pakjesverkeer-na-cyberaanval-maar-nog-niet-alle-webwinkels-kunnen-verzenden/2026122151738"
+  },
+  {
+   "t": "Business AM (Statbel): bankruptcies in Belgium hit a November record (20 Dec 2026)",
+   "u": "https://businessam.be/aantal-faillissementen-in-belgie-bereikt-recordhoogte-in-november"
+  },
+  {
+   "t": "News Minimalist (HLN): CCB warns of more attacks after bpost breach (20 Dec 2026)",
+   "u": "https://www.newsminimalist.com/articles/belgiums-cybersecurity-centre-warns-of-more-attacks-after-bpost-breach-9d6dcca3"
+  },
+  {
+   "t": "21News: Belgians to the polls on 14 March? Preparations speed up (21 Dec 2026)",
+   "u": "https://www.21news.be/les-belges-aux-urnes-le-14-mars-les-preparatifs-saccelerent-bouchez-pourrait-contrarier-les-plans-de-de-wever/"
   }
  ],
  "levels": {
   "econ": 2,
   "labour": 2,
-  "geo": 2,
+  "geo": 3,
   "politics": 3,
   "fiscal": 3,
   "social": 1,
@@ -489,33 +479,33 @@
  "l": {
   "en": {
    "econ": "The NBB's December projections see Belgian growth at 0.8% in 2026 and 0.9% in 2027, with inflation averaging 3.7% and 3.8% and peaking only in early 2027. Business confidence recovered to -12.4 in December, but consumers remain cautious at -13 and the ECB deposit rate rises to 2.75% on 23 December.",
-   "labour": "The NBB expects unemployment to stay around 6.2%, but the number of employees fell in 2026 and job creation picks up only from 2028. Wages are indexed in January and the health index could rise 4.4% in 2027, so payroll costs keep climbing.",
-   "geo": "Iran widened its attacks over the weekend to tankers doing ship-to-ship transfers outside the Gulf, after last week's record wave of attacks; the Houthis hit a pier near a Saudi refinery at Jazan. Brent traded around €84 a barrel on the morning of 21 December, up 49% since January. Energy, freight and cyber risks remain the main channels to Belgian firms.",
+   "labour": "Statbel counted 1,045 bankruptcies and 2,786 jobs lost in November, the worst November for job losses since 2012. The NBB expects unemployment to stay around 6.2%, while wages are indexed in January and the health index could rise 4.4% in 2027.",
+   "geo": "A wave of cyber incidents hit FPS Finance, bpost, Carrefour Belgium, Eurostar and others in December, and the CCB warns that stolen basic data makes phishing very credible. In the Gulf, ships were again hit in the Strait of Hormuz on 21 December and Brent traded near €84.80 a barrel on 22 December, though Saudi exports keep rising.",
    "politics": "The De Wever government is in caretaker mode and Vooruit has ruled out reviving the coalition. Cabinet experts began work on 21 December on a draft declaration to revise the Constitution; once published, parliament is dissolved and elections follow within 40 days, with 14 March mentioned. A first Chamber committee meeting is set for 6 January, and MR warns against adding institutional uncertainty to economic instability.",
    "fiscal": "Provisional twelfths cover January to March. The NBB warns that without new measures the deficit would widen from 4.7% of GDP in 2026 to 6.4% in 2029 and debt would reach 117%; its governor says the next government must find €25 billion over five years. The 10-year yield stood at 4.01% on 15 December.",
    "social": "No national strike is announced this week. The Skeyes air-traffic notice runs until 9 January. Social partners meet again on 6 January on wages.",
-   "fr": "France definitively adopted its 2027 state and social security budgets on 18 December. The Banque de France sees growth of 0.2% in 2026 and 0.5% in 2027, with unemployment peaking at 8.4% in 2027.",
-   "gl": "The ECB raised its three key rates by 0.25 point on 17 December, taking the deposit rate to 2.75% from 23 December. Its staff see euro area inflation at 3.1% in 2027 and growth at 1.4%. Wider Iranian attacks on tankers keep oil volatile."
+   "fr": "France definitively adopted its 2027 state and social security budgets on 18 December. INSEE's December outlook reports a 0.2% fall in activity in the third quarter and persistent gloom in early 2027; the Banque de France sees growth of 0.5% in 2027.",
+   "gl": "The ECB raised its three key rates by 0.25 point on 17 December, taking the deposit rate to 2.75% from 23 December. Its staff see euro area inflation at 3.1% in 2027 and growth at 1.4%. New strikes on ships in Hormuz keep oil volatile."
   },
   "nl": {
    "econ": "De decemberprojecties van de NBB zien de Belgische groei op 0,8% in 2026 en 0,9% in 2027, met een gemiddelde inflatie van 3,7% en 3,8% die pas begin 2027 piekt. Het ondernemersvertrouwen herstelde tot -12,4 in december, maar consumenten blijven voorzichtig op -13 en de ECB-depositorente stijgt op 23 december tot 2,75%.",
-   "labour": "De NBB verwacht dat de werkloosheid rond 6,2% blijft, maar het aantal werknemers daalde in 2026 en de jobcreatie trekt pas vanaf 2028 aan. De lonen worden in januari geïndexeerd en de gezondheidsindex kan in 2027 met 4,4% stijgen, dus de loonkost blijft klimmen.",
-   "geo": "Iran breidde dit weekend zijn aanvallen uit tot tankers die buiten de Golf olie overslaan, na de recordgolf van aanvallen vorige week; de Houthi's troffen een pier bij een Saoedische raffinaderij in Jazan. Brent noteerde op de ochtend van 21 december rond 84 euro per vat, 49% hoger dan in januari. Energie, vracht en cyber blijven de grootste risico's voor Belgische bedrijven.",
+   "labour": "Statbel telde in november 1.045 faillissementen en 2.786 verloren banen, de slechtste novembermaand voor jobverlies sinds 2012. De NBB verwacht dat de werkloosheid rond 6,2% blijft, terwijl de lonen in januari geïndexeerd worden en de gezondheidsindex in 2027 met 4,4% kan stijgen.",
+   "geo": "Een golf van cyberincidenten trof in december FOD Financiën, bpost, Carrefour België, Eurostar en anderen, en het CCB waarschuwt dat gestolen basisgegevens phishing zeer geloofwaardig maken. In de Golf werden op 21 december opnieuw schepen geraakt in de Straat van Hormuz en Brent noteerde rond 84,80 euro per vat op 22 december, al blijft de Saoedische export stijgen.",
    "politics": "De regering-De Wever is in lopende zaken en Vooruit sluit een herstart van de coalitie uit. Kabinetsexperts begonnen op 21 december aan een ontwerp van verklaring tot herziening van de Grondwet; na publicatie wordt het parlement ontbonden en volgen verkiezingen binnen 40 dagen, met 14 maart als genoemde datum. Een eerste Kamercommissie is gepland op 6 januari, en MR waarschuwt om geen institutionele onzekerheid toe te voegen aan de economische instabiliteit.",
    "fiscal": "Voorlopige twaalfden dekken januari tot maart. De NBB waarschuwt dat het tekort zonder nieuwe maatregelen oploopt van 4,7% van het bbp in 2026 tot 6,4% in 2029 en de schuld tot 117%; haar gouverneur zegt dat de volgende regering over vijf jaar 25 miljard euro moet vinden. De 10-jarige rente stond op 15 december op 4,01%.",
    "social": "Er is deze week geen nationale staking aangekondigd. De aanzegging bij Skeyes loopt tot 9 januari. De sociale partners overleggen opnieuw op 6 januari over de lonen.",
-   "fr": "Frankrijk keurde op 18 december definitief zijn staats- en socialezekerheidsbegroting 2027 goed. De Banque de France verwacht 0,2% groei in 2026 en 0,5% in 2027, met een werkloosheid die in 2027 piekt op 8,4%.",
-   "gl": "De ECB verhoogde op 17 december haar drie beleidsrentes met 0,25 procentpunt, waardoor de depositorente vanaf 23 december 2,75% bedraagt. Haar economen zien de inflatie in de eurozone op 3,1% in 2027 en de groei op 1,4%. Uitgebreidere Iraanse aanvallen op tankers houden de olieprijs volatiel."
+   "fr": "Frankrijk keurde op 18 december definitief zijn begrotingen 2027 voor de staat en de sociale zekerheid goed. De conjunctuurnota van INSEE van december meldt een daling van de activiteit met 0,2% in het derde kwartaal en aanhoudende somberheid begin 2027; de Banque de France ziet 0,5% groei in 2027.",
+   "gl": "De ECB verhoogde op 17 december haar drie beleidsrentes met 0,25 procentpunt, waardoor de depositorente vanaf 23 december 2,75% bedraagt. Haar economen zien de inflatie in de eurozone op 3,1% in 2027 en de groei op 1,4%. Nieuwe aanvallen op schepen in Hormuz houden de olieprijs volatiel."
   },
   "fr": {
    "econ": "Les projections de décembre de la BNB voient la croissance belge à 0,8 % en 2026 et 0,9 % en 2027, avec une inflation moyenne de 3,7 % puis 3,8 % qui ne culminerait qu'au début 2027. La confiance des entreprises est remontée à -12,4 en décembre, mais les consommateurs restent prudents à -13 et le taux de dépôt de la BCE passe à 2,75 % le 23 décembre.",
-   "labour": "La BNB prévoit un chômage autour de 6,2 %, mais le nombre de salariés a reculé en 2026 et la création d'emplois ne reprend qu'à partir de 2028. Les salaires sont indexés en janvier et l'indice santé pourrait grimper de 4,4 % en 2027 : la masse salariale continue d'augmenter.",
-   "geo": "L'Iran a étendu ce week-end ses attaques aux pétroliers qui transbordent du brut hors du Golfe, après la vague record de la semaine dernière ; les Houthis ont frappé une jetée près d'une raffinerie saoudienne à Jazan. Le Brent s'échangeait le matin du 21 décembre vers 84 euros le baril, 49 % de plus qu'en janvier. Énergie, fret et cyber restent les principaux canaux vers les entreprises belges.",
+   "labour": "Statbel a compté 1 045 faillites et 2 786 emplois perdus en novembre, le pire mois de novembre pour les pertes d'emplois depuis 2012. La BNB prévoit un chômage autour de 6,2 %, tandis que les salaires sont indexés en janvier et que l'indice santé pourrait progresser de 4,4 % en 2027.",
+   "geo": "Une vague d'incidents cyber a touché en décembre le SPF Finances, bpost, Carrefour Belgique, Eurostar et d'autres, et le CCB prévient que des données de base volées rendent le phishing très crédible. Dans le Golfe, des navires ont de nouveau été touchés dans le détroit d'Ormuz le 21 décembre et le Brent s'échangeait vers 84,80 euros le baril le 22 décembre, même si les exportations saoudiennes continuent de croître.",
    "politics": "Le gouvernement De Wever est en affaires courantes et Vooruit exclut une relance de la coalition. Des experts des cabinets ont commencé le 21 décembre un projet de déclaration de révision de la Constitution ; une fois publiée, le Parlement est dissous et les élections suivent dans les 40 jours, le 14 mars étant évoqué. Une première commission de la Chambre est prévue le 6 janvier, et le MR met en garde contre l'ajout d'une incertitude institutionnelle à l'instabilité économique.",
    "fiscal": "Les douzièmes provisoires couvrent janvier à mars. La BNB avertit que sans nouvelles mesures le déficit passerait de 4,7 % du PIB en 2026 à 6,4 % en 2029 et la dette à 117 % ; son gouverneur estime que le prochain gouvernement devra trouver 25 milliards d'euros en cinq ans. Le taux à 10 ans était de 4,01 % le 15 décembre.",
    "social": "Aucune grève nationale n'est annoncée cette semaine. Le préavis chez Skeyes court jusqu'au 9 janvier. Les partenaires sociaux se revoient le 6 janvier sur les salaires.",
-   "fr": "La France a définitivement adopté le 18 décembre ses budgets 2027 de l'État et de la Sécurité sociale. La Banque de France prévoit une croissance de 0,2 % en 2026 et de 0,5 % en 2027, avec un chômage culminant à 8,4 % en 2027.",
-   "gl": "La BCE a relevé le 17 décembre ses trois taux directeurs de 0,25 point, portant le taux de dépôt à 2,75 % dès le 23 décembre. Ses services prévoient une inflation de 3,1 % en 2027 dans la zone euro et une croissance de 1,4 %. L'extension des attaques iraniennes contre les pétroliers maintient le pétrole volatil."
+   "fr": "La France a définitivement adopté le 18 décembre ses budgets 2027 de l'État et de la Sécurité sociale. La note de conjoncture de l'INSEE de décembre relève un recul de l'activité de 0,2 % au troisième trimestre et une morosité persistante début 2027 ; la Banque de France prévoit 0,5 % de croissance en 2027.",
+   "gl": "La BCE a relevé ses trois taux directeurs de 0,25 point le 17 décembre, portant le taux de dépôt à 2,75 % dès le 23 décembre. Ses services prévoient une inflation de 3,1 % en 2027 dans la zone euro et une croissance de 1,4 %. De nouvelles frappes contre des navires à Ormuz entretiennent la volatilité du pétrole."
   }
  },
  "sources": [
@@ -537,27 +527,27 @@
   },
   {
    "t": "ECB: euro reference rate, 1 EUR = 1.0704 USD (18 Dec 2026)",
-   "u": "https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf"
+   "u": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
   },
   {
-   "t": "Statbel: health index by month, November 2026 (be.STAT, 27 Nov 2026)",
-   "u": "https://bestat.statbel.fgov.be/bestat/api/views/d9a303dc-d393-4686-8fe2-234e03a857b8/result/HTML"
+   "t": "Statbel: bankruptcies per month and economic activity, to November 2026 (be.STAT, Dec 2026)",
+   "u": "https://bestat.statbel.fgov.be/bestat/api/views/6688feb8-d6ce-49b7-a864-7a541af1587f/result/PDF"
   },
   {
    "t": "Federal Debt Agency: key data, 10-year rate 4.01% (15 Dec 2026)",
    "u": "https://www.debtagency.be/nl"
   },
   {
-   "t": "Banque de France: Projections macroéconomiques, décembre 2026 (18 Dec 2026)",
-   "u": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/projections-macroeconomiques-decembre-2026"
+   "t": "INSEE: Note de conjoncture, Embellie passagère, morosité persistante (16 Dec 2026)",
+   "u": "https://www.insee.fr/fr/statistiques/9204385?sommaire=9204521"
   },
   {
-   "t": "Business AM: NBB governor Wunsch, Belgium must save €25 billion, no room for unrealistic promises (18 Dec 2026)",
-   "u": "https://businessam.be/geen-ruimte-voor-onrealistische-verkiezingsbeloften-belgie-moet-25-miljard-euro-besparen-waarschuwt-gouverneur-nationale-bank"
+   "t": "Brussels Signal: Belgium hit by another wave of cyberattacks (21 Dec 2026)",
+   "u": "https://brusselssignal.eu/2026/12/belgium-hit-by-another-wave-of-cyberattacks/"
   },
   {
-   "t": "Brussels Times: Government experts meet on Monday to explore early elections, 14 March mentioned (20 Dec 2026)",
-   "u": "https://www.brusselstimes.com/belgium/2458977/government-experts-meet-on-monday-to-explore-early-elections"
+   "t": "IUX (Reuters): Oil prices hold steady as Middle East shipping risks offset rising Saudi exports (22 Dec 2026)",
+   "u": "https://www.iux24.com/news/oil-prices-hold-steady-as-middle-east-shipping-risks-offset-rising-saudi-crude-exports-20261222/"
   }
  ]
 }
