@@ -1,24 +1,24 @@
 {
  "v": 5,
- "asof": "2026-12-22T05:42:00Z",
+ "asof": "2026-12-22T11:37:00Z",
  "region": "BE",
  "headline": {
-  "en": "Storm warning on geopolitics, politics and fiscal security: a wave of cyberattacks hit FPS Finance, bpost and Carrefour Belgium, Brent nears €84.80 a barrel, and early elections are being prepared while the next government must find €25 billion.",
-  "nl": "Stormwaarschuwing voor geopolitiek, politiek en fiscale zekerheid: een golf van cyberaanvallen trof FOD Financiën, bpost en Carrefour België, Brent nadert 84,80 euro per vat, en vervroegde verkiezingen worden voorbereid terwijl de volgende regering 25 miljard euro moet vinden.",
-  "fr": "Alerte tempête sur la géopolitique, la politique et la sécurité fiscale : une vague de cyberattaques a touché le SPF Finances, bpost et Carrefour Belgique, le Brent approche 84,80 euros le baril, et des élections anticipées se préparent alors que le prochain gouvernement devra trouver 25 milliards d'euros."
+  "en": "Storm warning on geopolitics, politics and fiscal security: cyber incidents hit FPS Finance, bpost, Carrefour Belgium and Argenta, Brent holds near €84.80 a barrel, and early elections are being prepared while the next government must find €25 billion.",
+  "nl": "Stormwaarschuwing voor geopolitiek, politiek en fiscale zekerheid: cyberincidenten troffen FOD Financiën, bpost, Carrefour België en Argenta, Brent blijft rond 84,80 euro per vat, en vervroegde verkiezingen worden voorbereid terwijl de volgende regering 25 miljard euro moet vinden.",
+  "fr": "Alerte tempête sur la géopolitique, la politique et la sécurité fiscale : des incidents cyber ont touché le SPF Finances, bpost, Carrefour Belgique et Argenta, le Brent se maintient vers 84,80 euros le baril, et des élections anticipées se préparent alors que le prochain gouvernement devra trouver 25 milliards d'euros."
  },
  "climate": {
   "geo": {
    "lv": 3,
    "be": {
-    "en": "A wave of cyber incidents hit FPS Finance (data on about 600,000 people), bpost's parcel-label system, Carrefour Belgium's loyalty card and Eurostar in recent days, and the CCB warns of more attacks and very credible phishing; Brent traded near €84.80 a barrel early on 22 December.",
-    "nl": "Een golf van cyberincidenten trof de voorbije dagen FOD Financiën (gegevens van ongeveer 600.000 mensen), het verzendlabelsysteem van bpost, de klantenkaart van Carrefour België en Eurostar, en het CCB waarschuwt voor meer aanvallen en zeer geloofwaardige phishing; Brent noteerde vroeg op 22 december rond 84,80 euro per vat.",
-    "fr": "Une vague d'incidents cyber a touché ces derniers jours le SPF Finances (données d'environ 600 000 personnes), le système d'étiquettes colis de bpost, la carte de fidélité de Carrefour Belgique et Eurostar, et le CCB met en garde contre d'autres attaques et un phishing très crédible ; le Brent s'échangeait vers 84,80 euros le baril tôt le 22 décembre."
+    "en": "A wave of cyber incidents hit FPS Finance (data on about 600,000 people), bpost's parcel-label system, Carrefour Belgium's loyalty card, Argenta's public website and Eurostar in recent days; an ECB supervisor says cyber incidents at banks doubled this year, from 45 to 90, and Brent traded near €84.80 a barrel on 22 December.",
+    "nl": "Een golf van cyberincidenten trof de voorbije dagen FOD Financiën (gegevens van ongeveer 600.000 mensen), het verzendlabelsysteem van bpost, de klantenkaart van Carrefour België, de publieke website van Argenta en Eurostar; een ECB-toezichthouder zegt dat de cyberincidenten bij banken dit jaar verdubbelden, van 45 naar 90, en Brent noteerde op 22 december rond 84,80 euro per vat.",
+    "fr": "Une vague d'incidents cyber a touché ces derniers jours le SPF Finances (données d'environ 600 000 personnes), le système d'étiquettes colis de bpost, la carte de fidélité de Carrefour Belgique, le site public d'Argenta et Eurostar ; une superviseure de la BCE indique que les incidents cyber dans les banques ont doublé cette année, de 45 à 90, et le Brent s'échangeait vers 84,80 euros le baril le 22 décembre."
    },
    "gl": {
-    "en": "A bulk carrier and a tanker were hit by projectiles in the Strait of Hormuz on 21 December and a projectile struck a Saudi port the day before, yet Saudi crude exports rose 16.5% in October, so the oil rise remains a risk premium rather than lost supply.",
-    "nl": "Een bulkschip en een tanker werden op 21 december in de Straat van Hormuz door projectielen geraakt en een dag eerder trof een projectiel een Saoedische haven, maar de Saoedische ruwe-olie-export steeg in oktober met 16,5%, zodat de oliestijging eerder een risicopremie is dan verloren aanbod.",
-    "fr": "Un vraquier et un pétrolier ont été touchés par des projectiles dans le détroit d'Ormuz le 21 décembre et un projectile a frappé un port saoudien la veille, mais les exportations saoudiennes de brut ont progressé de 16,5 % en octobre : la hausse du pétrole reste une prime de risque plutôt qu'une perte d'offre."
+    "en": "A record 13 vessels were reportedly struck in the Gulf region between 14 and 20 December and ships were hit again in Hormuz on 21 December, yet Saudi crude exports rose 16.5% in October, so the oil price holds steady as a risk premium rather than lost supply.",
+    "nl": "Tussen 14 en 20 december werden in de Golfregio naar verluidt een recordaantal van 13 schepen geraakt en op 21 december opnieuw schepen in Hormuz, maar de Saoedische ruwe-olie-export steeg in oktober met 16,5%, zodat de olieprijs stabiel blijft als risicopremie eerder dan door verloren aanbod.",
+    "fr": "Un nombre record de 13 navires auraient été touchés dans la région du Golfe entre le 14 et le 20 décembre et des navires ont encore été frappés à Ormuz le 21 décembre, mais les exportations saoudiennes de brut ont progressé de 16,5 % en octobre : le pétrole reste stable, porté par une prime de risque plutôt que par une perte d'offre."
    }
   },
   "social": {
@@ -51,9 +51,9 @@
    }
   },
   "fr": {
-   "en": "France adopted its 2027 budgets on 18 December; INSEE (16 December) reports a 0.2% fall in activity in the third quarter and expects persistent gloom in early 2027, and the Banque de France sees growth of 0.5% in 2027.",
-   "nl": "Frankrijk keurde op 18 december zijn begrotingen 2027 goed; INSEE (16 december) meldt een daling van de activiteit met 0,2% in het derde kwartaal en verwacht aanhoudende somberheid begin 2027, en de Banque de France ziet 0,5% groei in 2027.",
-   "fr": "La France a adopté ses budgets 2027 le 18 décembre ; l'INSEE (16 décembre) relève un recul de l'activité de 0,2 % au troisième trimestre et prévoit une morosité persistante début 2027, et la Banque de France table sur 0,5 % de croissance en 2027."
+   "en": "France adopted its 2027 budgets on 18 December, but a cost-of-living protest day on 19 December cut retailers' sales by 40% versus a year earlier (CCI France); INSEE (16 December) expects persistent gloom in early 2027.",
+   "nl": "Frankrijk keurde op 18 december zijn begrotingen 2027 goed, maar een actiedag tegen de dure levensduur op 19 december deed de omzet van handelaars met 40% dalen tegenover een jaar eerder (CCI France); INSEE (16 december) verwacht aanhoudende somberheid begin 2027.",
+   "fr": "La France a adopté ses budgets 2027 le 18 décembre, mais la journée de mobilisation contre la vie chère du 19 décembre a fait chuter de 40 % le chiffre d'affaires des commerçants sur un an (CCI France) ; l'INSEE (16 décembre) prévoit une morosité persistante début 2027."
   }
  },
  "themes": {
@@ -118,7 +118,7 @@
   "geo": {
    "lv": 3,
    "sec": {
-    "build": 1,
+    "build": 0,
     "transport": -1,
     "retail": -1,
     "hospitality": -1,
@@ -129,19 +129,19 @@
     "other": 0
    },
    "brief": {
-    "en": "Cyberattacks hit FPS Finance, bpost and Carrefour Belgium; Brent near €84.80 on 22 December.",
-    "nl": "Cyberaanvallen treffen FOD Financiën, bpost en Carrefour België; Brent rond 84,80 euro op 22 december.",
-    "fr": "Cyberattaques contre le SPF Finances, bpost et Carrefour Belgique ; Brent vers 84,80 euros le 22 décembre."
+    "en": "Cyber incidents hit FPS Finance, bpost, Carrefour and Argenta; Brent near €84.80 on 22 December.",
+    "nl": "Cyberincidenten bij FOD Financiën, bpost, Carrefour en Argenta; Brent rond 84,80 euro op 22 december.",
+    "fr": "Incidents cyber au SPF Finances, chez bpost, Carrefour et Argenta ; Brent vers 84,80 euros le 22 décembre."
    },
    "thr": {
-    "en": "Stolen names, addresses and bank account numbers could feed phishing that looks like a real tax, delivery or payment message, while each new attack on Gulf shipping could lift fuel and freight costs.",
-    "nl": "Gestolen namen, adressen en rekeningnummers zouden phishing kunnen voeden die lijkt op een echt bericht van de belastingen, een levering of een betaling, terwijl elke nieuwe aanval op de scheepvaart in de Golf brandstof- en vrachtkosten kan opdrijven.",
-    "fr": "Des noms, adresses et numéros de compte volés pourraient alimenter un phishing qui ressemble à un vrai message du fisc, d'une livraison ou d'un paiement, tandis que chaque nouvelle attaque dans le Golfe pourrait faire grimper carburant et fret."
+    "en": "Stolen personal data could feed phishing that looks like a real tax, delivery or bank message, and an ECB supervisor expects bank services to be temporarily unavailable more often.",
+    "nl": "Gestolen persoonsgegevens zouden phishing kunnen voeden die lijkt op een echt bericht van de belastingen, een levering of de bank, en een ECB-toezichthouder verwacht dat bankdiensten vaker tijdelijk onbeschikbaar zullen zijn.",
+    "fr": "Des données personnelles volées pourraient alimenter un phishing qui ressemble à un vrai message du fisc, d'une livraison ou de la banque, et une superviseure de la BCE s'attend à ce que les services bancaires soient plus souvent temporairement indisponibles."
    },
    "opp": {
-    "en": "Demand for energy savings and secure digital services could grow as companies seek to cut their exposure to energy prices and cyber risk.",
-    "nl": "De vraag naar energiebesparing en veilige digitale diensten zou kunnen groeien nu bedrijven hun blootstelling aan energieprijzen en cyberrisico willen verkleinen.",
-    "fr": "La demande d'économies d'énergie et de services numériques sécurisés pourrait croître, les entreprises cherchant à réduire leur exposition aux prix de l'énergie et au risque cyber."
+    "en": "A company with a tested fallback for payments, deliveries and client contact could keep working during an outage and turn reliability into trust.",
+    "nl": "Een bedrijf met een geteste terugvaloplossing voor betalingen, leveringen en klantcontact zou tijdens een storing kunnen doorwerken en betrouwbaarheid omzetten in vertrouwen.",
+    "fr": "Une entreprise disposant d'une solution de repli testée pour les paiements, les livraisons et le contact client pourrait continuer à travailler pendant une panne et transformer sa fiabilité en confiance."
    }
   },
   "politics": {
@@ -232,12 +232,12 @@
    }
   },
   "fr": {
-   "lv": 1,
+   "lv": 2,
    "sec": {
     "build": 0,
     "transport": 0,
-    "retail": 0,
-    "hospitality": 0,
+    "retail": -1,
+    "hospitality": -1,
     "prof": 0,
     "industry": -1,
     "health": 0,
@@ -245,14 +245,14 @@
     "other": 0
    },
    "brief": {
-    "en": "INSEE: French activity fell 0.2% in Q3, gloom persists in early 2027; budgets 2027 adopted.",
-    "nl": "INSEE: Franse activiteit daalde 0,2% in het derde kwartaal, somberheid begin 2027; begrotingen 2027 goedgekeurd.",
-    "fr": "INSEE : activité en recul de 0,2 % au 3e trimestre, morosité début 2027 ; budgets 2027 adoptés."
+    "en": "Protests on 19 December cut French retail sales 40% (CCI France); INSEE sees gloom in early 2027.",
+    "nl": "Acties op 19 december kostten Franse handelaars 40% omzet (CCI France); INSEE ziet somberheid begin 2027.",
+    "fr": "La mobilisation du 19 décembre a coûté 40 % de ventes aux commerçants (CCI France) ; l'INSEE voit la morosité."
    },
    "thr": {
-    "en": "Weak French demand and higher levies in the 2027 budgets could make French industrial clients order later and pay more slowly.",
-    "nl": "Zwakke Franse vraag en hogere heffingen in de begrotingen 2027 kunnen Franse industriële klanten later doen bestellen en trager doen betalen.",
-    "fr": "Une demande française faible et des prélèvements plus lourds dans les budgets 2027 pourraient pousser les clients industriels français à commander plus tard et à payer plus lentement."
+    "en": "New protest days in France could again close city-centre shops and restaurants and make French clients order later and pay more slowly.",
+    "nl": "Nieuwe actiedagen in Frankrijk zouden winkels en restaurants in stadscentra opnieuw kunnen sluiten en Franse klanten later doen bestellen en trager doen betalen.",
+    "fr": "De nouvelles journées de mobilisation en France pourraient à nouveau fermer commerces et restaurants de centre-ville et pousser les clients français à commander plus tard et à payer plus lentement."
    },
    "opp": {
     "en": "Now that French rules for 2027 are known, a clear offer with fixed 2027 prices could help French clients plan their year early.",
@@ -458,12 +458,12 @@
    "u": "https://businessam.be/aantal-faillissementen-in-belgie-bereikt-recordhoogte-in-november"
   },
   {
-   "t": "News Minimalist (HLN): CCB warns of more attacks after bpost breach (20 Dec 2026)",
-   "u": "https://www.newsminimalist.com/articles/belgiums-cybersecurity-centre-warns-of-more-attacks-after-bpost-breach-9d6dcca3"
+   "t": "Sud Radio (AFP): Black Christmas for retailers, sales down 40% on 19 December, CCI France (20 Dec 2026)",
+   "u": "https://www.sudradio.fr/societe/rideaux-baisses-et-ventes-en-berne-le-noel-noir-des-commercants-face-aux-manifestations"
   },
   {
-   "t": "21News: Belgians to the polls on 14 March? Preparations speed up (21 Dec 2026)",
-   "u": "https://www.21news.be/les-belges-aux-urnes-le-14-mars-les-preparatifs-saccelerent-bouchez-pourrait-contrarier-les-plans-de-de-wever/"
+   "t": "MENAFN (RTBF): Belgium hit by cyberattacks targeting Carrefour, Argenta, bpost (21 Dec 2026)",
+   "u": "https://menafn.com/1112146493/Belgium-Hit-by-Cyberattacks-Targeting-Carrefour-Argenta-bpost"
   }
  ],
  "levels": {
@@ -473,38 +473,38 @@
   "politics": 3,
   "fiscal": 3,
   "social": 1,
-  "fr": 1,
+  "fr": 2,
   "gl": 2
  },
  "l": {
   "en": {
    "econ": "The NBB's December projections see Belgian growth at 0.8% in 2026 and 0.9% in 2027, with inflation averaging 3.7% and 3.8% and peaking only in early 2027. Business confidence recovered to -12.4 in December, but consumers remain cautious at -13 and the ECB deposit rate rises to 2.75% on 23 December.",
    "labour": "Statbel counted 1,045 bankruptcies and 2,786 jobs lost in November, the worst November for job losses since 2012. The NBB expects unemployment to stay around 6.2%, while wages are indexed in January and the health index could rise 4.4% in 2027.",
-   "geo": "A wave of cyber incidents hit FPS Finance, bpost, Carrefour Belgium, Eurostar and others in December, and the CCB warns that stolen basic data makes phishing very credible. In the Gulf, ships were again hit in the Strait of Hormuz on 21 December and Brent traded near €84.80 a barrel on 22 December, though Saudi exports keep rising.",
+   "geo": "A wave of cyber incidents hit FPS Finance, bpost, Carrefour Belgium, Argenta's public website and Eurostar in December, and the CCB warns that stolen basic data makes phishing very credible. ECB supervisor Anneli Tuominen says cyber incidents at banks doubled this year and advises keeping some cash at hand. In the Gulf, ships were hit again on 21 December and Brent traded near €84.80 a barrel on 22 December.",
    "politics": "The De Wever government is in caretaker mode and Vooruit has ruled out reviving the coalition. Cabinet experts began work on 21 December on a draft declaration to revise the Constitution; once published, parliament is dissolved and elections follow within 40 days, with 14 March mentioned. A first Chamber committee meeting is set for 6 January, and MR warns against adding institutional uncertainty to economic instability.",
    "fiscal": "Provisional twelfths cover January to March. The NBB warns that without new measures the deficit would widen from 4.7% of GDP in 2026 to 6.4% in 2029 and debt would reach 117%; its governor says the next government must find €25 billion over five years. The 10-year yield stood at 4.01% on 15 December.",
    "social": "No national strike is announced this week. The Skeyes air-traffic notice runs until 9 January. Social partners meet again on 6 January on wages.",
-   "fr": "France definitively adopted its 2027 state and social security budgets on 18 December. INSEE's December outlook reports a 0.2% fall in activity in the third quarter and persistent gloom in early 2027; the Banque de France sees growth of 0.5% in 2027.",
+   "fr": "France definitively adopted its 2027 budgets on 18 December. A cost-of-living protest day on 19 December drew 73,000 people and cut retailers' sales by 40% versus a year earlier, according to CCI France, with cafés and restaurants in city centres losing 40 to 80%. INSEE expects persistent gloom in early 2027.",
    "gl": "The ECB raised its three key rates by 0.25 point on 17 December, taking the deposit rate to 2.75% from 23 December. Its staff see euro area inflation at 3.1% in 2027 and growth at 1.4%. New strikes on ships in Hormuz keep oil volatile."
   },
   "nl": {
    "econ": "De decemberprojecties van de NBB zien de Belgische groei op 0,8% in 2026 en 0,9% in 2027, met een gemiddelde inflatie van 3,7% en 3,8% die pas begin 2027 piekt. Het ondernemersvertrouwen herstelde tot -12,4 in december, maar consumenten blijven voorzichtig op -13 en de ECB-depositorente stijgt op 23 december tot 2,75%.",
    "labour": "Statbel telde in november 1.045 faillissementen en 2.786 verloren banen, de slechtste novembermaand voor jobverlies sinds 2012. De NBB verwacht dat de werkloosheid rond 6,2% blijft, terwijl de lonen in januari geïndexeerd worden en de gezondheidsindex in 2027 met 4,4% kan stijgen.",
-   "geo": "Een golf van cyberincidenten trof in december FOD Financiën, bpost, Carrefour België, Eurostar en anderen, en het CCB waarschuwt dat gestolen basisgegevens phishing zeer geloofwaardig maken. In de Golf werden op 21 december opnieuw schepen geraakt in de Straat van Hormuz en Brent noteerde rond 84,80 euro per vat op 22 december, al blijft de Saoedische export stijgen.",
+   "geo": "Een golf van cyberincidenten trof in december FOD Financiën, bpost, Carrefour België, de publieke website van Argenta en Eurostar, en het CCB waarschuwt dat gestolen basisgegevens phishing zeer geloofwaardig maken. ECB-toezichthouder Anneli Tuominen zegt dat de cyberincidenten bij banken dit jaar verdubbelden en raadt aan wat cash bij de hand te houden. In de Golf werden op 21 december opnieuw schepen geraakt en Brent noteerde op 22 december rond 84,80 euro per vat.",
    "politics": "De regering-De Wever is in lopende zaken en Vooruit sluit een herstart van de coalitie uit. Kabinetsexperts begonnen op 21 december aan een ontwerp van verklaring tot herziening van de Grondwet; na publicatie wordt het parlement ontbonden en volgen verkiezingen binnen 40 dagen, met 14 maart als genoemde datum. Een eerste Kamercommissie is gepland op 6 januari, en MR waarschuwt om geen institutionele onzekerheid toe te voegen aan de economische instabiliteit.",
    "fiscal": "Voorlopige twaalfden dekken januari tot maart. De NBB waarschuwt dat het tekort zonder nieuwe maatregelen oploopt van 4,7% van het bbp in 2026 tot 6,4% in 2029 en de schuld tot 117%; haar gouverneur zegt dat de volgende regering over vijf jaar 25 miljard euro moet vinden. De 10-jarige rente stond op 15 december op 4,01%.",
    "social": "Er is deze week geen nationale staking aangekondigd. De aanzegging bij Skeyes loopt tot 9 januari. De sociale partners overleggen opnieuw op 6 januari over de lonen.",
-   "fr": "Frankrijk keurde op 18 december definitief zijn begrotingen 2027 voor de staat en de sociale zekerheid goed. De conjunctuurnota van INSEE van december meldt een daling van de activiteit met 0,2% in het derde kwartaal en aanhoudende somberheid begin 2027; de Banque de France ziet 0,5% groei in 2027.",
+   "fr": "Frankrijk keurde op 18 december definitief zijn begrotingen 2027 goed. Een actiedag tegen de dure levensduur op 19 december bracht 73.000 mensen op straat en deed de omzet van handelaars volgens CCI France met 40% dalen tegenover een jaar eerder, met 40 tot 80% verlies voor cafés en restaurants in stadscentra. INSEE verwacht aanhoudende somberheid begin 2027.",
    "gl": "De ECB verhoogde op 17 december haar drie beleidsrentes met 0,25 procentpunt, waardoor de depositorente vanaf 23 december 2,75% bedraagt. Haar economen zien de inflatie in de eurozone op 3,1% in 2027 en de groei op 1,4%. Nieuwe aanvallen op schepen in Hormuz houden de olieprijs volatiel."
   },
   "fr": {
    "econ": "Les projections de décembre de la BNB voient la croissance belge à 0,8 % en 2026 et 0,9 % en 2027, avec une inflation moyenne de 3,7 % puis 3,8 % qui ne culminerait qu'au début 2027. La confiance des entreprises est remontée à -12,4 en décembre, mais les consommateurs restent prudents à -13 et le taux de dépôt de la BCE passe à 2,75 % le 23 décembre.",
    "labour": "Statbel a compté 1 045 faillites et 2 786 emplois perdus en novembre, le pire mois de novembre pour les pertes d'emplois depuis 2012. La BNB prévoit un chômage autour de 6,2 %, tandis que les salaires sont indexés en janvier et que l'indice santé pourrait progresser de 4,4 % en 2027.",
-   "geo": "Une vague d'incidents cyber a touché en décembre le SPF Finances, bpost, Carrefour Belgique, Eurostar et d'autres, et le CCB prévient que des données de base volées rendent le phishing très crédible. Dans le Golfe, des navires ont de nouveau été touchés dans le détroit d'Ormuz le 21 décembre et le Brent s'échangeait vers 84,80 euros le baril le 22 décembre, même si les exportations saoudiennes continuent de croître.",
+   "geo": "Une vague d'incidents cyber a touché en décembre le SPF Finances, bpost, Carrefour Belgique, le site public d'Argenta et Eurostar, et le CCB prévient que des données de base volées rendent le phishing très crédible. La superviseure de la BCE Anneli Tuominen indique que les incidents cyber dans les banques ont doublé cette année et conseille de garder un peu de liquide. Dans le Golfe, des navires ont encore été touchés le 21 décembre et le Brent s'échangeait vers 84,80 euros le baril le 22 décembre.",
    "politics": "Le gouvernement De Wever est en affaires courantes et Vooruit exclut une relance de la coalition. Des experts des cabinets ont commencé le 21 décembre un projet de déclaration de révision de la Constitution ; une fois publiée, le Parlement est dissous et les élections suivent dans les 40 jours, le 14 mars étant évoqué. Une première commission de la Chambre est prévue le 6 janvier, et le MR met en garde contre l'ajout d'une incertitude institutionnelle à l'instabilité économique.",
    "fiscal": "Les douzièmes provisoires couvrent janvier à mars. La BNB avertit que sans nouvelles mesures le déficit passerait de 4,7 % du PIB en 2026 à 6,4 % en 2029 et la dette à 117 % ; son gouverneur estime que le prochain gouvernement devra trouver 25 milliards d'euros en cinq ans. Le taux à 10 ans était de 4,01 % le 15 décembre.",
    "social": "Aucune grève nationale n'est annoncée cette semaine. Le préavis chez Skeyes court jusqu'au 9 janvier. Les partenaires sociaux se revoient le 6 janvier sur les salaires.",
-   "fr": "La France a définitivement adopté le 18 décembre ses budgets 2027 de l'État et de la Sécurité sociale. La note de conjoncture de l'INSEE de décembre relève un recul de l'activité de 0,2 % au troisième trimestre et une morosité persistante début 2027 ; la Banque de France prévoit 0,5 % de croissance en 2027.",
+   "fr": "La France a définitivement adopté ses budgets 2027 le 18 décembre. La journée de mobilisation contre la vie chère du 19 décembre a réuni 73 000 personnes et fait chuter de 40 % le chiffre d'affaires des commerçants sur un an selon CCI France, les cafés et restaurants de centre-ville perdant de 40 à 80 %. L'INSEE prévoit une morosité persistante début 2027.",
    "gl": "La BCE a relevé ses trois taux directeurs de 0,25 point le 17 décembre, portant le taux de dépôt à 2,75 % dès le 23 décembre. Ses services prévoient une inflation de 3,1 % en 2027 dans la zone euro et une croissance de 1,4 %. De nouvelles frappes contre des navires à Ormuz entretiennent la volatilité du pétrole."
   }
  },
@@ -542,12 +542,12 @@
    "u": "https://www.insee.fr/fr/statistiques/9204385?sommaire=9204521"
   },
   {
-   "t": "Brussels Signal: Belgium hit by another wave of cyberattacks (21 Dec 2026)",
-   "u": "https://brusselssignal.eu/2026/12/belgium-hit-by-another-wave-of-cyberattacks/"
+   "t": "TechPulse (Handelsblatt): ECB supervisor Tuominen, bank cyber incidents doubled, keep some cash (21 Dec 2026)",
+   "u": "https://techpulse.be/nieuws/509271/ecb-slaat-alarm-na-cyberaanvallen-bij-banken-en-raadt-aan-cash-in-huis-te-halen/"
   },
   {
-   "t": "IUX (Reuters): Oil prices hold steady as Middle East shipping risks offset rising Saudi exports (22 Dec 2026)",
-   "u": "https://www.iux24.com/news/oil-prices-hold-steady-as-middle-east-shipping-risks-offset-rising-saudi-crude-exports-20261222/"
+   "t": "Pomegra (Reuters): Brent steady as Hormuz attacks meet Saudi supply (22 Dec 2026)",
+   "u": "https://pomegra.io/news/brent-steady-near-907-as-hormuz-attacks-meet-saudi-supply"
   }
  ]
 }
