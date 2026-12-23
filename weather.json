@@ -1,6 +1,6 @@
 {
  "v": 5,
- "asof": "2026-12-23T05:43:00Z",
+ "asof": "2026-12-23T11:41:00Z",
  "region": "BE",
  "headline": {
   "en": "Storm warning on geopolitics, politics and fiscal security: bpost confirms ID-card data of 292,000 people was stolen, Brent jumps to about €87.70 a barrel after new tanker attacks, and MR and PS block the route to early elections.",
@@ -11,9 +11,9 @@
   "geo": {
    "lv": 3,
    "be": {
-    "en": "bpost confirmed on 22 December that ID-card data of 292,000 Sign4Me users and a file of about 100,000 business contacts were stolen, IT supplier Signpost was hit on 21 December, and a leak group claims 13,000 Securex files (unconfirmed); Brent settled near €87.70 a barrel on 22 December.",
-    "nl": "bpost bevestigde op 22 december dat identiteitskaartgegevens van 292.000 Sign4Me-gebruikers en een bestand van ongeveer 100.000 zakelijke contacten gestolen zijn, IT-leverancier Signpost werd op 21 december getroffen, en een lekgroep claimt 13.000 bestanden van Securex (onbevestigd); Brent sloot op 22 december rond 87,70 euro per vat.",
-    "fr": "bpost a confirmé le 22 décembre le vol des données de carte d'identité de 292 000 utilisateurs de Sign4Me et d'un fichier d'environ 100 000 contacts professionnels, le prestataire informatique Signpost a été touché le 21 décembre, et un groupe revendique 13 000 fichiers de Securex (non confirmé) ; le Brent a clôturé vers 87,70 euros le baril le 22 décembre."
+    "en": "bpost confirmed on 22 December that ID-card data of 292,000 Sign4Me users and a file of about 100,000 business contacts were stolen, and on 23 December minister Matz asked bpost how the leak could happen under the 2024 cybersecurity law; Signpost was hit on 21 December and a leak group claims 13,000 Securex files (unconfirmed). Brent settled near €87.70 a barrel on 22 December and stayed near €86.80 on the morning of 23 December.",
+    "nl": "bpost bevestigde op 22 december dat identiteitskaartgegevens van 292.000 Sign4Me-gebruikers en een bestand van ongeveer 100.000 zakelijke contacten gestolen zijn, en op 23 december vroeg minister Matz aan bpost hoe het lek kon gebeuren onder de cyberbeveiligingswet van 2024; Signpost werd op 21 december getroffen en een lekgroep claimt 13.000 bestanden van Securex (onbevestigd). Brent sloot op 22 december rond 87,70 euro per vat en bleef op de ochtend van 23 december rond 86,80 euro.",
+    "fr": "bpost a confirmé le 22 décembre le vol des données de carte d'identité de 292 000 utilisateurs de Sign4Me et d'un fichier d'environ 100 000 contacts professionnels, et le 23 décembre la ministre Matz a demandé à bpost comment la fuite a pu se produire au regard de la loi de 2024 sur la cybersécurité ; Signpost a été touché le 21 décembre et un groupe revendique 13 000 fichiers de Securex (non confirmé). Le Brent a clôturé vers 87,70 euros le baril le 22 décembre et restait vers 86,80 euros le matin du 23 décembre."
    },
    "gl": {
     "en": "Tankers were hit off Basra, in Iraqi waters and off Khor Fakkan (UAE) on 21 and 22 December and Iran says four more caught fire near Hormuz, so Brent rose 3.6% in a day, even though the US president says there is no immediate plan for new action.",
@@ -297,9 +297,9 @@
    "s": -1,
    "fn": "log",
    "ch": {
-    "en": "bpost confirmed on 22 December that ID-card data of 292,000 Sign4Me users and about 100,000 business contacts were stolen after the attack that halted its webshop labels; secure shipping for business clients has resumed.",
-    "nl": "bpost bevestigde op 22 december dat identiteitskaartgegevens van 292.000 Sign4Me-gebruikers en ongeveer 100.000 zakelijke contacten gestolen zijn na de aanval die zijn verzendlabels voor webshops stillegde; beveiligde verzending voor zakelijke klanten is hervat.",
-    "fr": "bpost a confirmé le 22 décembre le vol des données de carte d'identité de 292 000 utilisateurs de Sign4Me et d'environ 100 000 contacts professionnels après l'attaque qui avait bloqué ses étiquettes pour l'e-commerce ; l'envoi sécurisé pour les clients professionnels a repris."
+    "en": "bpost confirmed on 22 December that ID-card data of 292,000 Sign4Me users and about 100,000 business contacts were stolen, and the minister asked bpost for explanations on 23 December; webshop shipping has resumed and itsme users were not affected.",
+    "nl": "bpost bevestigde op 22 december dat identiteitskaartgegevens van 292.000 Sign4Me-gebruikers en ongeveer 100.000 zakelijke contacten gestolen zijn, en de minister vroeg bpost op 23 december om uitleg; verzendingen voor webshops lopen opnieuw en itsme-gebruikers zijn niet getroffen.",
+    "fr": "bpost a confirmé le 22 décembre le vol des données de carte d'identité de 292 000 utilisateurs de Sign4Me et d'environ 100 000 contacts professionnels, et la ministre a demandé des explications à bpost le 23 décembre ; les envois des webshops ont repris et les utilisateurs d'itsme ne sont pas touchés."
    },
    "op": {
     "en": "Honest delivery dates, a pick-up option in store and a clear message on how customer data is protected could win the last Christmas orders from rivals who stay silent.",
@@ -430,16 +430,16 @@
  ],
  "sector_sources": [
   {
-   "t": "L'Avenir (Belga): bpost confirms theft of ID-card data of nearly 300,000 people (22 Dec 2026)",
-   "u": "https://www.lavenir.net/actu/belgique/2026/12/22/cyberattaque-bpost-confirme-le-vol-de-donnees-de-carte-didentite-de-pres-de-300000-personnes-BIB2MBLUFRDEDMGN634OMR6Z2A/"
+   "t": "La Libre (Belga): bpost cyberattack, minister Matz asks management for explanations (23 Dec 2026)",
+   "u": "https://www.lalibre.be/belgique/societe/2026/12/23/cyberattaque-contre-bpost-comment-une-fuite-de-donnees-a-pu-se-produire-la-ministre-matz-demande-des-explications-a-la-direction-MQIFSRTXRNFNXJ4PPVOOEDGTBU/"
   },
   {
    "t": "UNIZO: SME barometer, confidence takes heaviest blow since energy crisis (19 Dec 2026)",
    "u": "https://www.unizo.be/berichten/pers/ondernemersvertrouwen-krijgt-door-val-regering-zwaarste-klap-sinds-energiecrisis"
   },
   {
-   "t": "Linformatique: Securex, 13,000 files claimed, unconfirmed (22 Dec 2026)",
-   "u": "https://www.linformatique.org/cyberattaque-securex-belgique-13000-fichiers-revendiques/"
+   "t": "OilPriceAPI: Middle East oil supply tracker, Brent front month (23 Dec 2026, 05:55 UTC)",
+   "u": "https://www.oilpriceapi.com/live/middle-east-oil-supply-tracker"
   },
   {
    "t": "La Libre (Belga): education IT supplier Signpost hit by cyberattack (22 Dec 2026)",
