@@ -1,53 +1,53 @@
 {
  "v": 5,
- "asof": "2026-12-22T11:37:00Z",
+ "asof": "2026-12-23T05:43:00Z",
  "region": "BE",
  "headline": {
-  "en": "Storm warning on geopolitics, politics and fiscal security: cyber incidents hit FPS Finance, bpost, Carrefour Belgium and Argenta, Brent holds near €84.80 a barrel, and early elections are being prepared while the next government must find €25 billion.",
-  "nl": "Stormwaarschuwing voor geopolitiek, politiek en fiscale zekerheid: cyberincidenten troffen FOD Financiën, bpost, Carrefour België en Argenta, Brent blijft rond 84,80 euro per vat, en vervroegde verkiezingen worden voorbereid terwijl de volgende regering 25 miljard euro moet vinden.",
-  "fr": "Alerte tempête sur la géopolitique, la politique et la sécurité fiscale : des incidents cyber ont touché le SPF Finances, bpost, Carrefour Belgique et Argenta, le Brent se maintient vers 84,80 euros le baril, et des élections anticipées se préparent alors que le prochain gouvernement devra trouver 25 milliards d'euros."
+  "en": "Storm warning on geopolitics, politics and fiscal security: bpost confirms ID-card data of 292,000 people was stolen, Brent jumps to about €87.70 a barrel after new tanker attacks, and MR and PS block the route to early elections.",
+  "nl": "Stormwaarschuwing voor geopolitiek, politiek en fiscale zekerheid: bpost bevestigt dat identiteitskaartgegevens van 292.000 mensen gestolen zijn, Brent springt naar ongeveer 87,70 euro per vat na nieuwe aanvallen op tankers, en MR en PS blokkeren de weg naar vervroegde verkiezingen.",
+  "fr": "Alerte tempête sur la géopolitique, la politique et la sécurité fiscale : bpost confirme le vol des données de carte d'identité de 292 000 personnes, le Brent bondit à environ 87,70 euros le baril après de nouvelles attaques de pétroliers, et le MR et le PS bloquent la voie vers des élections anticipées."
  },
  "climate": {
   "geo": {
    "lv": 3,
    "be": {
-    "en": "A wave of cyber incidents hit FPS Finance (data on about 600,000 people), bpost's parcel-label system, Carrefour Belgium's loyalty card, Argenta's public website and Eurostar in recent days; an ECB supervisor says cyber incidents at banks doubled this year, from 45 to 90, and Brent traded near €84.80 a barrel on 22 December.",
-    "nl": "Een golf van cyberincidenten trof de voorbije dagen FOD Financiën (gegevens van ongeveer 600.000 mensen), het verzendlabelsysteem van bpost, de klantenkaart van Carrefour België, de publieke website van Argenta en Eurostar; een ECB-toezichthouder zegt dat de cyberincidenten bij banken dit jaar verdubbelden, van 45 naar 90, en Brent noteerde op 22 december rond 84,80 euro per vat.",
-    "fr": "Une vague d'incidents cyber a touché ces derniers jours le SPF Finances (données d'environ 600 000 personnes), le système d'étiquettes colis de bpost, la carte de fidélité de Carrefour Belgique, le site public d'Argenta et Eurostar ; une superviseure de la BCE indique que les incidents cyber dans les banques ont doublé cette année, de 45 à 90, et le Brent s'échangeait vers 84,80 euros le baril le 22 décembre."
+    "en": "bpost confirmed on 22 December that ID-card data of 292,000 Sign4Me users and a file of about 100,000 business contacts were stolen, IT supplier Signpost was hit on 21 December, and a leak group claims 13,000 Securex files (unconfirmed); Brent settled near €87.70 a barrel on 22 December.",
+    "nl": "bpost bevestigde op 22 december dat identiteitskaartgegevens van 292.000 Sign4Me-gebruikers en een bestand van ongeveer 100.000 zakelijke contacten gestolen zijn, IT-leverancier Signpost werd op 21 december getroffen, en een lekgroep claimt 13.000 bestanden van Securex (onbevestigd); Brent sloot op 22 december rond 87,70 euro per vat.",
+    "fr": "bpost a confirmé le 22 décembre le vol des données de carte d'identité de 292 000 utilisateurs de Sign4Me et d'un fichier d'environ 100 000 contacts professionnels, le prestataire informatique Signpost a été touché le 21 décembre, et un groupe revendique 13 000 fichiers de Securex (non confirmé) ; le Brent a clôturé vers 87,70 euros le baril le 22 décembre."
    },
    "gl": {
-    "en": "A record 13 vessels were reportedly struck in the Gulf region between 14 and 20 December and ships were hit again in Hormuz on 21 December, yet Saudi crude exports rose 16.5% in October, so the oil price holds steady as a risk premium rather than lost supply.",
-    "nl": "Tussen 14 en 20 december werden in de Golfregio naar verluidt een recordaantal van 13 schepen geraakt en op 21 december opnieuw schepen in Hormuz, maar de Saoedische ruwe-olie-export steeg in oktober met 16,5%, zodat de olieprijs stabiel blijft als risicopremie eerder dan door verloren aanbod.",
-    "fr": "Un nombre record de 13 navires auraient été touchés dans la région du Golfe entre le 14 et le 20 décembre et des navires ont encore été frappés à Ormuz le 21 décembre, mais les exportations saoudiennes de brut ont progressé de 16,5 % en octobre : le pétrole reste stable, porté par une prime de risque plutôt que par une perte d'offre."
+    "en": "Tankers were hit off Basra, in Iraqi waters and off Khor Fakkan (UAE) on 21 and 22 December and Iran says four more caught fire near Hormuz, so Brent rose 3.6% in a day, even though the US president says there is no immediate plan for new action.",
+    "nl": "Op 21 en 22 december werden tankers geraakt bij Basra, in Iraakse wateren en voor Khor Fakkan (VAE), en Iran meldt dat er nog vier in brand vlogen bij Hormuz; Brent steeg op één dag 3,6%, al zegt de Amerikaanse president dat er geen onmiddellijk plan is voor nieuwe acties.",
+    "fr": "Des pétroliers ont été touchés au large de Bassora, dans les eaux irakiennes et devant Khor Fakkan (EAU) les 21 et 22 décembre, et l'Iran affirme que quatre autres ont pris feu près d'Ormuz : le Brent a gagné 3,6 % en un jour, même si le président américain dit n'avoir aucun plan immédiat de nouvelle action."
    }
   },
   "social": {
    "lv": 1,
    "be": {
-    "en": "No national strike is announced this week and the Skeyes air-traffic notice runs until 9 January; the NBB expects unemployment to stay at 6.2% in 2026 and 2027, and Statbel counted 1,045 bankruptcies in November, fewer than in October but a record for a November.",
-    "nl": "Er is deze week geen nationale staking aangekondigd en de stakingsaanzegging bij Skeyes loopt tot 9 januari; de NBB verwacht dat de werkloosheid in 2026 en 2027 op 6,2% blijft, en Statbel telde 1.045 faillissementen in november, minder dan in oktober maar een record voor een novembermaand.",
-    "fr": "Aucune grève nationale n'est annoncée cette semaine et le préavis chez Skeyes court jusqu'au 9 janvier ; la BNB prévoit un chômage stable à 6,2 % en 2026 et 2027, et Statbel a compté 1 045 faillites en novembre, moins qu'en octobre mais un record pour un mois de novembre."
+    "en": "No national strike is announced for the coming days and the Skeyes air-traffic notice runs until 9 January; UNIZO's SME barometer (19 December) shows 17% of small firms expect to cut staff, up from 13%, and Statbel counted 1,045 bankruptcies in November, a record for a November.",
+    "nl": "Er is de komende dagen geen nationale staking aangekondigd en de stakingsaanzegging bij Skeyes loopt tot 9 januari; volgens de kmo-barometer van UNIZO (19 december) verwacht 17% van de kleine bedrijven personeel af te bouwen, tegenover 13% eerder, en Statbel telde 1.045 faillissementen in november, een record voor een novembermaand.",
+    "fr": "Aucune grève nationale n'est annoncée pour les prochains jours et le préavis chez Skeyes court jusqu'au 9 janvier ; selon le baromètre PME de l'UNIZO (19 décembre), 17 % des petites entreprises prévoient de réduire leur personnel, contre 13 % auparavant, et Statbel a compté 1 045 faillites en novembre, un record pour un mois de novembre."
    }
   },
   "econ": {
    "lv": 2,
    "be": {
-    "en": "The NBB (18 December) sees growth of 0.8% in 2026 and 0.9% in 2027, with inflation averaging 3.7% and 3.8% and peaking only in early 2027; business confidence rose to -12.4 in December while consumer confidence stayed at -13, and inflation was 5.09% in November (Statbel).",
-    "nl": "De NBB (18 december) verwacht een groei van 0,8% in 2026 en 0,9% in 2027, met een gemiddelde inflatie van 3,7% en 3,8% die pas begin 2027 piekt; het ondernemersvertrouwen steeg in december tot -12,4, het consumentenvertrouwen bleef op -13, en de inflatie bedroeg 5,09% in november (Statbel).",
-    "fr": "La BNB (18 décembre) prévoit une croissance de 0,8 % en 2026 et de 0,9 % en 2027, avec une inflation moyenne de 3,7 % puis 3,8 % qui ne culminerait qu'au début 2027 ; la confiance des chefs d'entreprise est remontée à -12,4 en décembre, celle des consommateurs est restée à -13, et l'inflation était de 5,09 % en novembre (Statbel)."
+    "en": "The NBB (18 December) sees growth of 0.8% in 2026 and 0.9% in 2027 with inflation peaking in early 2027; business confidence rose to -12.4 in December, consumer confidence stayed at -13, and inflation was 5.09% in November (Statbel).",
+    "nl": "De NBB (18 december) verwacht een groei van 0,8% in 2026 en 0,9% in 2027, met een inflatie die begin 2027 piekt; het ondernemersvertrouwen steeg in december tot -12,4, het consumentenvertrouwen bleef op -13, en de inflatie bedroeg 5,09% in november (Statbel).",
+    "fr": "La BNB (18 décembre) prévoit une croissance de 0,8 % en 2026 et de 0,9 % en 2027, avec une inflation qui culminerait début 2027 ; la confiance des chefs d'entreprise est remontée à -12,4 en décembre, celle des consommateurs est restée à -13, et l'inflation était de 5,09 % en novembre (Statbel)."
    },
    "gl": {
-    "en": "The ECB raised its deposit rate from 2.50% to 2.75% on 17 December, effective 23 December, and its staff now see euro area inflation at 3.1% in 2027 and growth at 1.4%.",
-    "nl": "De ECB verhoogde op 17 december haar depositorente van 2,50% naar 2,75%, van kracht op 23 december, en haar economen zien de inflatie in de eurozone nu op 3,1% in 2027 en de groei op 1,4%.",
-    "fr": "La BCE a relevé le 17 décembre son taux de dépôt de 2,50 % à 2,75 %, avec effet au 23 décembre, et ses services prévoient désormais une inflation de 3,1 % en 2027 dans la zone euro et une croissance de 1,4 %."
+    "en": "The ECB deposit rate rises from 2.50% to 2.75% today, 23 December, and ECB staff see euro area inflation at 3.1% in 2027 and growth at 1.4%; dearer oil adds to that pressure.",
+    "nl": "De depositorente van de ECB stijgt vandaag, 23 december, van 2,50% naar 2,75%, en de ECB-economen zien de inflatie in de eurozone op 3,1% in 2027 en de groei op 1,4%; duurdere olie verhoogt die druk.",
+    "fr": "Le taux de dépôt de la BCE passe aujourd'hui, 23 décembre, de 2,50 % à 2,75 %, et les services de la BCE prévoient une inflation de 3,1 % en 2027 dans la zone euro et une croissance de 1,4 % ; un pétrole plus cher accentue cette pression."
    }
   },
   "fiscal": {
    "lv": 3,
    "be": {
-    "en": "The government is in caretaker mode with provisional twelfths for January to March; cabinet experts began drafting a constitutional revision declaration on 21 December that would dissolve parliament, a Chamber committee meets on 6 January and 14 March is mentioned for elections, while MR still resists. The NBB sees the deficit rising from 4.7% of GDP in 2026 to 6.4% in 2029 without new measures, its governor says €25 billion must be found over five years, and the 10-year yield stood at 4.01% (Debt Agency, 15 December).",
-    "nl": "De regering is in lopende zaken met voorlopige twaalfden voor januari tot maart; kabinetsexperts begonnen op 21 december aan een herzieningsverklaring van de Grondwet die het parlement zou ontbinden, een Kamercommissie vergadert op 6 januari en 14 maart wordt genoemd voor verkiezingen, terwijl MR zich blijft verzetten. De NBB ziet het tekort zonder nieuwe maatregelen oplopen van 4,7% van het bbp in 2026 tot 6,4% in 2029, haar gouverneur zegt dat er over vijf jaar 25 miljard euro gevonden moet worden, en de 10-jarige rente stond op 4,01% (Schuldagentschap, 15 december).",
-    "fr": "Le gouvernement est en affaires courantes avec des douzièmes provisoires de janvier à mars ; des experts des cabinets ont entamé le 21 décembre une déclaration de révision de la Constitution qui dissoudrait le Parlement, une commission de la Chambre se réunit le 6 janvier et le 14 mars est évoqué pour les élections, le MR restant réticent. La BNB voit le déficit passer de 4,7 % du PIB en 2026 à 6,4 % en 2029 sans nouvelles mesures, son gouverneur estime qu'il faudra trouver 25 milliards d'euros en cinq ans, et le taux à 10 ans était de 4,01 % (Agence de la Dette, 15 décembre)."
+    "en": "The government is in caretaker mode with provisional twelfths for January to March; MR blocked the first talks on a constitutional revision declaration on 21 December and PS ruled out support on 22 December, so the route to early elections is stuck before the Chamber committee of 6 January. The NBB sees the deficit rising from 4.7% of GDP in 2026 to 6.4% in 2029 without new measures, and the 10-year yield stood at 4.01% (Debt Agency, 15 December).",
+    "nl": "De regering is in lopende zaken met voorlopige twaalfden voor januari tot maart; MR blokkeerde op 21 december de eerste gesprekken over een herzieningsverklaring van de Grondwet en PS sloot op 22 december steun uit, zodat de weg naar vervroegde verkiezingen vastzit vóór de Kamercommissie van 6 januari. De NBB ziet het tekort zonder nieuwe maatregelen oplopen van 4,7% van het bbp in 2026 tot 6,4% in 2029, en de 10-jarige rente stond op 4,01% (Schuldagentschap, 15 december).",
+    "fr": "Le gouvernement est en affaires courantes avec des douzièmes provisoires de janvier à mars ; le MR a bloqué le 21 décembre les premières discussions sur une déclaration de révision de la Constitution et le PS a exclu son soutien le 22 décembre : la voie vers des élections anticipées est bloquée avant la commission de la Chambre du 6 janvier. La BNB voit le déficit passer, sans nouvelles mesures, de 4,7 % du PIB en 2026 à 6,4 % en 2029, et le taux à 10 ans était de 4,01 % (Agence de la Dette, 15 décembre)."
    }
   },
   "fr": {
@@ -71,19 +71,19 @@
     "other": 0
    },
    "brief": {
-    "en": "NBB: growth 0.8% in 2026, inflation peaks early 2027; business confidence up to -12.4 in December.",
-    "nl": "NBB: groei 0,8% in 2026, inflatie piekt begin 2027; ondernemersvertrouwen stijgt tot -12,4 in december.",
-    "fr": "BNB : croissance de 0,8 % en 2026, pic d'inflation début 2027 ; confiance des entreprises à -12,4 en décembre."
+    "en": "ECB deposit rate 2.75% from today; NBB sees 0.8% growth and inflation peaking early 2027.",
+    "nl": "ECB-depositorente vanaf vandaag 2,75%; NBB ziet 0,8% groei en een inflatiepiek begin 2027.",
+    "fr": "Taux de dépôt BCE à 2,75 % dès aujourd'hui ; la BNB voit 0,8 % de croissance et un pic d'inflation début 2027."
    },
    "thr": {
-    "en": "Dearer credit from 23 December, consumers whose confidence is stuck at -13 and clients who pay late could squeeze cash over the winter.",
-    "nl": "Duurder krediet vanaf 23 december, consumenten met een vertrouwen dat op -13 blijft hangen en klanten die laat betalen kunnen de kas deze winter onder druk zetten.",
-    "fr": "Un crédit plus cher dès le 23 décembre, des consommateurs dont la confiance stagne à -13 et des clients qui paient tard pourraient peser sur la trésorerie cet hiver."
+    "en": "Dearer credit from today, costlier fuel and cautious consumers at -13 could squeeze cash over the winter, especially when clients pay late.",
+    "nl": "Duurder krediet vanaf vandaag, duurdere brandstof en voorzichtige consumenten op -13 zouden de kas deze winter kunnen knellen, zeker als klanten laat betalen.",
+    "fr": "Un crédit plus cher dès aujourd'hui, un carburant plus coûteux et des consommateurs prudents à -13 pourraient serrer la trésorerie cet hiver, surtout si les clients paient en retard."
    },
    "opp": {
     "en": "A clear indexation clause in quotes and close follow-up of receivables could protect margins, and a firm with a solid cash buffer could win orders that weaker rivals cannot take.",
-    "nl": "Een duidelijke indexeringsclausule in offertes en een strakke opvolging van vorderingen zouden marges kunnen beschermen, en een bedrijf met een stevige kasbuffer zou orders kunnen binnenhalen die zwakkere concurrenten niet aankunnen.",
-    "fr": "Une clause d'indexation claire dans les offres et un suivi serré des créances pourraient protéger les marges, et une entreprise disposant d'un solide coussin de trésorerie pourrait décrocher des commandes que des concurrents plus fragiles ne peuvent pas prendre."
+    "nl": "Een duidelijke indexeringsclausule in offertes en een strakke opvolging van debiteuren zouden marges kunnen beschermen, en een bedrijf met een stevige kasbuffer zou orders kunnen binnenhalen die zwakkere concurrenten niet aankunnen.",
+    "fr": "Une clause d'indexation claire dans les offres et un suivi serré des créances pourraient protéger les marges, et une entreprise disposant d'une trésorerie solide pourrait décrocher des commandes que des concurrents plus fragiles ne peuvent pas prendre."
    }
   },
   "labour": {
@@ -100,14 +100,14 @@
     "other": 0
    },
    "brief": {
-    "en": "Record November with 1,045 bankruptcies and 2,786 jobs lost (Statbel); wages indexed in January.",
-    "nl": "Recordnovember met 1.045 faillissementen en 2.786 verloren banen (Statbel); lonen geïndexeerd in januari.",
-    "fr": "Novembre record avec 1 045 faillites et 2 786 emplois perdus (Statbel) ; salaires indexés en janvier."
+    "en": "Record November with 1,045 bankruptcies (Statbel); 17% of SMEs expect to cut staff (UNIZO).",
+    "nl": "Recordnovember met 1.045 faillissementen (Statbel); 17% van de kmo's verwacht personeel af te bouwen (UNIZO).",
+    "fr": "Novembre record avec 1 045 faillites (Statbel) ; 17 % des PME prévoient de réduire leur personnel (UNIZO)."
    },
    "thr": {
-    "en": "January indexation raises payroll before revenue follows, and the NBB sees the health index rising 4.4% in 2027, so further wage indexations could come while sales stay flat.",
-    "nl": "De indexering in januari verhoogt de loonkost voor de omzet volgt, en de NBB ziet de gezondheidsindex in 2027 met 4,4% stijgen, zodat verdere loonindexeringen kunnen volgen terwijl de verkoop vlak blijft.",
-    "fr": "L'indexation de janvier alourdit la masse salariale avant que le chiffre d'affaires ne suive, et la BNB voit l'indice santé progresser de 4,4 % en 2027 : d'autres indexations pourraient suivre alors que les ventes stagnent."
+    "en": "January indexation raises payroll before revenue follows, and 23% of SMEs already expect trouble meeting their obligations, so clients and partners could fail at short notice.",
+    "nl": "De indexering in januari verhoogt de loonkost voordat de omzet volgt, en 23% van de kmo's verwacht nu al moeilijkheden om aan zijn verplichtingen te voldoen, zodat klanten en partners plots zouden kunnen wegvallen.",
+    "fr": "L'indexation de janvier alourdit la masse salariale avant que le chiffre d'affaires ne suive, et 23 % des PME s'attendent déjà à peiner à honorer leurs obligations : des clients et partenaires pourraient faire défaut à court terme."
    },
    "opp": {
     "en": "Clear communication on total pay and flexible leave could help retain staff while purchasing power is under pressure.",
@@ -129,19 +129,19 @@
     "other": 0
    },
    "brief": {
-    "en": "Cyber incidents hit FPS Finance, bpost, Carrefour and Argenta; Brent near €84.80 on 22 December.",
-    "nl": "Cyberincidenten bij FOD Financiën, bpost, Carrefour en Argenta; Brent rond 84,80 euro op 22 december.",
-    "fr": "Incidents cyber au SPF Finances, chez bpost, Carrefour et Argenta ; Brent vers 84,80 euros le 22 décembre."
+    "en": "bpost confirms theft of ID data of 292,000 people; Brent near €87.70 after tanker attacks.",
+    "nl": "bpost bevestigt diefstal van identiteitsgegevens van 292.000 mensen; Brent rond 87,70 euro na tankeraanvallen.",
+    "fr": "bpost confirme le vol de données d'identité de 292 000 personnes ; Brent vers 87,70 euros après des attaques de pétroliers."
    },
    "thr": {
-    "en": "Stolen personal data could feed phishing that looks like a real tax, delivery or bank message, and an ECB supervisor expects bank services to be temporarily unavailable more often.",
-    "nl": "Gestolen persoonsgegevens zouden phishing kunnen voeden die lijkt op een echt bericht van de belastingen, een levering of de bank, en een ECB-toezichthouder verwacht dat bankdiensten vaker tijdelijk onbeschikbaar zullen zijn.",
-    "fr": "Des données personnelles volées pourraient alimenter un phishing qui ressemble à un vrai message du fisc, d'une livraison ou de la banque, et une superviseure de la BCE s'attend à ce que les services bancaires soient plus souvent temporairement indisponibles."
+    "en": "Stolen ID-card and business-contact data, and a claimed leak at HR provider Securex, could feed very credible phishing about payroll, deliveries or invoices, while dearer fuel lifts transport costs.",
+    "nl": "Gestolen identiteitskaart- en zakelijke contactgegevens, en een geclaimd lek bij hr-dienstverlener Securex, zouden zeer geloofwaardige phishing over lonen, leveringen of facturen kunnen voeden, terwijl duurdere brandstof de transportkosten opdrijft.",
+    "fr": "Les données de cartes d'identité et de contacts professionnels volées, et une fuite revendiquée chez le prestataire RH Securex, pourraient alimenter un hameçonnage très crédible sur les salaires, les livraisons ou les factures, tandis que le carburant plus cher alourdit les coûts de transport."
    },
    "opp": {
-    "en": "A company with a tested fallback for payments, deliveries and client contact could keep working during an outage and turn reliability into trust.",
-    "nl": "Een bedrijf met een geteste terugvaloplossing voor betalingen, leveringen en klantcontact zou tijdens een storing kunnen doorwerken en betrouwbaarheid omzetten in vertrouwen.",
-    "fr": "Une entreprise disposant d'une solution de repli testée pour les paiements, les livraisons et le contact client pourrait continuer à travailler pendant une panne et transformer sa fiabilité en confiance."
+    "en": "A company with a fixed check for changed bank details and a tested fallback for payments, deliveries and client contact could keep working during an outage and turn reliability into trust.",
+    "nl": "Een bedrijf met een vaste controle bij gewijzigde bankgegevens en een geteste noodoplossing voor betalingen, leveringen en klantcontact zou tijdens een storing kunnen blijven werken en betrouwbaarheid omzetten in vertrouwen.",
+    "fr": "Une entreprise dotée d'un contrôle systématique des coordonnées bancaires modifiées et d'une solution de repli testée pour les paiements, les livraisons et le contact client pourrait continuer à travailler pendant une panne et transformer sa fiabilité en confiance."
    }
   },
   "politics": {
@@ -158,14 +158,14 @@
     "other": 0
    },
    "brief": {
-    "en": "Vooruit rules out reviving the coalition; experts draft a revision list, 14 March mentioned for elections.",
-    "nl": "Vooruit sluit herstart coalitie uit; experts werken aan een herzieningslijst, 14 maart genoemd voor verkiezingen.",
-    "fr": "Vooruit exclut une relance de la coalition ; des experts préparent la liste de révision, le 14 mars évoqué."
+    "en": "MR and PS block the constitutional revision route to early elections; Chamber committee meets 6 January.",
+    "nl": "MR en PS blokkeren de grondwettelijke weg naar vervroegde verkiezingen; Kamercommissie vergadert op 6 januari.",
+    "fr": "Le MR et le PS bloquent la voie constitutionnelle vers des élections anticipées ; commission de la Chambre le 6 janvier."
    },
    "thr": {
-    "en": "The Chamber only starts on the revision list on 6 January and elections would follow 40 days after it is published, so public orders could stay frozen and 2027 tax and wage rules open until spring.",
-    "nl": "De Kamer start pas op 6 januari met de herzieningslijst en verkiezingen volgen 40 dagen na de publicatie ervan, zodat overheidsopdrachten bevroren en de fiscale en loonregels voor 2027 tot de lente open kunnen blijven.",
-    "fr": "La Chambre n'entame la liste de révision que le 6 janvier et les élections suivraient 40 jours après sa publication : les commandes publiques pourraient rester gelées et les règles fiscales et salariales 2027 ouvertes jusqu'au printemps."
+    "en": "With no majority for the revision list (62 of 76 votes without MR), caretaker rule could last longer than expected, keeping public orders frozen and 2027 tax and wage rules open.",
+    "nl": "Zonder meerderheid voor de herzieningslijst (62 van de 76 stemmen zonder MR) zou de periode van lopende zaken langer kunnen duren dan verwacht, waardoor overheidsopdrachten bevroren blijven en de fiscale en loonregels voor 2027 open blijven.",
+    "fr": "Sans majorité pour la liste de révision (62 voix sur 76 sans le MR), les affaires courantes pourraient durer plus longtemps que prévu, gelant les commandes publiques et laissant ouvertes les règles fiscales et salariales de 2027."
    },
    "opp": {
     "en": "Uncertainty on taxes and pensions could raise demand for clear advice, and firms ready with two scenarios could act first once the outcome is known.",
@@ -187,9 +187,9 @@
     "other": 0
    },
    "brief": {
-    "en": "NBB: deficit 6.4% by 2029 without measures; governor says €25 billion must be found over five years.",
-    "nl": "NBB: tekort 6,4% in 2029 zonder maatregelen; gouverneur: 25 miljard euro te vinden over vijf jaar.",
-    "fr": "BNB : déficit de 6,4 % en 2029 sans mesures ; le gouverneur chiffre l'effort à 25 milliards sur cinq ans."
+    "en": "NBB: deficit 6.4% by 2029 without measures; provisional twelfths and no clear path to a new government.",
+    "nl": "NBB: tekort 6,4% tegen 2029 zonder maatregelen; voorlopige twaalfden en geen duidelijke weg naar een nieuwe regering.",
+    "fr": "BNB : déficit de 6,4 % en 2029 sans mesures ; douzièmes provisoires et pas de voie claire vers un nouveau gouvernement."
    },
    "thr": {
     "en": "Under provisional twelfths federal spending stays at last year's monthly level, and a €25 billion gap means the next government could raise taxes or cut support at short notice.",
@@ -216,9 +216,9 @@
     "other": 0
    },
    "brief": {
-    "en": "No national strike this week; Skeyes notice runs until 9 January; social partners meet 6 January.",
-    "nl": "Geen nationale staking deze week; aanzegging bij Skeyes loopt tot 9 januari; sociaal overleg op 6 januari.",
-    "fr": "Pas de grève nationale cette semaine ; préavis Skeyes jusqu'au 9 janvier ; concertation sociale le 6 janvier."
+    "en": "No national strike in the coming days; Skeyes notice runs until 9 January; social partners meet 6 January.",
+    "nl": "Geen nationale staking de komende dagen; aanzegging bij Skeyes loopt tot 9 januari; sociale partners vergaderen op 6 januari.",
+    "fr": "Pas de grève nationale ces prochains jours ; préavis Skeyes jusqu'au 9 janvier ; partenaires sociaux réunis le 6 janvier."
    },
    "thr": {
     "en": "An air-traffic strike day could still be called before 9 January and halt flights and air freight at short notice.",
@@ -282,9 +282,9 @@
    "s": -1,
    "fn": "fleet",
    "ch": {
-    "en": "Statbel counts 795 bankruptcies in transport and storage in the first eleven months, a record; Brent traded near €84.80 on 22 December after new strikes on ships in Hormuz, and the Skeyes notice runs until 9 January.",
-    "nl": "Statbel telt 795 faillissementen in vervoer en opslag in de eerste elf maanden, een record; Brent noteerde rond 84,80 euro op 22 december na nieuwe aanvallen op schepen in Hormuz, en de Skeyes-aanzegging loopt tot 9 januari.",
-    "fr": "Statbel compte 795 faillites dans le transport et l'entreposage sur les onze premiers mois, un record ; le Brent s'échangeait vers 84,80 euros le 22 décembre après de nouvelles frappes contre des navires à Ormuz, et le préavis Skeyes court jusqu'au 9 janvier."
+    "en": "Statbel counts 795 bankruptcies in transport and storage in the first eleven months, a record; Brent jumped 3.6% to about €87.70 a barrel on 22 December after new tanker attacks, and the Skeyes notice runs until 9 January.",
+    "nl": "Statbel telt 795 faillissementen in transport en opslag in de eerste elf maanden, een record; Brent sprong op 22 december met 3,6% naar ongeveer 87,70 euro per vat na nieuwe aanvallen op tankers, en de aanzegging bij Skeyes loopt tot 9 januari.",
+    "fr": "Statbel compte 795 faillites dans le transport et l'entreposage sur les onze premiers mois, un record ; le Brent a bondi de 3,6 % le 22 décembre à environ 87,70 euros le baril après de nouvelles attaques de pétroliers, et le préavis chez Skeyes court jusqu'au 9 janvier."
    },
    "op": {
     "en": "A clear fuel and index clause in rates, backed by route data, could turn cost increases into a fair, accepted price.",
@@ -297,9 +297,9 @@
    "s": -1,
    "fn": "log",
    "ch": {
-    "en": "bpost's label system for webshops went down after a cyberattack on the evening of 18 December, about a quarter of its usual year-end volume, and some webshops still could not ship on 21 December; Carrefour Belgium's loyalty-card data was also accessed.",
-    "nl": "Het labelsysteem van bpost voor webshops viel uit na een cyberaanval op de avond van 18 december, ongeveer een kwart van het gebruikelijke eindejaarsvolume, en sommige webshops konden op 21 december nog altijd niet verzenden; ook klantenkaartgegevens van Carrefour België werden ingezien.",
-    "fr": "Le système d'étiquettes de bpost pour les e-shops est tombé après une cyberattaque le soir du 18 décembre, soit environ un quart du volume habituel de fin d'année, et certains e-shops ne pouvaient toujours pas expédier le 21 décembre ; des données de la carte de fidélité de Carrefour Belgique ont aussi été consultées."
+    "en": "bpost confirmed on 22 December that ID-card data of 292,000 Sign4Me users and about 100,000 business contacts were stolen after the attack that halted its webshop labels; secure shipping for business clients has resumed.",
+    "nl": "bpost bevestigde op 22 december dat identiteitskaartgegevens van 292.000 Sign4Me-gebruikers en ongeveer 100.000 zakelijke contacten gestolen zijn na de aanval die zijn verzendlabels voor webshops stillegde; beveiligde verzending voor zakelijke klanten is hervat.",
+    "fr": "bpost a confirmé le 22 décembre le vol des données de carte d'identité de 292 000 utilisateurs de Sign4Me et d'environ 100 000 contacts professionnels après l'attaque qui avait bloqué ses étiquettes pour l'e-commerce ; l'envoi sécurisé pour les clients professionnels a repris."
    },
    "op": {
     "en": "Honest delivery dates, a pick-up option in store and a clear message on how customer data is protected could win the last Christmas orders from rivals who stay silent.",
@@ -327,9 +327,9 @@
    "s": 0,
    "fn": "strat",
    "ch": {
-    "en": "Confidence in business-related services jumped from -14.8 to 2.8 in December (NBB), but many clients may still delay decisions until the political outlook clears.",
-    "nl": "Het vertrouwen in de zakelijke dienstverlening sprong in december van -14,8 naar 2,8 (NBB), maar veel klanten kunnen beslissingen nog uitstellen tot de politieke toekomst duidelijker is.",
-    "fr": "La confiance dans les services aux entreprises a bondi de -14,8 à 2,8 en décembre (BNB), mais de nombreux clients pourraient encore reporter leurs décisions jusqu'à ce que l'horizon politique s'éclaircisse."
+    "en": "Confidence in business-related services jumped to 2.8 in December (NBB), but a claimed leak of 13,000 files at HR provider Securex (unconfirmed) shows how attractive client data held by service firms is.",
+    "nl": "Het vertrouwen in de zakelijke dienstverlening sprong in december naar 2,8 (NBB), maar een geclaimd lek van 13.000 bestanden bij hr-dienstverlener Securex (onbevestigd) toont hoe aantrekkelijk klantgegevens bij dienstverleners zijn.",
+    "fr": "La confiance dans les services aux entreprises a bondi à 2,8 en décembre (BNB), mais une fuite revendiquée de 13 000 fichiers chez le prestataire RH Securex (non confirmée) montre à quel point les données clients des prestataires attirent les pirates."
    },
    "op": {
     "en": "A clear offer on scenarios for 2027 taxes, indexation and pensions could win clients looking for certainty before the elections.",
@@ -372,9 +372,9 @@
    "s": 1,
    "fn": "mkt",
    "ch": {
-    "en": "Agoria counted 20,000 lost jobs in the technology industry in three years, while cyberattacks on FPS Finance, bpost and Carrefour Belgium push firms to review their security and the CCB warns of more.",
-    "nl": "Agoria telde 20.000 verloren banen in de technologische industrie in drie jaar, terwijl cyberaanvallen op FOD Financiën, bpost en Carrefour België bedrijven ertoe aanzetten hun beveiliging te herbekijken en het CCB voor meer waarschuwt.",
-    "fr": "Agoria a compté 20 000 emplois perdus dans l'industrie technologique en trois ans, tandis que les cyberattaques contre le SPF Finances, bpost et Carrefour Belgique poussent les entreprises à revoir leur sécurité et que le CCB en annonce d'autres."
+    "en": "Agoria counted 20,000 lost jobs in the technology industry in three years, while attacks on bpost, Signpost and a claimed leak at Securex push firms to review their security.",
+    "nl": "Agoria telde 20.000 verloren banen in de technologische industrie in drie jaar, terwijl aanvallen op bpost en Signpost en een geclaimd lek bij Securex bedrijven ertoe aanzetten hun beveiliging te herbekijken.",
+    "fr": "Agoria a compté 20 000 emplois perdus dans l'industrie technologique en trois ans, tandis que les attaques contre bpost et Signpost et une fuite revendiquée chez Securex poussent les entreprises à revoir leur sécurité."
    },
    "op": {
     "en": "A concrete automation or cybersecurity offer with a quick payback could appeal to companies under cost and risk pressure.",
@@ -387,9 +387,9 @@
    "s": 0,
    "fn": "strat",
    "ch": {
-    "en": "The NBB sees growth of only 0.8% in 2026 and inflation peaking in early 2027, the ECB deposit rate rises to 2.75% on 23 December, and Belgium is heading for early elections, with 14 March mentioned.",
-    "nl": "De NBB ziet slechts 0,8% groei in 2026 en een inflatiepiek begin 2027, de ECB-depositorente stijgt op 23 december tot 2,75%, en België stevent af op vervroegde verkiezingen, met 14 maart als genoemde datum.",
-    "fr": "La BNB ne voit que 0,8 % de croissance en 2026 et un pic d'inflation début 2027, le taux de dépôt de la BCE passe à 2,75 % le 23 décembre, et la Belgique s'achemine vers des élections anticipées, le 14 mars étant évoqué."
+    "en": "The NBB sees growth of only 0.8% in 2026, the ECB deposit rate rises to 2.75% today, and UNIZO's SME confidence fell from -2.5 to -11.8 after the government fell, with no clear path yet to elections.",
+    "nl": "De NBB verwacht slechts 0,8% groei in 2026, de ECB-depositorente stijgt vandaag naar 2,75%, en het kmo-vertrouwen van UNIZO zakte na de val van de regering van -2,5 naar -11,8, zonder duidelijke weg naar verkiezingen.",
+    "fr": "La BNB ne prévoit que 0,8 % de croissance en 2026, le taux de dépôt de la BCE passe aujourd'hui à 2,75 %, et la confiance des PME mesurée par l'UNIZO est tombée de -2,5 à -11,8 après la chute du gouvernement, sans voie claire vers des élections."
    },
    "op": {
     "en": "A company that plans in two scenarios and adjusts prices early could move first once the political outcome is clear.",
@@ -430,6 +430,22 @@
  ],
  "sector_sources": [
   {
+   "t": "L'Avenir (Belga): bpost confirms theft of ID-card data of nearly 300,000 people (22 Dec 2026)",
+   "u": "https://www.lavenir.net/actu/belgique/2026/12/22/cyberattaque-bpost-confirme-le-vol-de-donnees-de-carte-didentite-de-pres-de-300000-personnes-BIB2MBLUFRDEDMGN634OMR6Z2A/"
+  },
+  {
+   "t": "UNIZO: SME barometer, confidence takes heaviest blow since energy crisis (19 Dec 2026)",
+   "u": "https://www.unizo.be/berichten/pers/ondernemersvertrouwen-krijgt-door-val-regering-zwaarste-klap-sinds-energiecrisis"
+  },
+  {
+   "t": "Linformatique: Securex, 13,000 files claimed, unconfirmed (22 Dec 2026)",
+   "u": "https://www.linformatique.org/cyberattaque-securex-belgique-13000-fichiers-revendiques/"
+  },
+  {
+   "t": "La Libre (Belga): education IT supplier Signpost hit by cyberattack (22 Dec 2026)",
+   "u": "https://www.lalibre.be/economie/entreprises-startup/2026/12/22/une-nouvelle-entreprise-belge-active-dans-le-secteur-de-lenseignement-a-son-tour-visee-par-une-cyberattaque-YLXGCN6KTVDUDIUEZ335S763OA/"
+  },
+  {
    "t": "Brussels Times: Belgian construction industry fears sluggish growth in coming years, Embuild (9 Dec 2026)",
    "u": "https://www.brusselstimes.com/2442636/belgian-construction-industry-fears-sluggish-growth-in-coming-years"
   },
@@ -446,24 +462,8 @@
    "u": "https://belinfos.be/aeroport-charleroi-preavis-greve-police-17-decembre-2026/"
   },
   {
-   "t": "Ouest-France: last censure motions rejected, 2027 budget definitively adopted (18 Dec 2026)",
-   "u": "https://www.ouest-france.fr/economie/budget-collectivites-etat/les-ultimes-motions-de-censures-contre-le-gouvernement-rejetees-a-lassemblee-le-budget-2027-est-desormais-definitivement-adopte-ddebbe10-fb00-11f1-a606-fb5dc38b9a4b"
-  },
-  {
-   "t": "FashionUnited: bpost restores parcel traffic after cyberattack, not all webshops can ship yet (21 Dec 2026)",
-   "u": "https://fashionunited.be/nieuws/business/bpost-herstelt-pakjesverkeer-na-cyberaanval-maar-nog-niet-alle-webwinkels-kunnen-verzenden/2026122151738"
-  },
-  {
-   "t": "Business AM (Statbel): bankruptcies in Belgium hit a November record (20 Dec 2026)",
-   "u": "https://businessam.be/aantal-faillissementen-in-belgie-bereikt-recordhoogte-in-november"
-  },
-  {
    "t": "Sud Radio (AFP): Black Christmas for retailers, sales down 40% on 19 December, CCI France (20 Dec 2026)",
    "u": "https://www.sudradio.fr/societe/rideaux-baisses-et-ventes-en-berne-le-noel-noir-des-commercants-face-aux-manifestations"
-  },
-  {
-   "t": "MENAFN (RTBF): Belgium hit by cyberattacks targeting Carrefour, Argenta, bpost (21 Dec 2026)",
-   "u": "https://menafn.com/1112146493/Belgium-Hit-by-Cyberattacks-Targeting-Carrefour-Argenta-bpost"
   }
  ],
  "levels": {
@@ -478,34 +478,34 @@
  },
  "l": {
   "en": {
-   "econ": "The NBB's December projections see Belgian growth at 0.8% in 2026 and 0.9% in 2027, with inflation averaging 3.7% and 3.8% and peaking only in early 2027. Business confidence recovered to -12.4 in December, but consumers remain cautious at -13 and the ECB deposit rate rises to 2.75% on 23 December.",
-   "labour": "Statbel counted 1,045 bankruptcies and 2,786 jobs lost in November, the worst November for job losses since 2012. The NBB expects unemployment to stay around 6.2%, while wages are indexed in January and the health index could rise 4.4% in 2027.",
-   "geo": "A wave of cyber incidents hit FPS Finance, bpost, Carrefour Belgium, Argenta's public website and Eurostar in December, and the CCB warns that stolen basic data makes phishing very credible. ECB supervisor Anneli Tuominen says cyber incidents at banks doubled this year and advises keeping some cash at hand. In the Gulf, ships were hit again on 21 December and Brent traded near €84.80 a barrel on 22 December.",
-   "politics": "The De Wever government is in caretaker mode and Vooruit has ruled out reviving the coalition. Cabinet experts began work on 21 December on a draft declaration to revise the Constitution; once published, parliament is dissolved and elections follow within 40 days, with 14 March mentioned. A first Chamber committee meeting is set for 6 January, and MR warns against adding institutional uncertainty to economic instability.",
+   "econ": "The NBB's December projections see Belgian growth at 0.8% in 2026 and 0.9% in 2027, with inflation peaking only in early 2027. Business confidence recovered to -12.4 in December, but consumers remain cautious at -13 and the ECB deposit rate rises to 2.75% today.",
+   "labour": "Statbel counted 1,045 bankruptcies and 2,786 jobs lost in November, the worst November for job losses since 2012. UNIZO's SME barometer of 19 December fell from -2.5 to -11.8, with 17% of small firms expecting to cut staff and 23% expecting trouble meeting obligations. Wages are indexed in January.",
+   "geo": "bpost confirmed on 22 December that ID-card data of 292,000 Sign4Me users and about 100,000 business contacts were stolen; Signpost, an IT supplier to schools, was hit on 21 December and a leak group claims 13,000 Securex files. Tankers were hit off Iraq and the UAE, and Brent settled near €87.70 a barrel on 22 December, up 3.6%.",
+   "politics": "The De Wever government is in caretaker mode. At the first meeting on a constitutional revision declaration on 21 December MR blocked the talks, and on 22 December PS leader Magnette ruled out supporting it; without MR the coalition has 62 of the 76 votes needed. The Chamber's Constitution committee meets on 6 January, and dissolution under Article 46 remains the alternative route.",
    "fiscal": "Provisional twelfths cover January to March. The NBB warns that without new measures the deficit would widen from 4.7% of GDP in 2026 to 6.4% in 2029 and debt would reach 117%; its governor says the next government must find €25 billion over five years. The 10-year yield stood at 4.01% on 15 December.",
    "social": "No national strike is announced this week. The Skeyes air-traffic notice runs until 9 January. Social partners meet again on 6 January on wages.",
    "fr": "France definitively adopted its 2027 budgets on 18 December. A cost-of-living protest day on 19 December drew 73,000 people and cut retailers' sales by 40% versus a year earlier, according to CCI France, with cafés and restaurants in city centres losing 40 to 80%. INSEE expects persistent gloom in early 2027.",
-   "gl": "The ECB raised its three key rates by 0.25 point on 17 December, taking the deposit rate to 2.75% from 23 December. Its staff see euro area inflation at 3.1% in 2027 and growth at 1.4%. New strikes on ships in Hormuz keep oil volatile."
+   "gl": "The ECB deposit rate rises to 2.75% today, 23 December, and its staff see euro area inflation at 3.1% in 2027. Tankers were hit off Iraq and the UAE on 21 and 22 December and Iran reports four more fires near Hormuz, while the US president says there is no immediate plan for new action."
   },
   "nl": {
-   "econ": "De decemberprojecties van de NBB zien de Belgische groei op 0,8% in 2026 en 0,9% in 2027, met een gemiddelde inflatie van 3,7% en 3,8% die pas begin 2027 piekt. Het ondernemersvertrouwen herstelde tot -12,4 in december, maar consumenten blijven voorzichtig op -13 en de ECB-depositorente stijgt op 23 december tot 2,75%.",
-   "labour": "Statbel telde in november 1.045 faillissementen en 2.786 verloren banen, de slechtste novembermaand voor jobverlies sinds 2012. De NBB verwacht dat de werkloosheid rond 6,2% blijft, terwijl de lonen in januari geïndexeerd worden en de gezondheidsindex in 2027 met 4,4% kan stijgen.",
-   "geo": "Een golf van cyberincidenten trof in december FOD Financiën, bpost, Carrefour België, de publieke website van Argenta en Eurostar, en het CCB waarschuwt dat gestolen basisgegevens phishing zeer geloofwaardig maken. ECB-toezichthouder Anneli Tuominen zegt dat de cyberincidenten bij banken dit jaar verdubbelden en raadt aan wat cash bij de hand te houden. In de Golf werden op 21 december opnieuw schepen geraakt en Brent noteerde op 22 december rond 84,80 euro per vat.",
-   "politics": "De regering-De Wever is in lopende zaken en Vooruit sluit een herstart van de coalitie uit. Kabinetsexperts begonnen op 21 december aan een ontwerp van verklaring tot herziening van de Grondwet; na publicatie wordt het parlement ontbonden en volgen verkiezingen binnen 40 dagen, met 14 maart als genoemde datum. Een eerste Kamercommissie is gepland op 6 januari, en MR waarschuwt om geen institutionele onzekerheid toe te voegen aan de economische instabiliteit.",
+   "econ": "De decemberprojecties van de NBB zien de Belgische groei op 0,8% in 2026 en 0,9% in 2027, met een inflatie die pas begin 2027 piekt. Het ondernemersvertrouwen herstelde in december tot -12,4, maar consumenten blijven voorzichtig op -13 en de ECB-depositorente stijgt vandaag naar 2,75%.",
+   "labour": "Statbel telde 1.045 faillissementen en 2.786 verloren banen in november, de slechtste novembermaand voor jobverlies sinds 2012. De kmo-barometer van UNIZO van 19 december zakte van -2,5 naar -11,8: 17% van de kleine bedrijven verwacht personeel af te bouwen en 23% verwacht moeilijkheden om aan zijn verplichtingen te voldoen. De lonen worden in januari geïndexeerd.",
+   "geo": "bpost bevestigde op 22 december dat identiteitskaartgegevens van 292.000 Sign4Me-gebruikers en ongeveer 100.000 zakelijke contacten gestolen zijn; Signpost, IT-leverancier van scholen, werd op 21 december getroffen en een lekgroep claimt 13.000 bestanden van Securex. Tankers werden geraakt voor Irak en de VAE, en Brent sloot op 22 december rond 87,70 euro per vat, 3,6% hoger.",
+   "politics": "De regering-De Wever is in lopende zaken. Op de eerste vergadering over een herzieningsverklaring van de Grondwet blokkeerde MR op 21 december de gesprekken, en op 22 december sloot PS-voorzitter Magnette steun uit; zonder MR heeft de coalitie 62 van de 76 nodige stemmen. De Kamercommissie Grondwet vergadert op 6 januari, en ontbinding via artikel 46 blijft de alternatieve weg.",
    "fiscal": "Voorlopige twaalfden dekken januari tot maart. De NBB waarschuwt dat het tekort zonder nieuwe maatregelen oploopt van 4,7% van het bbp in 2026 tot 6,4% in 2029 en de schuld tot 117%; haar gouverneur zegt dat de volgende regering over vijf jaar 25 miljard euro moet vinden. De 10-jarige rente stond op 15 december op 4,01%.",
    "social": "Er is deze week geen nationale staking aangekondigd. De aanzegging bij Skeyes loopt tot 9 januari. De sociale partners overleggen opnieuw op 6 januari over de lonen.",
    "fr": "Frankrijk keurde op 18 december definitief zijn begrotingen 2027 goed. Een actiedag tegen de dure levensduur op 19 december bracht 73.000 mensen op straat en deed de omzet van handelaars volgens CCI France met 40% dalen tegenover een jaar eerder, met 40 tot 80% verlies voor cafés en restaurants in stadscentra. INSEE verwacht aanhoudende somberheid begin 2027.",
-   "gl": "De ECB verhoogde op 17 december haar drie beleidsrentes met 0,25 procentpunt, waardoor de depositorente vanaf 23 december 2,75% bedraagt. Haar economen zien de inflatie in de eurozone op 3,1% in 2027 en de groei op 1,4%. Nieuwe aanvallen op schepen in Hormuz houden de olieprijs volatiel."
+   "gl": "De depositorente van de ECB stijgt vandaag, 23 december, naar 2,75%, en haar economen zien de inflatie in de eurozone op 3,1% in 2027. Op 21 en 22 december werden tankers geraakt voor Irak en de VAE en Iran meldt nog vier branden bij Hormuz, terwijl de Amerikaanse president zegt dat er geen onmiddellijk plan is voor nieuwe acties."
   },
   "fr": {
-   "econ": "Les projections de décembre de la BNB voient la croissance belge à 0,8 % en 2026 et 0,9 % en 2027, avec une inflation moyenne de 3,7 % puis 3,8 % qui ne culminerait qu'au début 2027. La confiance des entreprises est remontée à -12,4 en décembre, mais les consommateurs restent prudents à -13 et le taux de dépôt de la BCE passe à 2,75 % le 23 décembre.",
-   "labour": "Statbel a compté 1 045 faillites et 2 786 emplois perdus en novembre, le pire mois de novembre pour les pertes d'emplois depuis 2012. La BNB prévoit un chômage autour de 6,2 %, tandis que les salaires sont indexés en janvier et que l'indice santé pourrait progresser de 4,4 % en 2027.",
-   "geo": "Une vague d'incidents cyber a touché en décembre le SPF Finances, bpost, Carrefour Belgique, le site public d'Argenta et Eurostar, et le CCB prévient que des données de base volées rendent le phishing très crédible. La superviseure de la BCE Anneli Tuominen indique que les incidents cyber dans les banques ont doublé cette année et conseille de garder un peu de liquide. Dans le Golfe, des navires ont encore été touchés le 21 décembre et le Brent s'échangeait vers 84,80 euros le baril le 22 décembre.",
-   "politics": "Le gouvernement De Wever est en affaires courantes et Vooruit exclut une relance de la coalition. Des experts des cabinets ont commencé le 21 décembre un projet de déclaration de révision de la Constitution ; une fois publiée, le Parlement est dissous et les élections suivent dans les 40 jours, le 14 mars étant évoqué. Une première commission de la Chambre est prévue le 6 janvier, et le MR met en garde contre l'ajout d'une incertitude institutionnelle à l'instabilité économique.",
+   "econ": "Les projections de décembre de la BNB tablent sur une croissance belge de 0,8 % en 2026 et de 0,9 % en 2027, avec une inflation qui ne culminerait qu'au début 2027. La confiance des chefs d'entreprise est remontée à -12,4 en décembre, mais les consommateurs restent prudents à -13 et le taux de dépôt de la BCE passe aujourd'hui à 2,75 %.",
+   "labour": "Statbel a compté 1 045 faillites et 2 786 emplois perdus en novembre, le pire mois de novembre pour les pertes d'emplois depuis 2012. Le baromètre PME de l'UNIZO du 19 décembre est passé de -2,5 à -11,8 : 17 % des petites entreprises prévoient de réduire leur personnel et 23 % s'attendent à peiner à honorer leurs obligations. Les salaires sont indexés en janvier.",
+   "geo": "bpost a confirmé le 22 décembre le vol des données de carte d'identité de 292 000 utilisateurs de Sign4Me et d'environ 100 000 contacts professionnels ; Signpost, prestataire informatique des écoles, a été touché le 21 décembre et un groupe revendique 13 000 fichiers de Securex. Des pétroliers ont été touchés au large de l'Irak et des EAU, et le Brent a clôturé vers 87,70 euros le baril le 22 décembre, en hausse de 3,6 %.",
+   "politics": "Le gouvernement De Wever est en affaires courantes. Lors de la première réunion sur une déclaration de révision de la Constitution, le 21 décembre, le MR a bloqué les discussions, et le 22 décembre le président du PS, Paul Magnette, a exclu tout soutien ; sans le MR, la coalition dispose de 62 des 76 voix nécessaires. La commission Constitution de la Chambre se réunit le 6 janvier, et la dissolution via l'article 46 reste l'autre voie.",
    "fiscal": "Les douzièmes provisoires couvrent janvier à mars. La BNB avertit que sans nouvelles mesures le déficit passerait de 4,7 % du PIB en 2026 à 6,4 % en 2029 et la dette à 117 % ; son gouverneur estime que le prochain gouvernement devra trouver 25 milliards d'euros en cinq ans. Le taux à 10 ans était de 4,01 % le 15 décembre.",
    "social": "Aucune grève nationale n'est annoncée cette semaine. Le préavis chez Skeyes court jusqu'au 9 janvier. Les partenaires sociaux se revoient le 6 janvier sur les salaires.",
    "fr": "La France a définitivement adopté ses budgets 2027 le 18 décembre. La journée de mobilisation contre la vie chère du 19 décembre a réuni 73 000 personnes et fait chuter de 40 % le chiffre d'affaires des commerçants sur un an selon CCI France, les cafés et restaurants de centre-ville perdant de 40 à 80 %. L'INSEE prévoit une morosité persistante début 2027.",
-   "gl": "La BCE a relevé ses trois taux directeurs de 0,25 point le 17 décembre, portant le taux de dépôt à 2,75 % dès le 23 décembre. Ses services prévoient une inflation de 3,1 % en 2027 dans la zone euro et une croissance de 1,4 %. De nouvelles frappes contre des navires à Ormuz entretiennent la volatilité du pétrole."
+   "gl": "Le taux de dépôt de la BCE passe aujourd'hui, 23 décembre, à 2,75 %, et ses services prévoient une inflation de 3,1 % en 2027 dans la zone euro. Des pétroliers ont été touchés au large de l'Irak et des EAU les 21 et 22 décembre et l'Iran signale quatre autres incendies près d'Ormuz, tandis que le président américain dit n'avoir aucun plan immédiat de nouvelle action."
   }
  },
  "sources": [
@@ -542,12 +542,12 @@
    "u": "https://www.insee.fr/fr/statistiques/9204385?sommaire=9204521"
   },
   {
-   "t": "TechPulse (Handelsblatt): ECB supervisor Tuominen, bank cyber incidents doubled, keep some cash (21 Dec 2026)",
-   "u": "https://techpulse.be/nieuws/509271/ecb-slaat-alarm-na-cyberaanvallen-bij-banken-en-raadt-aan-cash-in-huis-te-halen/"
+   "t": "Brussels Signal: French-speaking parties rule out Belgian state reform amid deadlock (22 Dec 2026)",
+   "u": "https://brusselssignal.eu/2026/12/french-speaking-parties-rule-out-belgian-state-reform-amid-deadlock/"
   },
   {
-   "t": "Pomegra (Reuters): Brent steady as Hormuz attacks meet Saudi supply (22 Dec 2026)",
-   "u": "https://pomegra.io/news/brent-steady-near-907-as-hormuz-attacks-meet-saudi-supply"
+   "t": "Global Oil Shock (Reuters): Brent settles higher as tanker attacks spread to Iraq and UAE (22 Dec 2026)",
+   "u": "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/"
   }
  ]
 }
