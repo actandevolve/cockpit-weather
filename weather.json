@@ -1,24 +1,24 @@
 {
  "v": 5,
- "asof": "2026-12-24T05:43:00Z",
+ "asof": "2026-12-24T11:41:00Z",
  "region": "BE",
  "headline": {
-  "en": "Storm warning on geopolitics, politics and fiscal security: cyberattacks on bpost and FPS Finance feed phishing, inflation rises to 5.15% and the pivot index is exceeded, and there is still no route to early elections.",
-  "nl": "Stormwaarschuwing voor geopolitiek, politiek en fiscale zekerheid: cyberaanvallen op bpost en de FOD Financiën voeden phishing, de inflatie stijgt naar 5,15% en de spilindex is overschreden, en er is nog altijd geen weg naar vervroegde verkiezingen.",
-  "fr": "Alerte tempête sur la géopolitique, la politique et la sécurité fiscale : les cyberattaques contre bpost et le SPF Finances alimentent le phishing, l'inflation monte à 5,15 % et l'indice-pivot est dépassé, et toujours aucune voie vers des élections anticipées."
+  "en": "Storm warning on geopolitics, politics and fiscal security: a breach at e-invoicing platform Basware adds to the bpost and FPS Finance data thefts, inflation stands at 5.15% and there is still no route to early elections.",
+  "nl": "Stormwaarschuwing voor geopolitiek, politiek en fiscale zekerheid: een inbraak bij e-facturatieplatform Basware komt bovenop de datadiefstal bij bpost en de FOD Financiën, de inflatie staat op 5,15% en er is nog altijd geen weg naar vervroegde verkiezingen.",
+  "fr": "Alerte tempête sur la géopolitique, la politique et la sécurité fiscale : une intrusion chez la plateforme de facturation électronique Basware s'ajoute aux vols de données chez bpost et au SPF Finances, l'inflation est à 5,15 % et toujours aucune voie vers des élections anticipées."
  },
  "climate": {
   "geo": {
    "lv": 3,
    "be": {
-    "en": "After bpost confirmed the theft of ID-card data of 292,000 Sign4Me users (22 December), FPS Finance posted an update on 23 December on the cyberattack in which data of about 600,000 people was taken, and the CCB warns of more attacks and credible scams. Brent fell 3.5% to about €84.90 a barrel on 23 December.",
-    "nl": "Nadat bpost de diefstal van identiteitskaartgegevens van 292.000 Sign4Me-gebruikers bevestigde (22 december), publiceerde de FOD Financiën op 23 december een update over de cyberaanval waarbij gegevens van ongeveer 600.000 mensen buitgemaakt werden, en het CCB waarschuwt voor meer aanvallen en geloofwaardige oplichting. Brent zakte op 23 december 3,5% tot ongeveer 84,90 euro per vat.",
-    "fr": "Après la confirmation par bpost du vol des données de carte d'identité de 292 000 utilisateurs de Sign4Me (22 décembre), le SPF Finances a publié le 23 décembre une mise à jour sur la cyberattaque au cours de laquelle les données d'environ 600 000 personnes ont été dérobées, et le CCB met en garde contre d'autres attaques et des arnaques crédibles. Le Brent a reculé de 3,5 % à environ 84,90 euros le baril le 23 décembre."
+    "en": "After the data thefts at bpost (292,000 ID cards) and FPS Finance (about 600,000 people), Europabank said on 24 December that its e-invoicing partner Basware, hit since 15 December, exposed data of about 20,000 clients, and warned of fake invoices and changed account numbers. Brent stood near €84.50 a barrel on the morning of 24 December.",
+    "nl": "Na de datadiefstal bij bpost (292.000 identiteitskaarten) en de FOD Financiën (ongeveer 600.000 mensen) meldde Europabank op 24 december dat zijn e-facturatiepartner Basware, getroffen sinds 15 december, gegevens van ongeveer 20.000 klanten blootstelde, en waarschuwde het voor valse facturen en gewijzigde rekeningnummers. Brent noteerde op de ochtend van 24 december rond 84,50 euro per vat.",
+    "fr": "Après les vols de données chez bpost (292 000 cartes d'identité) et au SPF Finances (environ 600 000 personnes), Europabank a indiqué le 24 décembre que son partenaire de facturation électronique Basware, touché depuis le 15 décembre, a exposé les données d'environ 20 000 clients, et met en garde contre les fausses factures et les numéros de compte modifiés. Le Brent s'échangeait vers 84,50 euros le baril le matin du 24 décembre."
    },
    "gl": {
-    "en": "Drones hit three more tankers off Basra on 23 December, but the US president said no strikes on Iran are planned for now, so Brent gave back almost all of the previous day's jump; the risk around Hormuz remains.",
-    "nl": "Op 23 december werden nog drie tankers geraakt door drones bij Basra, maar de Amerikaanse president zei dat er voorlopig geen aanvallen op Iran gepland zijn, zodat Brent bijna de hele stijging van de dag ervoor weer prijsgaf; het risico rond Hormuz blijft.",
-    "fr": "Des drones ont touché trois autres pétroliers au large de Bassora le 23 décembre, mais le président américain a déclaré qu'aucune frappe contre l'Iran n'était prévue pour l'instant : le Brent a rendu presque toute la hausse de la veille ; le risque autour d'Ormuz demeure."
+    "en": "Drones hit three more tankers off Basra on 23 December, but the US president said no strikes on Iran are planned for now and US crude stocks rose, so Brent slipped again on 24 December; it is still up about half since January and the risk around Hormuz remains.",
+    "nl": "Op 23 december werden nog drie tankers geraakt door drones bij Basra, maar de Amerikaanse president zei dat er voorlopig geen aanvallen op Iran gepland zijn en de Amerikaanse olievoorraden stegen, zodat Brent op 24 december opnieuw wat zakte; sinds januari is olie nog altijd ongeveer de helft duurder en het risico rond Hormuz blijft.",
+    "fr": "Des drones ont touché trois autres pétroliers au large de Bassora le 23 décembre, mais le président américain a déclaré qu'aucune frappe contre l'Iran n'était prévue pour l'instant et les stocks américains ont augmenté : le Brent a encore glissé le 24 décembre ; il reste environ moitié plus cher qu'en janvier et le risque autour d'Ormuz demeure."
    }
   },
   "social": {
@@ -129,14 +129,14 @@
     "other": 0
    },
    "brief": {
-    "en": "Data stolen at bpost (292,000 ID cards) and FPS Finance (about 600,000 people); Brent near €84.90.",
-    "nl": "Gegevens gestolen bij bpost (292.000 identiteitskaarten) en FOD Financiën (ongeveer 600.000 mensen); Brent rond 84,90 euro.",
-    "fr": "Données volées chez bpost (292 000 cartes d'identité) et au SPF Finances (environ 600 000 personnes) ; Brent vers 84,90 euros."
+    "en": "Basware e-invoicing breach exposes 20,000 Europabank clients, after bpost and FPS Finance thefts; Brent near €84.50.",
+    "nl": "Inbraak bij e-facturatieplatform Basware treft 20.000 klanten van Europabank, na bpost en FOD Financiën; Brent rond 84,50 euro.",
+    "fr": "L'intrusion chez Basware touche 20 000 clients d'Europabank, après bpost et le SPF Finances ; Brent vers 84,50 euros."
    },
    "thr": {
-    "en": "Stolen ID-card, tax and business-contact data could feed very credible phishing posing as the tax office, a parcel service or a supplier asking for new bank details.",
-    "nl": "Gestolen identiteitskaart-, belasting- en zakelijke contactgegevens zouden zeer geloofwaardige phishing kunnen voeden in naam van de belastingdienst, een pakjesdienst of een leverancier die nieuwe bankgegevens vraagt.",
-    "fr": "Les données volées de cartes d'identité, fiscales et de contacts professionnels pourraient alimenter un phishing très crédible au nom du fisc, d'un service de colis ou d'un fournisseur demandant de nouvelles coordonnées bancaires."
+    "en": "Stolen ID-card, tax and invoice data could feed very credible fake invoices and messages posing as the tax office, a parcel service or a supplier asking for new bank details.",
+    "nl": "Gestolen identiteitskaart-, belasting- en factuurgegevens zouden zeer geloofwaardige valse facturen en berichten kunnen voeden in naam van de belastingdienst, een pakjesdienst of een leverancier die nieuwe bankgegevens vraagt.",
+    "fr": "Les données volées de cartes d'identité, fiscales et de factures pourraient alimenter de fausses factures et des messages très crédibles au nom du fisc, d'un service de colis ou d'un fournisseur demandant de nouvelles coordonnées bancaires."
    },
    "opp": {
     "en": "A company with a fixed check for changed bank details and a tested fallback for payments, deliveries and client contact could keep working during an outage and turn reliability into trust.",
@@ -282,9 +282,9 @@
    "s": -1,
    "fn": "fleet",
    "ch": {
-    "en": "Statbel counts 795 bankruptcies in transport and storage in the first eleven months, a record; Brent fell back to about €84.90 a barrel on 23 December after a 3.6% jump, so fuel costs swing from day to day, and the Skeyes notice runs until 9 January.",
-    "nl": "Statbel telt 795 faillissementen in transport en opslag in de eerste elf maanden, een record; Brent zakte op 23 december terug tot ongeveer 84,90 euro per vat na een sprong van 3,6%, zodat de brandstofkosten van dag tot dag schommelen, en de aanzegging bij Skeyes loopt tot 9 januari.",
-    "fr": "Statbel compte 795 faillites dans le transport et l'entreposage sur les onze premiers mois, un record ; le Brent est retombé à environ 84,90 euros le baril le 23 décembre après un bond de 3,6 %, si bien que le coût du carburant varie d'un jour à l'autre, et le préavis chez Skeyes court jusqu'au 9 janvier."
+    "en": "Statbel counts 795 bankruptcies in transport and storage in the first eleven months, a record; Brent slipped to about €84.50 a barrel on 24 December after a five-day rally, so fuel costs swing from day to day, and the Skeyes notice runs until 9 January.",
+    "nl": "Statbel telt 795 faillissementen in transport en opslag in de eerste elf maanden, een record; Brent zakte op 24 december tot ongeveer 84,50 euro per vat na een rally van vijf dagen, zodat de brandstofkosten van dag tot dag schommelen, en de aanzegging bij Skeyes loopt tot 9 januari.",
+    "fr": "Statbel compte 795 faillites dans le transport et l'entreposage sur les onze premiers mois, un record ; le Brent a glissé à environ 84,50 euros le baril le 24 décembre après cinq jours de hausse, si bien que le coût du carburant varie d'un jour à l'autre, et le préavis chez Skeyes court jusqu'au 9 janvier."
    },
    "op": {
     "en": "A clear fuel and index clause in rates, backed by route data, could turn cost increases into a fair, accepted price.",
@@ -372,14 +372,14 @@
    "s": 1,
    "fn": "mkt",
    "ch": {
-    "en": "Agoria counted 20,000 lost jobs in the technology industry in three years, while data theft at bpost and FPS Finance and a claimed leak at Securex push firms to review their security.",
-    "nl": "Agoria telde 20.000 verloren banen in de technologische industrie in drie jaar, terwijl datadiefstal bij bpost en de FOD Financiën en een geclaimd lek bij Securex bedrijven ertoe aanzet hun beveiliging te herbekijken.",
-    "fr": "Agoria a compté 20 000 emplois perdus dans l'industrie technologique en trois ans, tandis que les vols de données chez bpost et au SPF Finances et une fuite revendiquée chez Securex poussent les entreprises à revoir leur sécurité."
+    "en": "Agoria counted 20,000 lost jobs in the technology industry in three years, while breaches at bpost, FPS Finance and e-invoicing platform Basware show how much depends on third-party software.",
+    "nl": "Agoria telde 20.000 verloren banen in de technologische industrie in drie jaar, terwijl inbraken bij bpost, de FOD Financiën en e-facturatieplatform Basware tonen hoeveel afhangt van software van derden.",
+    "fr": "Agoria a compté 20 000 emplois perdus dans l'industrie technologique en trois ans, tandis que les intrusions chez bpost, au SPF Finances et chez la plateforme de facturation électronique Basware montrent à quel point tout dépend de logiciels tiers."
    },
    "op": {
-    "en": "A concrete automation or cybersecurity offer with a quick payback could appeal to companies under cost and risk pressure.",
-    "nl": "Een concreet automatiserings- of cyberbeveiligingsaanbod met snelle terugverdientijd zou bedrijven onder kosten- en risicodruk kunnen aanspreken.",
-    "fr": "Une offre concrète d'automatisation ou de cybersécurité à retour rapide pourrait séduire les entreprises sous pression de coûts et de risques."
+    "en": "A concrete cybersecurity or invoice-verification offer with a quick payback could appeal to companies under cost and risk pressure.",
+    "nl": "Een concreet aanbod rond cyberbeveiliging of factuurcontrole met snelle terugverdientijd zou bedrijven onder kosten- en risicodruk kunnen aanspreken.",
+    "fr": "Une offre concrète de cybersécurité ou de vérification des factures à retour rapide pourrait séduire les entreprises sous pression de coûts et de risques."
    }
   },
   "other": {
@@ -438,24 +438,20 @@
    "u": "https://www.brusselstimes.com/belgium/2460534/francophone-parties-reject-de-wevers-path-to-belgian-elections"
   },
   {
-   "t": "Global Oil Shock (Reuters): Brent closes lower as tankers are hit off Iraq (23 Dec 2026)",
-   "u": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/"
+   "t": "FX Broker Trust: Trump rules out immediate Iran strike, oil falls 3% as tankers hit (24 Dec 2026)",
+   "u": "https://www.fxbrokertrust.com/insights/trump-rules-out-immediate-iran-strike-oil-falls-3-as-tankers-hit"
+  },
+  {
+   "t": "L'Avenir (Belga): security incident at Europabank's billing partner Basware, 20,000 clients concerned (24 Dec 2026)",
+   "u": "https://www.lavenir.net/actu/monde/2026/12/24/cyberattaques-un-incident-de-securite-chez-le-partenaire-de-facturation-deuropabank-20000-clients-concernes-RRWXJ3L5ZZAYXCWPCYYPDORFWA/"
   },
   {
    "t": "La Libre (Belga): bpost cyberattack, minister Matz asks management for explanations (23 Dec 2026)",
    "u": "https://www.lalibre.be/belgique/societe/2026/12/23/cyberattaque-contre-bpost-comment-une-fuite-de-donnees-a-pu-se-produire-la-ministre-matz-demande-des-explications-a-la-direction-MQIFSRTXRNFNXJ4PPVOOEDGTBU/"
   },
   {
-   "t": "UNIZO: SME barometer, confidence takes heaviest blow since energy crisis (19 Dec 2026)",
-   "u": "https://www.unizo.be/berichten/pers/ondernemersvertrouwen-krijgt-door-val-regering-zwaarste-klap-sinds-energiecrisis"
-  },
-  {
    "t": "Brussels Times: Belgian construction industry fears sluggish growth in coming years, Embuild (9 Dec 2026)",
    "u": "https://www.brusselstimes.com/2442636/belgian-construction-industry-fears-sluggish-growth-in-coming-years"
-  },
-  {
-   "t": "Security.NL: new hotel data leak hits tens of thousands of guests, Lighthouse, Safeonweb warning (11 Dec 2026)",
-   "u": "https://www.security.nl/posting/965433/Nieuw+datalek+hotelsector+raakt+gegevens+van+tienduizenden+gasten"
   },
   {
    "t": "Grèves Staking: strike calendar December 2026, De Lijn 28 December, Charleroi airport notice (21 Dec 2026)",
@@ -464,6 +460,10 @@
   {
    "t": "Sud Radio (AFP): Black Christmas for retailers, sales down 40% on 19 December, CCI France (20 Dec 2026)",
    "u": "https://www.sudradio.fr/societe/rideaux-baisses-et-ventes-en-berne-le-noel-noir-des-commercants-face-aux-manifestations"
+  },
+  {
+   "t": "Security.NL: new hotel data leak hits tens of thousands of guests, Lighthouse, Safeonweb warning (11 Dec 2026)",
+   "u": "https://www.security.nl/posting/965433/Nieuw+datalek+hotelsector+raakt+gegevens+van+tienduizenden+gasten"
   }
  ],
  "levels": {
@@ -480,7 +480,7 @@
   "en": {
    "econ": "Statbel put December inflation at 5.15%, driven by energy (+34.97%), while core inflation eased to 2.38%; the smoothed health index passed the pivot index. The NBB sees growth at 0.8% in 2026 and 0.9% in 2027, and the ECB deposit rate has been 2.75% since 23 December.",
    "labour": "Statbel counted 1,045 bankruptcies and 2,786 jobs lost in November, the worst November for job losses since 2012. UNIZO's SME barometer fell from -2.5 to -11.8, with 17% of small firms expecting to cut staff. On 1 January pay on joint committee 200 is indexed by 4.35%, with the part above €4,000 gross indexed at 2%.",
-   "geo": "bpost confirmed on 22 December that ID-card data of 292,000 Sign4Me users and about 100,000 business contacts were stolen, and FPS Finance updated on 23 December its notice on an attack in which data of about 600,000 people was taken. The CCB warns that such data makes scams very credible. Brent fell 3.5% to about €84.90 a barrel on 23 December.",
+   "geo": "Europabank said on 24 December that e-invoicing platform Basware, attacked since 15 December, exposed data of about 20,000 clients invoiced via Peppol, and warned of fake invoices and changed account numbers; this follows the thefts at bpost (292,000 ID cards) and FPS Finance (about 600,000 people). Brent slipped to about €84.50 a barrel on the morning of 24 December.",
    "politics": "The De Wever government is in caretaker mode. MR blocked talks on a constitutional revision declaration on 21 December and PS ruled out support; MR leader Bouchez said on 23 December that early elections are 'a completely different matter'. Without MR the coalition has 62 of the 76 votes needed, and the Chamber's Constitution committee meets on 6 January.",
    "fiscal": "Provisional twelfths cover January to March. Passing the pivot index raises public wages, pensions and benefits by 2% in March. The NBB warns that without new measures the deficit would widen from 4.7% of GDP in 2026 to 6.4% in 2029; the 10-year yield stood at 4.01% on 15 December.",
    "social": "No national strike is announced this week. The Skeyes air-traffic notice runs until 9 January. Social partners meet again on 6 January on wages.",
@@ -490,7 +490,7 @@
   "nl": {
    "econ": "Statbel zette de inflatie in december op 5,15%, gedreven door energie (+34,97%), terwijl de kerninflatie daalde tot 2,38%; de afgevlakte gezondheidsindex overschreed de spilindex. De NBB ziet 0,8% groei in 2026 en 0,9% in 2027, en de ECB-depositorente bedraagt sinds 23 december 2,75%.",
    "labour": "Statbel telde in november 1.045 faillissementen en 2.786 verloren banen, de slechtste novembermaand voor jobverlies sinds 2012. De kmo-barometer van UNIZO zakte van -2,5 naar -11,8, en 17% van de kleine bedrijven verwacht personeel af te bouwen. Op 1 januari worden de lonen van paritair comité 200 met 4,35% geïndexeerd, het deel boven 4.000 euro bruto met 2%.",
-   "geo": "bpost bevestigde op 22 december dat identiteitskaartgegevens van 292.000 Sign4Me-gebruikers en ongeveer 100.000 zakelijke contacten gestolen zijn, en de FOD Financiën werkte op 23 december haar bericht bij over een aanval waarbij gegevens van ongeveer 600.000 mensen buitgemaakt werden. Het CCB waarschuwt dat zulke gegevens oplichting zeer geloofwaardig maken. Brent zakte op 23 december 3,5% tot ongeveer 84,90 euro per vat.",
+   "geo": "Europabank meldde op 24 december dat e-facturatieplatform Basware, sinds 15 december aangevallen, gegevens blootstelde van ongeveer 20.000 klanten die via Peppol gefactureerd werden, en waarschuwde voor valse facturen en gewijzigde rekeningnummers; dat volgt op de diefstal bij bpost (292.000 identiteitskaarten) en de FOD Financiën (ongeveer 600.000 mensen). Brent zakte op de ochtend van 24 december tot ongeveer 84,50 euro per vat.",
    "politics": "De regering-De Wever is in lopende zaken. MR blokkeerde op 21 december de gesprekken over een herzieningsverklaring van de Grondwet en PS sloot steun uit; MR-voorzitter Bouchez zei op 23 december dat vervroegde verkiezingen 'iets heel anders' zijn. Zonder MR heeft de coalitie 62 van de 76 nodige stemmen, en de Kamercommissie Grondwet vergadert op 6 januari.",
    "fiscal": "Voorlopige twaalfden dekken januari tot maart. Door de overschreden spilindex stijgen ambtenarenlonen, pensioenen en uitkeringen in maart met 2%. De NBB waarschuwt dat het tekort zonder nieuwe maatregelen zou oplopen van 4,7% van het bbp in 2026 tot 6,4% in 2029; de 10-jarige rente stond op 15 december op 4,01%.",
    "social": "Er is deze week geen nationale staking aangekondigd. De aanzegging bij Skeyes loopt tot 9 januari. De sociale partners overleggen opnieuw op 6 januari over de lonen.",
@@ -500,7 +500,7 @@
   "fr": {
    "econ": "Statbel a chiffré l'inflation de décembre à 5,15 %, tirée par l'énergie (+34,97 %), tandis que l'inflation sous-jacente a reculé à 2,38 % ; l'indice santé lissé a dépassé l'indice-pivot. La BNB prévoit 0,8 % de croissance en 2026 et 0,9 % en 2027, et le taux de dépôt de la BCE est de 2,75 % depuis le 23 décembre.",
    "labour": "Statbel a compté 1 045 faillites et 2 786 emplois perdus en novembre, le pire mois de novembre pour les pertes d'emplois depuis 2012. Le baromètre PME de l'UNIZO est tombé de -2,5 à -11,8, et 17 % des petites entreprises prévoient de réduire leur personnel. Au 1er janvier, les salaires de la commission paritaire 200 sont indexés de 4,35 %, la part au-delà de 4 000 euros bruts de 2 %.",
-   "geo": "bpost a confirmé le 22 décembre le vol des données de carte d'identité de 292 000 utilisateurs de Sign4Me et d'environ 100 000 contacts professionnels, et le SPF Finances a mis à jour le 23 décembre son avis sur une attaque au cours de laquelle les données d'environ 600 000 personnes ont été dérobées. Le CCB avertit que de telles données rendent les arnaques très crédibles. Le Brent a reculé de 3,5 % à environ 84,90 euros le baril le 23 décembre.",
+   "geo": "Europabank a indiqué le 24 décembre que la plateforme de facturation électronique Basware, attaquée depuis le 15 décembre, a exposé les données d'environ 20 000 clients facturés via Peppol, et met en garde contre les fausses factures et les numéros de compte modifiés ; cela suit les vols chez bpost (292 000 cartes d'identité) et au SPF Finances (environ 600 000 personnes). Le Brent a glissé vers 84,50 euros le baril le matin du 24 décembre.",
    "politics": "Le gouvernement De Wever est en affaires courantes. Le MR a bloqué le 21 décembre les discussions sur une déclaration de révision de la Constitution et le PS a exclu son soutien ; le président du MR, Georges-Louis Bouchez, a déclaré le 23 décembre que des élections anticipées sont « tout autre chose ». Sans le MR, la coalition dispose de 62 des 76 voix nécessaires, et la commission Constitution de la Chambre se réunit le 6 janvier.",
    "fiscal": "Les douzièmes provisoires couvrent janvier à mars. Le dépassement de l'indice-pivot augmente de 2 % en mars les salaires publics, les pensions et les allocations. La BNB avertit que, sans nouvelles mesures, le déficit passerait de 4,7 % du PIB en 2026 à 6,4 % en 2029 ; le taux à 10 ans était de 4,01 % le 15 décembre.",
    "social": "Aucune grève nationale n'est annoncée cette semaine. Le préavis chez Skeyes court jusqu'au 9 janvier. Les partenaires sociaux se revoient le 6 janvier sur les salaires.",
