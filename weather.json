@@ -1,6 +1,6 @@
 {
  "v": 5,
- "asof": "2026-12-25T11:36:00Z",
+ "asof": "2026-12-26T05:40:00Z",
  "region": "BE",
  "headline": {
   "en": "Storm warning on geopolitics, politics and fiscal security: stolen bpost, FPS Finance and Basware data feed invoice fraud, the King calls the government's fall an avoidable collective failure, and inflation stands at 5.15%.",
@@ -400,20 +400,6 @@
  },
  "local": [
   {
-   "rg": "vl",
-   "lv": 1,
-   "sec": [
-    "transport",
-    "retail",
-    "hospitality"
-   ],
-   "x": {
-    "en": "De Lijn drivers strike on Monday 28 December, also on lines from Brussels-North; staff and customers in Flanders could need more travel time.",
-    "nl": "Chauffeurs van De Lijn staken op maandag 28 december, ook op lijnen vanuit Brussel-Noord; personeel en klanten in Vlaanderen zouden meer reistijd nodig kunnen hebben.",
-    "fr": "Les chauffeurs de De Lijn font grève le lundi 28 décembre, y compris sur les lignes au départ de Bruxelles-Nord ; personnel et clients en Flandre pourraient avoir besoin de plus de temps de trajet."
-   }
-  },
-  {
    "rg": "wal",
    "lv": 1,
    "sec": [
@@ -422,9 +408,9 @@
     "prof"
    ],
    "x": {
-    "en": "Police at Charleroi airport have a strike notice over the holidays; actions could slow border checks, so travellers could plan extra time.",
-    "nl": "De politie op de luchthaven van Charleroi heeft een stakingsaanzegging tijdens de feestdagen; acties zouden grenscontroles kunnen vertragen, dus reizigers zouden extra tijd kunnen voorzien.",
-    "fr": "La police de l'aéroport de Charleroi a déposé un préavis de grève pour les fêtes ; des actions pourraient ralentir les contrôles, et les voyageurs pourraient prévoir plus de temps."
+    "en": "Police at Charleroi airport have a strike notice until 3 January; actions could slow border checks, so travellers could plan extra time.",
+    "nl": "De politie op de luchthaven van Charleroi heeft een stakingsaanzegging tot 3 januari; acties zouden grenscontroles kunnen vertragen, dus reizigers zouden extra tijd kunnen voorzien.",
+    "fr": "La police de l'aéroport de Charleroi a déposé un préavis de grève jusqu'au 3 janvier ; des actions pourraient ralentir les contrôles, et les voyageurs pourraient prévoir plus de temps."
    }
   }
  ],
@@ -454,16 +440,16 @@
    "u": "https://www.brusselstimes.com/2442636/belgian-construction-industry-fears-sluggish-growth-in-coming-years"
   },
   {
-   "t": "Grèves Staking: strike calendar December 2026, De Lijn 28 December, Charleroi airport notice (21 Dec 2026)",
-   "u": "https://grevestaking.be/fr/calendrier/2026/12/"
-  },
-  {
    "t": "Sud Radio (AFP): Black Christmas for retailers, sales down 40% on 19 December, CCI France (20 Dec 2026)",
    "u": "https://www.sudradio.fr/societe/rideaux-baisses-et-ventes-en-berne-le-noel-noir-des-commercants-face-aux-manifestations"
   },
   {
    "t": "Security.NL: new hotel data leak hits tens of thousands of guests, Lighthouse, Safeonweb warning (11 Dec 2026)",
    "u": "https://www.security.nl/posting/965433/Nieuw+datalek+hotelsector+raakt+gegevens+van+tienduizenden+gasten"
+  },
+  {
+   "t": "Belinfos: Charleroi airport police strike notice, 17 December to 3 January (Dec 2026)",
+   "u": "https://belinfos.be/aeroport-charleroi-preavis-greve-police-17-decembre-2026/"
   }
  ],
  "levels": {
@@ -485,7 +471,7 @@
    "fiscal": "Provisional twelfths cover January to March. Passing the pivot index raises public wages, pensions and benefits by 2% in March. The NBB warns that without new measures the deficit would widen from 4.7% of GDP in 2026 to 6.4% in 2029.",
    "social": "No national strike is announced this week. The Skeyes air-traffic notice runs until 9 January. Social partners meet again on 6 January on wages.",
    "fr": "France definitively adopted its 2027 budgets on 18 December. A cost-of-living protest day on 19 December drew 73,000 people and cut retailers' sales by 40% versus a year earlier, according to CCI France, with cafés and restaurants in city centres losing 40 to 80%. INSEE expects persistent gloom in early 2027.",
-   "gl": "The ECB deposit rate has been 2.75% since 23 December and its staff see euro area inflation at 3.1% in 2027. Two tankers were hit off Oman on 24 December, but Gulf exports have nearly recovered and Brent closed almost unchanged at about €84.90; oil markets are closed on 25 December."
+   "gl": "The ECB deposit rate has been 2.75% since 23 December and its staff see euro area inflation at 3.1% in 2027. Two tankers were hit off Oman on 24 December, but Gulf exports have nearly recovered and Brent closed almost unchanged at about €84.90; oil markets were closed on 25 December."
   },
   "nl": {
    "econ": "Statbel zette de inflatie in december op 5,15%, gedreven door energie (+34,97%), terwijl de kerninflatie daalde tot 2,38%; de afgevlakte gezondheidsindex overschreed de spilindex. De NBB ziet 0,8% groei in 2026 en 0,9% in 2027, en de ECB-depositorente bedraagt sinds 23 december 2,75%.",
@@ -495,7 +481,7 @@
    "fiscal": "Voorlopige twaalfden dekken januari tot maart. Door de overschreden spilindex stijgen ambtenarenlonen, pensioenen en uitkeringen in maart met 2%. De NBB waarschuwt dat het tekort zonder nieuwe maatregelen zou oplopen van 4,7% van het bbp in 2026 tot 6,4% in 2029.",
    "social": "Er is deze week geen nationale staking aangekondigd. De aanzegging bij Skeyes loopt tot 9 januari. De sociale partners overleggen opnieuw op 6 januari over de lonen.",
    "fr": "Frankrijk keurde op 18 december definitief zijn begrotingen 2027 goed. Een actiedag tegen de dure levensduur op 19 december bracht 73.000 mensen op straat en deed de omzet van handelaars volgens CCI France met 40% dalen tegenover een jaar eerder, met 40 tot 80% verlies voor cafés en restaurants in stadscentra. INSEE verwacht aanhoudende somberheid begin 2027.",
-   "gl": "De ECB-depositorente bedraagt sinds 23 december 2,75% en haar economen zien de inflatie in de eurozone op 3,1% in 2027. Op 24 december werden twee tankers geraakt bij Oman, maar de export uit de Golf is bijna hersteld en Brent sloot nagenoeg onveranderd op ongeveer 84,90 euro; de oliemarkten zijn op 25 december dicht."
+   "gl": "De ECB-depositorente bedraagt sinds 23 december 2,75% en haar economen zien de inflatie in de eurozone op 3,1% in 2027. Op 24 december werden twee tankers geraakt bij Oman, maar de export uit de Golf is bijna hersteld en Brent sloot nagenoeg onveranderd op ongeveer 84,90 euro; de oliemarkten waren op 25 december dicht."
   },
   "fr": {
    "econ": "Statbel a chiffré l'inflation de décembre à 5,15 %, tirée par l'énergie (+34,97 %), tandis que l'inflation sous-jacente a reculé à 2,38 % ; l'indice santé lissé a dépassé l'indice-pivot. La BNB prévoit 0,8 % de croissance en 2026 et 0,9 % en 2027, et le taux de dépôt de la BCE est de 2,75 % depuis le 23 décembre.",
@@ -505,7 +491,7 @@
    "fiscal": "Les douzièmes provisoires couvrent janvier à mars. Le dépassement de l'indice-pivot augmente de 2 % en mars les salaires publics, les pensions et les allocations. La BNB avertit que, sans nouvelles mesures, le déficit passerait de 4,7 % du PIB en 2026 à 6,4 % en 2029.",
    "social": "Aucune grève nationale n'est annoncée cette semaine. Le préavis chez Skeyes court jusqu'au 9 janvier. Les partenaires sociaux se revoient le 6 janvier sur les salaires.",
    "fr": "La France a définitivement adopté ses budgets 2027 le 18 décembre. La journée de mobilisation contre la vie chère du 19 décembre a réuni 73 000 personnes et fait chuter de 40 % le chiffre d'affaires des commerçants sur un an selon CCI France, les cafés et restaurants de centre-ville perdant de 40 à 80 %. L'INSEE prévoit une morosité persistante début 2027.",
-   "gl": "Le taux de dépôt de la BCE est de 2,75 % depuis le 23 décembre et ses services prévoient une inflation de 3,1 % en 2027 dans la zone euro. Deux pétroliers ont été touchés au large d'Oman le 24 décembre, mais les exportations du Golfe ont presque retrouvé leur niveau et le Brent a clôturé quasi inchangé vers 84,90 euros ; les marchés pétroliers sont fermés le 25 décembre."
+   "gl": "Le taux de dépôt de la BCE est de 2,75 % depuis le 23 décembre et ses services prévoient une inflation de 3,1 % en 2027 dans la zone euro. Deux pétroliers ont été touchés au large d'Oman le 24 décembre, mais les exportations du Golfe ont presque retrouvé leur niveau et le Brent a clôturé quasi inchangé vers 84,90 euros ; les marchés pétroliers étaient fermés le 25 décembre."
   }
  },
  "sources": [
