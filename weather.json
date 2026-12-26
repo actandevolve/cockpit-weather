@@ -1,11 +1,11 @@
 {
  "v": 5,
- "asof": "2026-12-26T05:40:00Z",
+ "asof": "2026-12-26T11:41:00Z",
  "region": "BE",
  "headline": {
-  "en": "Storm warning on geopolitics, politics and fiscal security: stolen bpost, FPS Finance and Basware data feed invoice fraud, the King calls the government's fall an avoidable collective failure, and inflation stands at 5.15%.",
-  "nl": "Stormwaarschuwing voor geopolitiek, politiek en fiscale zekerheid: gestolen gegevens van bpost, de FOD Financiën en Basware voeden factuurfraude, de Koning noemt de val van de regering een vermijdbaar collectief falen, en de inflatie staat op 5,15%.",
-  "fr": "Alerte tempête sur la géopolitique, la politique et la sécurité fiscale : les données volées chez bpost, au SPF Finances et chez Basware alimentent la fraude aux factures, le Roi qualifie la chute du gouvernement d'échec collectif évitable, et l'inflation est à 5,15 %."
+  "en": "Storm warning on geopolitics, politics and fiscal security: Iran claims new mine strikes on tankers in Hormuz, stolen bpost, FPS Finance and Basware data feed invoice fraud, and the government stays in caretaker mode with inflation at 5.15%.",
+  "nl": "Stormwaarschuwing voor geopolitiek, politiek en fiscale zekerheid: Iran claimt nieuwe mijntreffers op tankers in Hormuz, gestolen gegevens van bpost, de FOD Financiën en Basware voeden factuurfraude, en de regering blijft in lopende zaken met een inflatie van 5,15%.",
+  "fr": "Alerte tempête sur la géopolitique, la politique et la sécurité fiscale : l'Iran revendique de nouveaux pétroliers touchés par des mines à Ormuz, les données volées chez bpost, au SPF Finances et chez Basware alimentent la fraude aux factures, et le gouvernement reste en affaires courantes avec une inflation de 5,15 %."
  },
  "climate": {
   "geo": {
@@ -16,9 +16,9 @@
     "fr": "Après les vols de données chez bpost (292 000 cartes d'identité) et au SPF Finances (environ 600 000 personnes), Europabank a indiqué le 24 décembre que son partenaire de facturation électronique Basware a exposé les données d'environ 20 000 clients, et met en garde contre les fausses factures et les numéros de compte modifiés. Le Brent a clôturé vers 84,90 euros le baril le 24 décembre."
    },
    "gl": {
-    "en": "Two tankers were hit off Oman on 24 December and Kuwait engaged hostile drones, but Gulf exports have nearly recovered and the US president ruled out immediate action against Iran, so Brent barely moved; it is still up almost half since January.",
-    "nl": "Op 24 december werden twee tankers geraakt voor de kust van Oman en onderschepte Koeweit vijandige drones, maar de export uit de Golf is bijna hersteld en de Amerikaanse president sloot onmiddellijke actie tegen Iran uit, zodat Brent nauwelijks bewoog; sinds januari is olie nog altijd bijna de helft duurder.",
-    "fr": "Deux pétroliers ont été touchés au large d'Oman le 24 décembre et le Koweït a intercepté des drones hostiles, mais les exportations du Golfe ont presque retrouvé leur niveau et le président américain a exclu une action immédiate contre l'Iran : le Brent a à peine bougé ; il reste près de moitié plus cher qu'en janvier."
+    "en": "Iran says 11 to 14 vessels hit mines in the Strait of Hormuz on 23-24 December (unverified, denied by Washington), a tanker was struck off Saudi Arabia on 25 December and Hormuz crossings fell 41% in a week (Kpler); Brent closed at about €84.90 a barrel on 24 December, before the Christmas market break.",
+    "nl": "Iran zegt dat 11 tot 14 schepen op 23 en 24 december op mijnen liepen in de Straat van Hormuz (onbevestigd, door Washington ontkend), op 25 december werd een tanker geraakt voor de kust van Saoedi-Arabië en de doorvaarten door Hormuz daalden in een week met 41% (Kpler); Brent sloot op 24 december op ongeveer 84,90 euro per vat, vóór de kerstsluiting van de markten.",
+    "fr": "L'Iran affirme que 11 à 14 navires ont heurté des mines dans le détroit d'Ormuz les 23 et 24 décembre (non vérifié, démenti par Washington), un pétrolier a été touché au large de l'Arabie saoudite le 25 décembre et les passages par Ormuz ont chuté de 41 % en une semaine (Kpler) ; le Brent a clôturé vers 84,90 euros le baril le 24 décembre, avant la pause de Noël des marchés."
    }
   },
   "social": {
@@ -129,14 +129,14 @@
     "other": 0
    },
    "brief": {
-    "en": "Basware e-invoicing breach exposes 20,000 Europabank clients, after bpost and FPS Finance thefts; Brent near €84.90.",
-    "nl": "Inbraak bij e-facturatieplatform Basware treft 20.000 klanten van Europabank, na bpost en FOD Financiën; Brent rond 84,90 euro.",
-    "fr": "L'intrusion chez Basware touche 20 000 clients d'Europabank, après bpost et le SPF Finances ; Brent vers 84,90 euros."
+    "en": "Iran claims mine strikes on tankers in Hormuz; stolen bpost, FPS Finance and Basware data feed fraud.",
+    "nl": "Iran claimt mijntreffers op tankers in Hormuz; gestolen data van bpost, FOD Financiën en Basware voeden fraude.",
+    "fr": "L'Iran revendique des pétroliers minés à Ormuz ; les données volées chez bpost, au SPF Finances et chez Basware nourrissent la fraude."
    },
    "thr": {
-    "en": "Stolen ID-card, tax and invoice data could feed very credible fake invoices and messages posing as the tax office, a parcel service or a supplier asking for new bank details.",
-    "nl": "Gestolen identiteitskaart-, belasting- en factuurgegevens zouden zeer geloofwaardige valse facturen en berichten kunnen voeden in naam van de belastingdienst, een pakjesdienst of een leverancier die nieuwe bankgegevens vraagt.",
-    "fr": "Les données volées de cartes d'identité, fiscales et de factures pourraient alimenter de fausses factures et des messages très crédibles au nom du fisc, d'un service de colis ou d'un fournisseur demandant de nouvelles coordonnées bancaires."
+    "en": "Oil and gas prices could jump when markets reopen on 28 December, while stolen ID-card, tax and invoice data feed credible fake invoices and requests for new bank details.",
+    "nl": "Olie- en gasprijzen zouden kunnen opveren wanneer de markten op 28 december heropenen, terwijl gestolen identiteits-, belasting- en factuurgegevens geloofwaardige valse facturen en vragen om nieuwe rekeningnummers voeden.",
+    "fr": "Les prix du pétrole et du gaz pourraient bondir à la réouverture des marchés le 28 décembre, tandis que les données volées d'identité, fiscales et de facturation alimentent de fausses factures crédibles et des demandes de changement de compte bancaire."
    },
    "opp": {
     "en": "A company with a fixed check for changed bank details and a tested fallback for payments, deliveries and client contact could keep working during an outage and turn reliability into trust.",
@@ -412,16 +412,34 @@
     "nl": "De politie op de luchthaven van Charleroi heeft een stakingsaanzegging tot 3 januari; acties zouden grenscontroles kunnen vertragen, dus reizigers zouden extra tijd kunnen voorzien.",
     "fr": "La police de l'aéroport de Charleroi a déposé un préavis de grève jusqu'au 3 janvier ; des actions pourraient ralentir les contrôles, et les voyageurs pourraient prévoir plus de temps."
    }
+  },
+  {
+   "rg": "bru",
+   "lv": 1,
+   "sec": [
+    "hospitality",
+    "retail",
+    "transport"
+   ],
+   "x": {
+    "en": "Soldiers will patrol with police around Brussels stations and metro stops on New Year's Eve, 31 December; businesses nearby could expect extra checks and plan closing times.",
+    "nl": "Op oudejaarsavond, 31 december, patrouilleren soldaten met de politie rond stations en metrohaltes in Brussel; zaken in de buurt zouden extra controles kunnen verwachten en sluitingsuren kunnen plannen.",
+    "fr": "Le soir du Nouvel An, 31 décembre, des militaires patrouilleront avec la police autour des gares et stations de métro à Bruxelles ; les commerces proches pourraient s'attendre à des contrôles et prévoir leurs heures de fermeture."
+   }
   }
  ],
  "sector_sources": [
   {
-   "t": "La Libre (Belga): inflation 5.15% in December, pivot index exceeded, indexation (23 Dec 2026)",
-   "u": "https://www.lalibre.be/economie/conjoncture/2026/12/23/linflation-seleve-a-515-en-decembre-lindice-pivot-est-desormais-depasse-ZEWHFKP5MBETDM3YJO5GCKD7XY/"
+   "t": "Gulf News: Middle East war live, Trump claims control of Hormuz, tanker hit off Al Jubail (25 Dec 2026)",
+   "u": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
   },
   {
-   "t": "Business AM: De Wever tries to save federal government during Christmas break (24 Dec 2026)",
-   "u": "https://businessam.be/de-wever-probeert-tijdens-kerstvakantie-federale-regering-te-redden-en-geeft-vooruit-mogelijk-nog-een-kans/"
+   "t": "The National: Iran steps up attacks on shipping, Hormuz crossings down 41.4% (24 Dec 2026)",
+   "u": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+  },
+  {
+   "t": "La Libre (Belga): inflation 5.15% in December, pivot index exceeded, indexation (23 Dec 2026)",
+   "u": "https://www.lalibre.be/economie/conjoncture/2026/12/23/linflation-seleve-a-515-en-decembre-lindice-pivot-est-desormais-depasse-ZEWHFKP5MBETDM3YJO5GCKD7XY/"
   },
   {
    "t": "The Company Chronicle (Reuters): oil barely moves as tankers are hit off Oman, Christmas Eve settle (24 Dec 2026)",
@@ -440,16 +458,12 @@
    "u": "https://www.brusselstimes.com/2442636/belgian-construction-industry-fears-sluggish-growth-in-coming-years"
   },
   {
-   "t": "Sud Radio (AFP): Black Christmas for retailers, sales down 40% on 19 December, CCI France (20 Dec 2026)",
-   "u": "https://www.sudradio.fr/societe/rideaux-baisses-et-ventes-en-berne-le-noel-noir-des-commercants-face-aux-manifestations"
-  },
-  {
-   "t": "Security.NL: new hotel data leak hits tens of thousands of guests, Lighthouse, Safeonweb warning (11 Dec 2026)",
-   "u": "https://www.security.nl/posting/965433/Nieuw+datalek+hotelsector+raakt+gegevens+van+tienduizenden+gasten"
-  },
-  {
    "t": "Belinfos: Charleroi airport police strike notice, 17 December to 3 January (Dec 2026)",
    "u": "https://belinfos.be/aeroport-charleroi-preavis-greve-police-17-decembre-2026/"
+  },
+  {
+   "t": "Brussels Morning: soldiers join police for New Year security in Brussels (24 Dec 2026)",
+   "u": "https://brusselsmorning.com/belgium-army-joins-684-callout-new-year-security-in-brussels-2026/107979/"
   }
  ],
  "levels": {
@@ -466,32 +480,32 @@
   "en": {
    "econ": "Statbel put December inflation at 5.15%, driven by energy (+34.97%), while core inflation eased to 2.38%; the smoothed health index passed the pivot index. The NBB sees growth at 0.8% in 2026 and 0.9% in 2027, and the ECB deposit rate has been 2.75% since 23 December.",
    "labour": "Statbel counted 1,045 bankruptcies and 2,786 jobs lost in November, the worst November for job losses since 2012. UNIZO's SME barometer fell from -2.5 to -11.8, with 17% of small firms expecting to cut staff. On 1 January pay on joint committee 200 is indexed by 4.35%, with the part above €4,000 gross indexed at 2%.",
-   "geo": "Europabank said on 24 December that e-invoicing platform Basware, attacked since 15 December, exposed data of about 20,000 clients invoiced via Peppol, and warned of fake invoices and changed account numbers; this follows the thefts at bpost (292,000 ID cards) and FPS Finance (about 600,000 people). Brent closed at about €84.90 a barrel on 24 December.",
+   "geo": "Iran said 11 to 14 vessels hit mines in the Strait of Hormuz on 23-24 December, a claim Washington rejects; a tanker was struck off Al Jubail on 25 December and Hormuz crossings fell 41% in a week (Kpler). At home, Europabank said on 24 December that e-invoicing platform Basware exposed data of about 20,000 clients, after the thefts at bpost (292,000 ID cards) and FPS Finance (about 600,000 people).",
    "politics": "The De Wever government is in caretaker mode. In his Christmas speech of 24 December the King said the 'collective failure' could have been avoided and that the country cannot afford a prolonged crisis; he mentioned elections only conditionally. MR still prefers a restart, Vooruit wants elections, and the Chamber's Constitution committee meets on 6 January.",
    "fiscal": "Provisional twelfths cover January to March. Passing the pivot index raises public wages, pensions and benefits by 2% in March. The NBB warns that without new measures the deficit would widen from 4.7% of GDP in 2026 to 6.4% in 2029.",
    "social": "No national strike is announced this week. The Skeyes air-traffic notice runs until 9 January. Social partners meet again on 6 January on wages.",
    "fr": "France definitively adopted its 2027 budgets on 18 December. A cost-of-living protest day on 19 December drew 73,000 people and cut retailers' sales by 40% versus a year earlier, according to CCI France, with cafés and restaurants in city centres losing 40 to 80%. INSEE expects persistent gloom in early 2027.",
-   "gl": "The ECB deposit rate has been 2.75% since 23 December and its staff see euro area inflation at 3.1% in 2027. Two tankers were hit off Oman on 24 December, but Gulf exports have nearly recovered and Brent closed almost unchanged at about €84.90; oil markets were closed on 25 December."
+   "gl": "The ECB deposit rate has been 2.75% since 23 December and its staff see euro area inflation at 3.1% in 2027. New attacks on Gulf shipping on 23-25 December came during the Christmas market break, so their effect on Brent, last at about €84.90 a barrel, will show when trading resumes."
   },
   "nl": {
    "econ": "Statbel zette de inflatie in december op 5,15%, gedreven door energie (+34,97%), terwijl de kerninflatie daalde tot 2,38%; de afgevlakte gezondheidsindex overschreed de spilindex. De NBB ziet 0,8% groei in 2026 en 0,9% in 2027, en de ECB-depositorente bedraagt sinds 23 december 2,75%.",
    "labour": "Statbel telde in november 1.045 faillissementen en 2.786 verloren banen, de slechtste novembermaand voor jobverlies sinds 2012. De kmo-barometer van UNIZO zakte van -2,5 naar -11,8, en 17% van de kleine bedrijven verwacht personeel af te bouwen. Op 1 januari worden de lonen van paritair comité 200 met 4,35% geïndexeerd, het deel boven 4.000 euro bruto met 2%.",
-   "geo": "Europabank meldde op 24 december dat e-facturatieplatform Basware, sinds 15 december aangevallen, gegevens blootstelde van ongeveer 20.000 klanten die via Peppol gefactureerd werden, en waarschuwde voor valse facturen en gewijzigde rekeningnummers; dat volgt op de diefstal bij bpost (292.000 identiteitskaarten) en de FOD Financiën (ongeveer 600.000 mensen). Brent sloot op 24 december op ongeveer 84,90 euro per vat.",
+   "geo": "Iran zei dat 11 tot 14 schepen op 23 en 24 december op mijnen liepen in de Straat van Hormuz, wat Washington tegenspreekt; op 25 december werd een tanker geraakt bij Al Jubail en de doorvaarten door Hormuz daalden in een week met 41% (Kpler). In eigen land meldde Europabank op 24 december dat e-facturatieplatform Basware gegevens van ongeveer 20.000 klanten blootstelde, na de diefstallen bij bpost (292.000 identiteitskaarten) en de FOD Financiën (ongeveer 600.000 mensen).",
    "politics": "De regering-De Wever is in lopende zaken. In zijn kersttoespraak van 24 december zei de Koning dat het 'collectief falen' vermeden had kunnen worden en dat het land zich geen langdurige crisis kan veroorloven; verkiezingen noemde hij enkel voorwaardelijk. MR verkiest nog altijd een doorstart, Vooruit wil verkiezingen, en de Kamercommissie Grondwet vergadert op 6 januari.",
    "fiscal": "Voorlopige twaalfden dekken januari tot maart. Door de overschreden spilindex stijgen ambtenarenlonen, pensioenen en uitkeringen in maart met 2%. De NBB waarschuwt dat het tekort zonder nieuwe maatregelen zou oplopen van 4,7% van het bbp in 2026 tot 6,4% in 2029.",
    "social": "Er is deze week geen nationale staking aangekondigd. De aanzegging bij Skeyes loopt tot 9 januari. De sociale partners overleggen opnieuw op 6 januari over de lonen.",
    "fr": "Frankrijk keurde op 18 december definitief zijn begrotingen 2027 goed. Een actiedag tegen de dure levensduur op 19 december bracht 73.000 mensen op straat en deed de omzet van handelaars volgens CCI France met 40% dalen tegenover een jaar eerder, met 40 tot 80% verlies voor cafés en restaurants in stadscentra. INSEE verwacht aanhoudende somberheid begin 2027.",
-   "gl": "De ECB-depositorente bedraagt sinds 23 december 2,75% en haar economen zien de inflatie in de eurozone op 3,1% in 2027. Op 24 december werden twee tankers geraakt bij Oman, maar de export uit de Golf is bijna hersteld en Brent sloot nagenoeg onveranderd op ongeveer 84,90 euro; de oliemarkten waren op 25 december dicht."
+   "gl": "De depositorente van de ECB bedraagt sinds 23 december 2,75% en haar economen zien de inflatie in de eurozone op 3,1% in 2027. Nieuwe aanvallen op de scheepvaart in de Golf van 23 tot 25 december vielen in de kerstsluiting van de markten, dus het effect op Brent, laatst op ongeveer 84,90 euro per vat, wordt pas zichtbaar wanneer de handel herneemt."
   },
   "fr": {
    "econ": "Statbel a chiffré l'inflation de décembre à 5,15 %, tirée par l'énergie (+34,97 %), tandis que l'inflation sous-jacente a reculé à 2,38 % ; l'indice santé lissé a dépassé l'indice-pivot. La BNB prévoit 0,8 % de croissance en 2026 et 0,9 % en 2027, et le taux de dépôt de la BCE est de 2,75 % depuis le 23 décembre.",
    "labour": "Statbel a compté 1 045 faillites et 2 786 emplois perdus en novembre, le pire mois de novembre pour les pertes d'emplois depuis 2012. Le baromètre PME de l'UNIZO est tombé de -2,5 à -11,8, et 17 % des petites entreprises prévoient de réduire leur personnel. Au 1er janvier, les salaires de la commission paritaire 200 sont indexés de 4,35 %, la part au-delà de 4 000 euros bruts de 2 %.",
-   "geo": "Europabank a indiqué le 24 décembre que la plateforme de facturation électronique Basware, attaquée depuis le 15 décembre, a exposé les données d'environ 20 000 clients facturés via Peppol, et met en garde contre les fausses factures et les numéros de compte modifiés ; cela suit les vols chez bpost (292 000 cartes d'identité) et au SPF Finances (environ 600 000 personnes). Le Brent a clôturé vers 84,90 euros le baril le 24 décembre.",
+   "geo": "L'Iran a affirmé que 11 à 14 navires ont heurté des mines dans le détroit d'Ormuz les 23 et 24 décembre, ce que Washington conteste ; un pétrolier a été touché près d'Al Jubail le 25 décembre et les passages par Ormuz ont chuté de 41 % en une semaine (Kpler). En Belgique, Europabank a indiqué le 24 décembre que la plateforme de facturation Basware a exposé les données d'environ 20 000 clients, après les vols chez bpost (292 000 cartes d'identité) et au SPF Finances (environ 600 000 personnes).",
    "politics": "Le gouvernement De Wever est en affaires courantes. Dans son discours de Noël du 24 décembre, le Roi a estimé que cet « échec collectif » aurait pu être évité et que le pays ne peut se permettre une crise prolongée ; il n'a évoqué les élections qu'au conditionnel. Le MR privilégie toujours la relance, Vooruit veut des élections, et la commission Constitution de la Chambre se réunit le 6 janvier.",
    "fiscal": "Les douzièmes provisoires couvrent janvier à mars. Le dépassement de l'indice-pivot augmente de 2 % en mars les salaires publics, les pensions et les allocations. La BNB avertit que, sans nouvelles mesures, le déficit passerait de 4,7 % du PIB en 2026 à 6,4 % en 2029.",
    "social": "Aucune grève nationale n'est annoncée cette semaine. Le préavis chez Skeyes court jusqu'au 9 janvier. Les partenaires sociaux se revoient le 6 janvier sur les salaires.",
    "fr": "La France a définitivement adopté ses budgets 2027 le 18 décembre. La journée de mobilisation contre la vie chère du 19 décembre a réuni 73 000 personnes et fait chuter de 40 % le chiffre d'affaires des commerçants sur un an selon CCI France, les cafés et restaurants de centre-ville perdant de 40 à 80 %. L'INSEE prévoit une morosité persistante début 2027.",
-   "gl": "Le taux de dépôt de la BCE est de 2,75 % depuis le 23 décembre et ses services prévoient une inflation de 3,1 % en 2027 dans la zone euro. Deux pétroliers ont été touchés au large d'Oman le 24 décembre, mais les exportations du Golfe ont presque retrouvé leur niveau et le Brent a clôturé quasi inchangé vers 84,90 euros ; les marchés pétroliers étaient fermés le 25 décembre."
+   "gl": "Le taux de dépôt de la BCE est de 2,75 % depuis le 23 décembre et ses services prévoient une inflation de 3,1 % en 2027 dans la zone euro. Les nouvelles attaques contre la navigation dans le Golfe du 23 au 25 décembre sont tombées pendant la pause de Noël des marchés : leur effet sur le Brent, dernier cours vers 84,90 euros le baril, apparaîtra à la reprise des échanges."
   }
  },
  "sources": [
@@ -532,8 +546,8 @@
    "u": "https://www.insee.fr/fr/statistiques/9204385?sommaire=9204521"
   },
   {
-   "t": "RTBF: King's Christmas speech, 'this collective failure could have been avoided' (24 Dec 2026)",
-   "u": "https://www.rtbf.be/article/echec-collectif-aurait-pu-etre-evite-dans-son-discours-de-noel-le-roi-ne-menage-pas-les-partis-au-pouvoir-au-federal-11834503"
+   "t": "Euronews: Iran says four oil tankers hit sea mines and caught fire in Strait of Hormuz (24 Dec 2026)",
+   "u": "https://www.euronews.com/2026/12/24/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz"
   }
  ]
 }
