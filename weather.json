@@ -1,32 +1,32 @@
 {
  "v": 5,
- "asof": "2026-12-27T05:36:00Z",
+ "asof": "2026-12-27T11:35:00Z",
  "region": "BE",
  "headline": {
-  "en": "Storm warning on geopolitics, politics and fiscal security: Iran claims four more tankers hit mines on 25 December, a data leak at the MR adds to bpost, FPS Finance and Basware, and the government stays in caretaker mode with inflation at 5.15%.",
-  "nl": "Stormwaarschuwing voor geopolitiek, politiek en fiscale zekerheid: Iran claimt dat op 25 december nog vier tankers op mijnen liepen, een datalek bij MR komt bovenop bpost, de FOD Financiën en Basware, en de regering blijft in lopende zaken met een inflatie van 5,15%.",
-  "fr": "Alerte tempête sur la géopolitique, la politique et la sécurité fiscale : l'Iran affirme que quatre pétroliers de plus ont heurté des mines le 25 décembre, une fuite de données au MR s'ajoute à bpost, au SPF Finances et à Basware, et le gouvernement reste en affaires courantes avec une inflation de 5,15 %."
+  "en": "Storm warning on geopolitics, politics and fiscal security: Iran says more tankers hit mines on 26 and 27 December, HelloFresh joins the string of data breaches, and the government stays in caretaker mode with inflation at 5.15%.",
+  "nl": "Stormwaarschuwing voor geopolitiek, politiek en fiscale zekerheid: Iran zegt dat op 26 en 27 december nog tankers op mijnen liepen, HelloFresh sluit aan in de reeks datalekken en de regering blijft in lopende zaken met een inflatie van 5,15%.",
+  "fr": "Alerte tempête sur la géopolitique, la politique et la sécurité fiscale : l'Iran affirme que d'autres pétroliers ont heurté des mines les 26 et 27 décembre, HelloFresh s'ajoute à la série de fuites de données et le gouvernement reste en affaires courantes avec une inflation de 5,15 %."
  },
  "climate": {
   "geo": {
    "lv": 3,
    "be": {
-    "en": "After the thefts at bpost (292,000 ID cards), FPS Finance (about 600,000 people) and e-invoicing platform Basware, the MR confirmed on 25 December that hackers mailed its members from a party address and claim to have published data, including some bank account numbers; course platform Blackboard went offline worldwide on 26 December, hitting KU Leuven and other universities.",
-    "nl": "Na de diefstallen bij bpost (292.000 identiteitskaarten), de FOD Financiën (ongeveer 600.000 mensen) en e-facturatieplatform Basware bevestigde MR op 25 december dat hackers leden mailden vanaf een partijadres en beweren gegevens te hebben gepubliceerd, soms met rekeningnummers; leerplatform Blackboard ging op 26 december wereldwijd offline, met gevolgen voor de KU Leuven en andere universiteiten.",
-    "fr": "Après les vols chez bpost (292 000 cartes d'identité), au SPF Finances (environ 600 000 personnes) et chez la plateforme de facturation Basware, le MR a confirmé le 25 décembre que des pirates ont écrit à ses membres depuis une adresse du parti et affirment avoir publié des données, parfois avec des numéros de compte ; la plateforme de cours Blackboard a été mise hors ligne dans le monde entier le 26 décembre, touchant la KU Leuven et d'autres universités."
+    "en": "After the thefts at bpost (292,000 ID cards), FPS Finance (about 600,000 people), Basware and the MR, meal-kit firm HelloFresh said on 26 December that hackers used AI tools to reach customer data, so credible phishing and fake payment requests keep rising.",
+    "nl": "Na de diefstallen bij bpost (292.000 identiteitskaarten), de FOD Financiën (ongeveer 600.000 mensen), Basware en MR meldde maaltijdboxbedrijf HelloFresh op 26 december dat hackers met AI-tools klantgegevens bereikten, waardoor geloofwaardige phishing en valse betaalverzoeken blijven toenemen.",
+    "fr": "Après les vols chez bpost (292 000 cartes d'identité), au SPF Finances (environ 600 000 personnes), chez Basware et au MR, HelloFresh a indiqué le 26 décembre que des pirates ont utilisé l'IA pour accéder à des données clients, si bien que l'hameçonnage crédible et les fausses demandes de paiement continuent d'augmenter."
    },
    "gl": {
-    "en": "The IRGC says four more tankers hit mines around the Strait of Hormuz on 25 December (unverified), after 12 vessels claimed by Iran's navy on 23-24 December, and Tehran says no real ceasefire talks are under way; Brent last closed at about €84.90 a barrel on 24 December and trading resumes on 28 December.",
-    "nl": "De Revolutionaire Garde zegt dat op 25 december nog vier tankers op mijnen liepen rond de Straat van Hormuz (onbevestigd), na 12 schepen die de Iraanse marine op 23 en 24 december claimde, en Teheran zegt dat er geen echte gesprekken over een staakt-het-vuren lopen; Brent sloot laatst op 24 december op ongeveer 84,90 euro per vat en de handel herneemt op 28 december.",
-    "fr": "Les Gardiens de la révolution affirment que quatre pétroliers de plus ont heurté des mines autour du détroit d'Ormuz le 25 décembre (non vérifié), après 12 navires revendiqués par la marine iranienne les 23 et 24 décembre, et Téhéran dit qu'aucune vraie négociation de cessez-le-feu n'est en cours ; le Brent a clôturé pour la dernière fois vers 84,90 euros le baril le 24 décembre et les échanges reprennent le 28 décembre."
+    "en": "Iran's Revolutionary Guards say two more tankers exploded west of the Strait of Hormuz on 26 December and the Iranian army reported tankers on fire after hitting mines on 27 December (unverified); Brent last closed at about €84.90 a barrel on 24 December and trading resumes on 28 December.",
+    "nl": "De Iraanse Revolutionaire Garde zegt dat op 26 december nog twee tankers ontploften ten westen van de Straat van Hormuz en het Iraanse leger meldde op 27 december tankers in brand na een mijn (onbevestigd); Brent sloot laatst op 24 december op ongeveer 84,90 euro per vat en de handel herneemt op 28 december.",
+    "fr": "Les Gardiens de la révolution affirment que deux pétroliers de plus ont explosé à l'ouest du détroit d'Ormuz le 26 décembre et l'armée iranienne a signalé des pétroliers en feu après avoir heurté des mines le 27 décembre (non vérifié) ; le Brent a clôturé pour la dernière fois vers 84,90 euros le baril le 24 décembre et les échanges reprennent le 28 décembre."
    }
   },
   "social": {
    "lv": 1,
    "be": {
-    "en": "No national strike is announced for the coming days and the Skeyes air-traffic notice runs until 9 January; private-sector employees on joint committee 200 get a 4.35% indexation on 1 January, while Statbel counted 1,045 bankruptcies in November, a record for a November.",
-    "nl": "Er is de komende dagen geen nationale staking aangekondigd en de stakingsaanzegging bij Skeyes loopt tot 9 januari; bedienden van paritair comité 200 krijgen op 1 januari een indexering van 4,35%, terwijl Statbel in november 1.045 faillissementen telde, een record voor een novembermaand.",
-    "fr": "Aucune grève nationale n'est annoncée pour les prochains jours et le préavis chez Skeyes court jusqu'au 9 janvier ; les employés de la commission paritaire 200 bénéficient d'une indexation de 4,35 % le 1er janvier, tandis que Statbel a compté 1 045 faillites en novembre, un record pour un mois de novembre."
+    "en": "No national strike is announced for the coming days and the Skeyes air-traffic notice runs until 9 January; joint committee 200 pay is indexed by 4.35% on 1 January, while Statbel counted 10,719 bankruptcies in the first eleven months (+1.5%) and UNIZO expects a record of about 11,800 for 2026.",
+    "nl": "Er is de komende dagen geen nationale staking aangekondigd en de stakingsaanzegging bij Skeyes loopt tot 9 januari; de lonen in paritair comité 200 stijgen op 1 januari met 4,35%, terwijl Statbel in de eerste elf maanden 10.719 faillissementen telde (+1,5%) en UNIZO voor 2026 een record van ongeveer 11.800 verwacht.",
+    "fr": "Aucune grève nationale n'est annoncée pour les prochains jours et le préavis chez Skeyes court jusqu'au 9 janvier ; les salaires de la commission paritaire 200 sont indexés de 4,35 % le 1er janvier, tandis que Statbel a compté 10 719 faillites sur les onze premiers mois (+1,5 %) et que l'UNIZO s'attend à un record d'environ 11 800 en 2026."
    }
   },
   "econ": {
@@ -45,15 +45,15 @@
   "fiscal": {
    "lv": 3,
    "be": {
-    "en": "The government is in caretaker mode with provisional twelfths for January to March; De Wever is using the holiday truce to explore a restart (Business AM, 24 December), while the King warned the country cannot afford a prolonged crisis and the Chamber committee meets on 6 January. Passing the pivot index raises public wages and benefits by 2% in March, and the NBB sees the deficit rising from 4.7% of GDP in 2026 to 6.4% in 2029 without new measures.",
-    "nl": "De regering is in lopende zaken met voorlopige twaalfden voor januari tot maart; De Wever benut het kerstreces om een doorstart af te tasten (Business AM, 24 december), terwijl de Koning waarschuwde dat het land zich geen langdurige crisis kan veroorloven en de Kamercommissie op 6 januari vergadert. Door de overschreden spilindex stijgen ambtenarenlonen en uitkeringen in maart met 2%, en de NBB ziet het tekort zonder nieuwe maatregelen oplopen van 4,7% van het bbp in 2026 tot 6,4% in 2029.",
-    "fr": "Le gouvernement est en affaires courantes avec des douzièmes provisoires de janvier à mars ; Bart De Wever profite de la trêve des fêtes pour explorer une relance (Business AM, 24 décembre), tandis que le Roi a averti que le pays ne peut se permettre une crise prolongée et que la commission de la Chambre se réunit le 6 janvier. Le dépassement de l'indice-pivot augmente de 2 % les salaires publics et les allocations en mars, et la BNB voit le déficit passer, sans nouvelles mesures, de 4,7 % du PIB en 2026 à 6,4 % en 2029."
+    "en": "The government is in caretaker mode with provisional twelfths for January to March, De Wever is exploring a restart and the Chamber committee meets on 6 January; from 1 January companies must take part in consumer mediation, paying €250 per admissible case, and the NBB sees the deficit rising from 4.7% of GDP in 2026 to 6.4% in 2029 without new measures.",
+    "nl": "De regering is in lopende zaken met voorlopige twaalfden voor januari tot maart, De Wever verkent een doorstart en de Kamercommissie vergadert op 6 januari; vanaf 1 januari moeten bedrijven meewerken aan consumentenbemiddeling en 250 euro per ontvankelijk dossier betalen, en de NBB ziet het tekort zonder nieuwe maatregelen stijgen van 4,7% van het bbp in 2026 naar 6,4% in 2029.",
+    "fr": "Le gouvernement est en affaires courantes avec des douzièmes provisoires de janvier à mars, De Wever explore une relance et la commission de la Chambre se réunit le 6 janvier ; dès le 1er janvier, les entreprises doivent participer à la médiation des consommateurs et payer 250 euros par dossier recevable, et la BNB voit le déficit passer de 4,7 % du PIB en 2026 à 6,4 % en 2029 sans nouvelles mesures."
    }
   },
   "fr": {
-   "en": "France adopted its 2027 budgets on 18 December; the Christmas strike window of Air France and Transavia crews ended on 26 December, while INSEE (16 December) expects persistent gloom in early 2027.",
-   "nl": "Frankrijk keurde op 18 december zijn begrotingen 2027 goed; de kerststakingsperiode van het personeel van Air France en Transavia liep af op 26 december, terwijl INSEE (16 december) aanhoudende somberheid verwacht begin 2027.",
-   "fr": "La France a adopté ses budgets 2027 le 18 décembre ; la période de grève de Noël des personnels d'Air France et de Transavia s'est achevée le 26 décembre, tandis que l'INSEE (16 décembre) prévoit une morosité persistante début 2027."
+   "en": "France adopted its 2027 budgets on 18 December; the CGT has a health and social care strike notice for 1 to 7 January and Solidaires one for the civil service until 31 March, while INSEE (16 December) expects persistent gloom in early 2027.",
+   "nl": "Frankrijk keurde op 18 december zijn begrotingen voor 2027 goed; de CGT heeft een stakingsaanzegging in de zorg en welzijn van 1 tot 7 januari en Solidaires een voor de overheidsdiensten tot 31 maart, terwijl INSEE (16 december) begin 2027 aanhoudende somberheid verwacht.",
+   "fr": "La France a adopté ses budgets 2027 le 18 décembre ; la CGT a déposé un préavis de grève dans la santé et l'action sociale du 1er au 7 janvier et Solidaires un préavis dans la fonction publique jusqu'au 31 mars, tandis que l'INSEE (16 décembre) prévoit une morosité persistante début 2027."
   }
  },
  "themes": {
@@ -100,14 +100,14 @@
     "other": 0
    },
    "brief": {
-    "en": "Pay indexed 4.35% on 1 January for joint committee 200; record 1,045 bankruptcies in November (Statbel).",
-    "nl": "Lonen PC 200 op 1 januari 4,35% geïndexeerd; record van 1.045 faillissementen in november (Statbel).",
-    "fr": "Salaires de la CP 200 indexés de 4,35 % au 1er janvier ; record de 1 045 faillites en novembre (Statbel)."
+    "en": "Pay indexed 4.35% on 1 January for joint committee 200; 10,719 bankruptcies in eleven months (Statbel).",
+    "nl": "Lonen PC 200 op 1 januari 4,35% geïndexeerd; 10.719 faillissementen in elf maanden (Statbel).",
+    "fr": "Salaires CP 200 indexés de 4,35 % le 1er janvier ; 10 719 faillites en onze mois (Statbel)."
    },
    "thr": {
-    "en": "The 4.35% January indexation raises payroll before revenue follows, and 23% of SMEs already expect trouble meeting their obligations, so clients and partners could fail at short notice.",
-    "nl": "De indexering van 4,35% in januari verhoogt de loonkost voor de omzet volgt, en 23% van de kmo's verwacht nu al moeite om zijn verplichtingen na te komen, zodat klanten en partners op korte termijn kunnen omvallen.",
-    "fr": "L'indexation de 4,35 % en janvier alourdit la masse salariale avant que le chiffre d'affaires ne suive, et 23 % des PME s'attendent déjà à des difficultés pour honorer leurs obligations : clients et partenaires pourraient faire défaut à bref délai."
+    "en": "The 4.35% January indexation raises payroll before revenue follows, and with bankruptcies heading for a record, clients and partners could fail at short notice.",
+    "nl": "De indexering van 4,35% in januari verhoogt de loonkost voor de omzet volgt, en nu de faillissementen op een record afstevenen, kunnen klanten en partners plots wegvallen.",
+    "fr": "L'indexation de 4,35 % en janvier alourdit la masse salariale avant que le chiffre d'affaires ne suive, et avec des faillites en route vers un record, des clients et partenaires pourraient défaillir du jour au lendemain."
    },
    "opp": {
     "en": "Clear communication on total pay and flexible leave could help retain staff while purchasing power is under pressure.",
@@ -129,14 +129,14 @@
     "other": 0
    },
    "brief": {
-    "en": "Iran claims four more tankers mined on 25 December; MR data leak follows bpost, FPS Finance and Basware.",
-    "nl": "Iran claimt op 25 december nog vier tankers op mijnen; datalek bij MR volgt op bpost, FOD Financiën en Basware.",
-    "fr": "L'Iran revendique quatre pétroliers minés de plus le 25 décembre ; fuite au MR après bpost, SPF Finances et Basware."
+    "en": "Iran claims more tankers mined on 26-27 December; HelloFresh breach follows bpost, FPS Finance, Basware and MR.",
+    "nl": "Iran claimt meer tankers op mijnen op 26-27 december; lek bij HelloFresh volgt op bpost, FOD Financiën, Basware, MR.",
+    "fr": "L'Iran revendique d'autres pétroliers minés les 26-27 décembre ; fuite chez HelloFresh après bpost, SPF Finances, Basware, MR."
    },
    "thr": {
-    "en": "Oil and gas prices could jump when markets reopen on 28 December, while stolen ID, tax, invoice and contact data feed credible phishing, fake invoices and requests for new bank details.",
-    "nl": "Olie- en gasprijzen zouden kunnen opveren wanneer de markten op 28 december heropenen, terwijl gestolen identiteits-, belasting-, factuur- en contactgegevens geloofwaardige phishing, valse facturen en vragen om nieuwe rekeningnummers voeden.",
-    "fr": "Les prix du pétrole et du gaz pourraient bondir à la réouverture des marchés le 28 décembre, tandis que les données volées d'identité, fiscales, de facturation et de contact alimentent un phishing crédible, de fausses factures et des demandes de changement de compte bancaire."
+    "en": "Oil and gas prices could jump when markets reopen on 28 December, while stolen ID, tax, invoice and customer data, now combined with AI, feed credible phishing, fake invoices and requests for new bank details.",
+    "nl": "Olie- en gasprijzen kunnen stijgen wanneer de markten op 28 december heropenen, terwijl gestolen identiteits-, belasting-, factuur- en klantgegevens, nu gecombineerd met AI, geloofwaardige phishing, valse facturen en vragen om nieuwe rekeningnummers voeden.",
+    "fr": "Les prix du pétrole et du gaz pourraient bondir à la réouverture des marchés le 28 décembre, tandis que les données volées d'identité, fiscales, de factures et de clients, désormais combinées à l'IA, alimentent un hameçonnage crédible, de fausses factures et des demandes de changement de compte bancaire."
    },
    "opp": {
     "en": "A company with a fixed check for changed bank details and a tested fallback for payments, deliveries and client contact could keep working during an outage and turn reliability into trust.",
@@ -187,19 +187,19 @@
     "other": 0
    },
    "brief": {
-    "en": "Pivot index exceeded: benefits and public wages +2% in March; NBB sees 6.4% deficit by 2029.",
-    "nl": "Spilindex overschreden: uitkeringen en ambtenarenlonen +2% in maart; NBB ziet 6,4% tekort tegen 2029.",
-    "fr": "Indice-pivot dépassé : allocations et salaires publics +2 % en mars ; la BNB voit un déficit de 6,4 % en 2029."
+    "en": "From 1 January firms must join consumer mediation, paying €250 per case; provisional twelfths until March.",
+    "nl": "Vanaf 1 januari verplichte consumentenbemiddeling voor bedrijven, 250 euro per dossier; voorlopige twaalfden tot maart.",
+    "fr": "Dès le 1er janvier, médiation des consommateurs obligatoire pour les entreprises, 250 euros par dossier ; douzièmes provisoires jusqu'en mars."
    },
    "thr": {
-    "en": "Under provisional twelfths federal spending stays at last year's monthly level, and a €25 billion gap means the next government could raise taxes or cut support at short notice.",
-    "nl": "Onder voorlopige twaalfden blijven de federale uitgaven op het maandniveau van vorig jaar, en een gat van 25 miljard euro betekent dat de volgende regering op korte termijn belastingen kan verhogen of steun kan schrappen.",
-    "fr": "Sous douzièmes provisoires, les dépenses fédérales restent au niveau mensuel de l'an dernier, et un trou de 25 milliards d'euros signifie que le prochain gouvernement pourrait relever des impôts ou supprimer des aides à court terme."
+    "en": "A consumer complaint could now cost €250 to €500 in mediation fees per case, while a €25 billion budget gap means the next government could raise taxes or cut support at short notice.",
+    "nl": "Een klacht van een consument kan nu 250 tot 500 euro bemiddelingskosten per dossier kosten, terwijl een begrotingsgat van 25 miljard euro betekent dat de volgende regering belastingen kan verhogen of steun kan schrappen op korte termijn.",
+    "fr": "Une plainte de consommateur pourrait désormais coûter 250 à 500 euros de frais de médiation par dossier, tandis qu'un trou budgétaire de 25 milliards d'euros signifie que le prochain gouvernement pourrait relever les impôts ou réduire les aides à bref délai."
    },
    "opp": {
-    "en": "Questions on 2027 taxes could drive demand for advice, and a firm with a clear cash plan could keep investing while others wait.",
-    "nl": "Vragen over de belastingen in 2027 zouden de vraag naar advies kunnen aanwakkeren, en een bedrijf met een helder kasplan zou kunnen blijven investeren terwijl anderen wachten.",
-    "fr": "Les questions sur la fiscalité 2027 pourraient stimuler la demande de conseil, et une entreprise dotée d'un plan de trésorerie clair pourrait continuer à investir pendant que d'autres attendent."
+    "en": "Clear quotes and fast complaint handling could settle disputes before mediation, and questions on 2027 taxes could drive demand for advice.",
+    "nl": "Duidelijke offertes en snelle klachtenbehandeling kunnen geschillen oplossen vóór bemiddeling, en vragen over de belastingen van 2027 kunnen de vraag naar advies doen stijgen.",
+    "fr": "Des devis clairs et un traitement rapide des plaintes pourraient régler les litiges avant la médiation, et les questions sur la fiscalité 2027 pourraient stimuler la demande de conseil."
    }
   },
   "social": {
@@ -245,14 +245,14 @@
     "other": 0
    },
    "brief": {
-    "en": "French protests on 19 December cut retail sales 40% (CCI France); INSEE sees gloom in early 2027.",
-    "nl": "Franse acties op 19 december kostten handelaars 40% omzet (CCI France); INSEE ziet somberheid begin 2027.",
-    "fr": "La mobilisation du 19 décembre a coûté 40 % de ventes aux commerçants (CCI France) ; l'INSEE voit la morosité."
+    "en": "CGT health strike notice for 1-7 January, civil-service notice until March; INSEE sees early-2027 gloom.",
+    "nl": "CGT-stakingsaanzegging in de zorg van 1 tot 7 januari, bij de overheid tot maart; INSEE ziet somber begin 2027.",
+    "fr": "Préavis CGT dans la santé du 1er au 7 janvier, dans la fonction publique jusqu'en mars ; l'INSEE voit un début 2027 morose."
    },
    "thr": {
-    "en": "New protest days in France could again close city-centre shops and restaurants and make French clients order later and pay more slowly.",
-    "nl": "Nieuwe actiedagen in Frankrijk zouden winkels en restaurants in stadscentra opnieuw kunnen sluiten en Franse klanten later doen bestellen en trager doen betalen.",
-    "fr": "De nouvelles journées de mobilisation en France pourraient à nouveau fermer commerces et restaurants de centre-ville et pousser les clients français à commander plus tard et à payer plus lentement."
+    "en": "Strike days in French care and public services, and new cost-of-living protests, could slow French clients' decisions and payments.",
+    "nl": "Stakingsdagen in de Franse zorg en overheidsdiensten en nieuwe koopkrachtprotesten kunnen beslissingen en betalingen van Franse klanten vertragen.",
+    "fr": "Des jours de grève dans les soins et les services publics français, et de nouvelles manifestations sur le pouvoir d'achat, pourraient ralentir les décisions et les paiements des clients français."
    },
    "opp": {
     "en": "Now that French rules for 2027 are known, a clear offer with fixed 2027 prices could help French clients plan their year early.",
@@ -267,14 +267,14 @@
    "s": -1,
    "fn": "fin",
    "ch": {
-    "en": "NBB building confidence fell from -6.4 to -10.0 in December, the NBB cites higher mortgage rates and construction costs, and Embuild (9 December) expects growth of only 0.6% in 2027.",
-    "nl": "Het vertrouwen in de bouw zakte in december van -6,4 naar -10,0 (NBB), de NBB wijst op hogere hypotheekrentes en bouwkosten, en Embuild (9 december) verwacht slechts 0,6% groei in 2027.",
-    "fr": "La confiance dans la construction est tombée de -6,4 à -10,0 en décembre (BNB), la BNB pointe des taux hypothécaires et des coûts de construction plus élevés, et Embuild (9 décembre) n'attend que 0,6 % de croissance en 2027."
+    "en": "NBB building confidence fell from -6.4 to -10.0 in December amid higher mortgage rates and costs, and from 1 January consumers can take construction disputes to free mediation, with the firm paying €250 per admissible case.",
+    "nl": "Het NBB-vertrouwen in de bouw zakte in december van -6,4 naar -10,0 door hogere hypotheekrentes en kosten, en vanaf 1 januari kunnen consumenten bouwgeschillen gratis laten bemiddelen, waarbij het bedrijf 250 euro per ontvankelijk dossier betaalt.",
+    "fr": "La confiance de la BNB dans la construction est passée de -6,4 à -10,0 en décembre sur fond de taux hypothécaires et de coûts plus élevés, et dès le 1er janvier les consommateurs peuvent porter les litiges de construction en médiation gratuite, l'entreprise payant 250 euros par dossier recevable."
    },
    "op": {
-    "en": "A clear, priced energy-renovation offer, or a position on infrastructure and grid work, could keep the order book filled while private projects stall.",
-    "nl": "Een helder, geprijsd aanbod voor energierenovatie, of een positie in infrastructuur- en netwerken, zou het orderboek gevuld kunnen houden terwijl private projecten stilvallen.",
-    "fr": "Une offre de rénovation énergétique claire et chiffrée, ou une position sur les travaux d'infrastructure et de réseau, pourrait garder le carnet de commandes rempli pendant que les projets privés stagnent."
+    "en": "Clear written quotes and delivery records could avoid mediation costs, and a priced energy-renovation or grid-work offer could keep the order book filled while private projects stall.",
+    "nl": "Duidelijke schriftelijke offertes en opleveringsverslagen kunnen bemiddelingskosten vermijden, en een geprijsd aanbod voor energierenovatie of netwerken kan het orderboek vullen terwijl privéprojecten stilvallen.",
+    "fr": "Des devis écrits clairs et des procès-verbaux de réception pourraient éviter les frais de médiation, et une offre chiffrée de rénovation énergétique ou de travaux de réseau pourrait remplir le carnet de commandes pendant que les projets privés stagnent."
    }
   },
   "transport": {
@@ -282,9 +282,9 @@
    "s": -1,
    "fn": "fleet",
    "ch": {
-    "en": "Statbel counts 795 bankruptcies in transport and storage in the first eleven months, a record; Brent closed at about €84.90 a barrel on 24 December amid new tanker attacks off Oman, so fuel costs stay volatile, and the Skeyes notice runs until 9 January.",
-    "nl": "Statbel telt 795 faillissementen in transport en opslag in de eerste elf maanden, een record; Brent sloot op 24 december op ongeveer 84,90 euro per vat te midden van nieuwe aanvallen op tankers bij Oman, zodat de brandstofkosten volatiel blijven, en de aanzegging bij Skeyes loopt tot 9 januari.",
-    "fr": "Statbel compte 795 faillites dans le transport et l'entreposage sur les onze premiers mois, un record ; le Brent a clôturé vers 84,90 euros le baril le 24 décembre sur fond de nouvelles attaques de pétroliers au large d'Oman, si bien que le coût du carburant reste volatil, et le préavis chez Skeyes court jusqu'au 9 janvier."
+    "en": "Statbel counts 795 bankruptcies in transport and storage in the first eleven months, a record; Iran claims more tankers hit mines near Hormuz on 26 and 27 December, so fuel costs could jump when Brent, last about €84.90 a barrel, trades again on 28 December.",
+    "nl": "Statbel telt 795 faillissementen in transport en opslag in de eerste elf maanden, een record; Iran claimt dat op 26 en 27 december nog tankers op mijnen liepen bij Hormuz, dus de brandstofkosten kunnen stijgen wanneer Brent, laatst ongeveer 84,90 euro per vat, op 28 december weer verhandeld wordt.",
+    "fr": "Statbel compte 795 faillites dans le transport et l'entreposage sur les onze premiers mois, un record ; l'Iran affirme que d'autres pétroliers ont heurté des mines près d'Ormuz les 26 et 27 décembre, si bien que le carburant pourrait grimper quand le Brent, dernier cours vers 84,90 euros le baril, reprendra le 28 décembre."
    },
    "op": {
     "en": "A clear fuel and index clause in rates, backed by route data, could turn cost increases into a fair, accepted price.",
@@ -297,9 +297,9 @@
    "s": -1,
    "fn": "log",
    "ch": {
-    "en": "bpost confirmed on 22 December that ID-card data of 292,000 Sign4Me users and about 100,000 business contacts were stolen, and the minister asked bpost for explanations on 23 December; webshop shipping has resumed and itsme users were not affected.",
-    "nl": "bpost bevestigde op 22 december dat identiteitskaartgegevens van 292.000 Sign4Me-gebruikers en ongeveer 100.000 zakelijke contacten gestolen zijn, en de minister vroeg bpost op 23 december om uitleg; verzendingen voor webshops lopen opnieuw en itsme-gebruikers zijn niet getroffen.",
-    "fr": "bpost a confirmé le 22 décembre le vol des données de carte d'identité de 292 000 utilisateurs de Sign4Me et d'environ 100 000 contacts professionnels, et la ministre a demandé des explications à bpost le 23 décembre ; les envois des webshops ont repris et les utilisateurs d'itsme ne sont pas touchés."
+    "en": "After bpost's theft of 292,000 ID-card records, meal-kit seller HelloFresh said on 26 December that hackers used AI to reach customer data, and from 1 January firms pay €250 per admissible consumer mediation case.",
+    "nl": "Na de diefstal van 292.000 identiteitskaartgegevens bij bpost meldde maaltijdboxverkoper HelloFresh op 26 december dat hackers met AI klantgegevens bereikten, en vanaf 1 januari betalen bedrijven 250 euro per ontvankelijk dossier in consumentenbemiddeling.",
+    "fr": "Après le vol de 292 000 données de cartes d'identité chez bpost, HelloFresh a indiqué le 26 décembre que des pirates ont utilisé l'IA pour accéder à des données clients, et dès le 1er janvier les entreprises paient 250 euros par dossier recevable de médiation des consommateurs."
    },
    "op": {
     "en": "Smooth handling of post-Christmas returns, a pick-up option in store and a clear message on how customer data is protected could keep shoppers loyal during the January sales.",
@@ -387,9 +387,9 @@
    "s": 0,
    "fn": "strat",
    "ch": {
-    "en": "Inflation rose to 5.15% in December and the 4.35% indexation for joint committee 200 starts on 1 January, while UNIZO's SME confidence fell from -2.5 to -11.8 after the government fell, and it is still unclear whether a restart or elections will follow.",
-    "nl": "De inflatie steeg in december naar 5,15% en de indexering van 4,35% voor paritair comité 200 gaat in op 1 januari, terwijl het kmo-vertrouwen van UNIZO na de val van de regering zakte van -2,5 naar -11,8, en het nog altijd onduidelijk is of er een doorstart of verkiezingen komen.",
-    "fr": "L'inflation est montée à 5,15 % en décembre et l'indexation de 4,35 % pour la commission paritaire 200 entre en vigueur le 1er janvier, tandis que la confiance des PME mesurée par l'UNIZO est tombée de -2,5 à -11,8 après la chute du gouvernement, et on ne sait toujours pas si une relance ou des élections suivront."
+    "en": "Inflation rose to 5.15% in December and the 4.35% indexation for joint committee 200 starts on 1 January, while UNIZO expects a record of about 11,800 bankruptcies in 2026 and only 18% of entrepreneurs can pass on cost increases.",
+    "nl": "De inflatie steeg in december naar 5,15% en de indexering van 4,35% in paritair comité 200 start op 1 januari, terwijl UNIZO een record van ongeveer 11.800 faillissementen in 2026 verwacht en slechts 18% van de ondernemers kostenstijgingen kan doorrekenen.",
+    "fr": "L'inflation est montée à 5,15 % en décembre et l'indexation de 4,35 % de la commission paritaire 200 démarre le 1er janvier, tandis que l'UNIZO s'attend à un record d'environ 11 800 faillites en 2026 et que seuls 18 % des entrepreneurs peuvent répercuter les hausses de coûts."
    },
    "op": {
     "en": "A company that plans in two scenarios and adjusts prices early could move first once the political outcome is clear.",
@@ -426,6 +426,20 @@
     "nl": "Op oudejaarsavond, 31 december, patrouilleren soldaten met de politie rond stations en metrohaltes in Brussel; zaken in de buurt zouden extra controles kunnen verwachten en sluitingsuren kunnen plannen.",
     "fr": "Le soir du Nouvel An, 31 décembre, des militaires patrouilleront avec la police autour des gares et stations de métro à Bruxelles ; les commerces proches pourraient s'attendre à des contrôles et prévoir leurs heures de fermeture."
    }
+  },
+  {
+   "rg": "wal",
+   "lv": 1,
+   "sec": [
+    "transport",
+    "build",
+    "retail"
+   ],
+   "x": {
+    "en": "The RMI forecasts wintry showers in the Ardennes and High Fens on 31 December and 1 January; deliveries and site work there could need extra time.",
+    "nl": "Het KMI voorspelt winterse buien in de Ardennen en de Hoge Venen op 31 december en 1 januari; leveringen en werven daar kunnen extra tijd vragen.",
+    "fr": "L'IRM prévoit des averses hivernales en Ardenne et dans les Hautes Fagnes les 31 décembre et 1er janvier ; livraisons et chantiers pourraient y demander plus de temps."
+   }
   }
  ],
  "sector_sources": [
@@ -434,16 +448,8 @@
    "u": "https://thecompanychronicle.com/story/oil-brent-wti-christmas-eve-settle-december-24-2026"
   },
   {
-   "t": "L'Avenir (Belga): security incident at Europabank's billing partner Basware, 20,000 clients concerned (24 Dec 2026)",
-   "u": "https://www.lavenir.net/actu/monde/2026/12/24/cyberattaques-un-incident-de-securite-chez-le-partenaire-de-facturation-deuropabank-20000-clients-concernes-RRWXJ3L5ZZAYXCWPCYYPDORFWA/"
-  },
-  {
    "t": "La Libre (Belga): bpost cyberattack, minister Matz asks management for explanations (23 Dec 2026)",
    "u": "https://www.lalibre.be/belgique/societe/2026/12/23/cyberattaque-contre-bpost-comment-une-fuite-de-donnees-a-pu-se-produire-la-ministre-matz-demande-des-explications-a-la-direction-MQIFSRTXRNFNXJ4PPVOOEDGTBU/"
-  },
-  {
-   "t": "Brussels Times: Belgian construction industry fears sluggish growth in coming years, Embuild (9 Dec 2026)",
-   "u": "https://www.brusselstimes.com/2442636/belgian-construction-industry-fears-sluggish-growth-in-coming-years"
   },
   {
    "t": "Belinfos: Charleroi airport police strike notice, 17 December to 3 January (Dec 2026)",
@@ -454,16 +460,24 @@
    "u": "https://brusselsmorning.com/belgium-army-joins-684-callout-new-year-security-in-brussels-2026/107979/"
   },
   {
-   "t": "Bel Infos: cyberattack on the MR at Christmas, members' data (25 Dec 2026)",
-   "u": "https://belinfos.be/cyberattaque-mr-noel-2026-donnees-adherents-elus/"
+   "t": "La Libre (Belga): HelloFresh hit by cyberattack, hackers used AI (26 Dec 2026)",
+   "u": "https://www.lalibre.be/economie/entreprises-startup/2026/12/26/hellofresh-a-son-tour-victime-dune-cyberattaque-les-pirates-ont-utilise-lintelligence-artificielle-LYQMQZQ4G5D3TEBXOZGTOHXM7Y/"
   },
   {
-   "t": "La Libre (Belga): Blackboard cyber incident ahead of January exams (26 Dec 2026)",
-   "u": "https://www.lalibre.be/belgique/enseignement/2026/12/26/une-cyberattaque-embarrassante-a-lapproche-des-examens-de-janvier-nous-sommes-conscients-que-cela-perturbe-lenseignement-et-lapprentissage-V32IOP5ZQ5G3HIDYGKBX6CKSZU/"
+   "t": "DH (Belga): from 1 January mediation becomes mandatory for companies and opens to construction (27 Dec 2026)",
+   "u": "https://www.dhnet.be/dernieres-depeches/2026/12/27/nouveau-le-1er-janvier-la-mediation-devient-obligatoire-pour-les-entreprises-et-souvre-a-la-construction-LTL66YXKHNCJ3LCB5TLXI55YFE/"
   },
   {
-   "t": "Business AM: De Wever tries to save the federal government over Christmas (24 Dec 2026)",
-   "u": "https://fr.businessam.be/pendant-les-vacances-de-noel-de-wever-tente-de-sauver-le-gouvernement-federal-et-pourrait-donner-une-derniere-chance-au-parti-vooruit"
+   "t": "21News: nearly 11,800 bankruptcies in Belgium in 2026, a record, UNIZO (26 Dec 2026)",
+   "u": "https://www.21news.be/pres-de-11-800-faillites-en-belgique-en-2026-un-record-historique-la-vague-actuelle-risque-de-se-transformer-en-tsunami/"
+  },
+  {
+   "t": "Brussels Times (Belga, RMI): wet snow brushes the High Fens ahead of New Year (27 Dec 2026)",
+   "u": "https://www.brusselstimes.com/2465095/wet-snow-brushes-the-high-fens-ahead-of-new-year"
+  },
+  {
+   "t": "Ma vigilance: French strike and protest calendar, CGT health notice 1-7 January (26 Dec 2026)",
+   "u": "https://mavigilance.fr/agenda/"
   }
  ],
  "levels": {
@@ -479,33 +493,33 @@
  "l": {
   "en": {
    "econ": "Statbel put December inflation at 5.15%, driven by energy (+34.97%), while core inflation eased to 2.38%; the smoothed health index passed the pivot index. The NBB sees growth at 0.8% in 2026 and 0.9% in 2027, and the ECB deposit rate has been 2.75% since 23 December.",
-   "labour": "Statbel counted 1,045 bankruptcies and 2,786 jobs lost in November, the worst November for job losses since 2012. UNIZO's SME barometer fell from -2.5 to -11.8, with 17% of small firms expecting to cut staff. On 1 January pay on joint committee 200 is indexed by 4.35%, with the part above €4,000 gross indexed at 2%.",
-   "geo": "The IRGC says four more tankers hit mines around Hormuz on 25 December, after 12 vessels claimed by Iran's navy on 23-24 December; foreign minister Araghchi says no substantive ceasefire talks are under way. At home, the MR confirmed a cyberattack on 25 December with mails sent to members from a party address, after the data thefts at bpost, FPS Finance and Basware; Safeonweb advises checking unusual requests through a separate channel.",
+   "labour": "Statbel counted 10,719 bankruptcies in the first eleven months of 2026 (+1.5%), and UNIZO expects a record of about 11,800 for the year, with only 8% of small firms planning to hire. On 1 January pay on joint committee 200 is indexed by 4.35%, with the part above €4,000 gross indexed at 2%.",
+   "geo": "Iran's Revolutionary Guards say two more tankers exploded west of Hormuz on 26 December and the army reported tankers on fire on 27 December, all unverified Iranian claims. At home, HelloFresh reported on 26 December an AI-assisted breach of customer data, after bpost, FPS Finance, Basware and the MR; Safeonweb advises checking unusual requests through a separate channel.",
    "politics": "The De Wever government is in caretaker mode. De Wever is using the holiday truce to explore a restart and avoid early elections (Business AM, 24 December), after the King called the fall an avoidable 'collective failure'. Vooruit wants clear guarantees on purchasing power and healthcare, and the Chamber's Constitution committee meets on 6 January.",
-   "fiscal": "Provisional twelfths cover January to March. Passing the pivot index raises public wages, pensions and benefits by 2% in March. The NBB warns that without new measures the deficit would widen from 4.7% of GDP in 2026 to 6.4% in 2029.",
+   "fiscal": "Provisional twelfths cover January to March, and passing the pivot index raises public wages, pensions and benefits by 2% in March. From 1 January companies must cooperate in consumer mediation and pay €250 per admissible case (€500 above €50,000). The NBB warns the deficit would widen from 4.7% of GDP in 2026 to 6.4% in 2029 without new measures.",
    "social": "No national strike is announced this week. The Skeyes air-traffic notice runs until 9 January. Social partners meet again on 6 January on wages.",
-   "fr": "France definitively adopted its 2027 budgets on 18 December. A cost-of-living protest day on 19 December cut retailers' sales by 40% versus a year earlier (CCI France), and the Air France and Transavia crew strike window ran until 26 December. INSEE expects persistent gloom in early 2027.",
-   "gl": "The ECB deposit rate has been 2.75% since 23 December and its staff see euro area inflation at 3.1% in 2027. New mine claims in the Gulf on 23-25 December came during the Christmas market break, so their effect on Brent, last at about €84.90 a barrel, will show when trading resumes on 28 December."
+   "fr": "France definitively adopted its 2027 budgets on 18 December. The CGT has a health and social care strike notice for 1 to 7 January, Solidaires a civil-service notice until 31 March, and cost-of-living protests are set to resume locally in January. INSEE expects persistent gloom in early 2027.",
+   "gl": "The ECB deposit rate has been 2.75% since 23 December and its staff see euro area inflation at 3.1% in 2027. New Iranian mine claims on 25-27 December came during the Christmas market break, so their effect on Brent, last at about €84.90 a barrel, will show when trading resumes on 28 December."
   },
   "nl": {
    "econ": "Statbel zette de inflatie in december op 5,15%, gedreven door energie (+34,97%), terwijl de kerninflatie daalde tot 2,38%; de afgevlakte gezondheidsindex overschreed de spilindex. De NBB ziet 0,8% groei in 2026 en 0,9% in 2027, en de ECB-depositorente bedraagt sinds 23 december 2,75%.",
-   "labour": "Statbel telde in november 1.045 faillissementen en 2.786 verloren banen, de slechtste novembermaand voor jobverlies sinds 2012. De kmo-barometer van UNIZO zakte van -2,5 naar -11,8, en 17% van de kleine bedrijven verwacht personeel af te bouwen. Op 1 januari worden de lonen van paritair comité 200 met 4,35% geïndexeerd, het deel boven 4.000 euro bruto met 2%.",
-   "geo": "De Revolutionaire Garde zegt dat op 25 december nog vier tankers op mijnen liepen rond Hormuz, na 12 schepen die de Iraanse marine op 23 en 24 december claimde; minister van Buitenlandse Zaken Araghchi zegt dat er geen echte onderhandelingen over een staakt-het-vuren lopen. In eigen land bevestigde MR op 25 december een cyberaanval met mails aan leden vanaf een partijadres, na de datadiefstallen bij bpost, de FOD Financiën en Basware; Safeonweb raadt aan ongewone vragen via een apart kanaal te controleren.",
+   "labour": "Statbel telde 10.719 faillissementen in de eerste elf maanden van 2026 (+1,5%), en UNIZO verwacht voor het jaar een record van ongeveer 11.800, met slechts 8% van de kleine bedrijven die willen aanwerven. Op 1 januari worden de lonen in paritair comité 200 met 4,35% geïndexeerd, het deel boven 4.000 euro bruto met 2%.",
+   "geo": "De Iraanse Revolutionaire Garde zegt dat op 26 december nog twee tankers ontploften ten westen van Hormuz en het leger meldde op 27 december tankers in brand, allemaal onbevestigde Iraanse claims. In eigen land meldde HelloFresh op 26 december een inbraak met AI in klantgegevens, na bpost, de FOD Financiën, Basware en MR; Safeonweb raadt aan ongewone vragen via een ander kanaal na te gaan.",
    "politics": "De regering-De Wever is in lopende zaken. De Wever benut het kerstreces om een doorstart af te tasten en vervroegde verkiezingen te vermijden (Business AM, 24 december), nadat de Koning de val een vermijdbaar 'collectief falen' noemde. Vooruit wil duidelijke garanties over koopkracht en gezondheidszorg, en de Kamercommissie Grondwet vergadert op 6 januari.",
-   "fiscal": "Voorlopige twaalfden dekken januari tot maart. Door de overschreden spilindex stijgen ambtenarenlonen, pensioenen en uitkeringen in maart met 2%. De NBB waarschuwt dat het tekort zonder nieuwe maatregelen zou oplopen van 4,7% van het bbp in 2026 tot 6,4% in 2029.",
+   "fiscal": "Voorlopige twaalfden dekken januari tot maart, en door de overschreden spilindex stijgen ambtenarenlonen, pensioenen en uitkeringen in maart met 2%. Vanaf 1 januari moeten bedrijven meewerken aan consumentenbemiddeling en 250 euro per ontvankelijk dossier betalen (500 euro boven 50.000 euro). De NBB waarschuwt dat het tekort zonder nieuwe maatregelen oploopt van 4,7% van het bbp in 2026 naar 6,4% in 2029.",
    "social": "Er is deze week geen nationale staking aangekondigd. De aanzegging bij Skeyes loopt tot 9 januari. De sociale partners overleggen opnieuw op 6 januari over de lonen.",
-   "fr": "Frankrijk keurde op 18 december definitief zijn begrotingen 2027 goed. Een actiedag tegen de dure levensduur op 19 december deed de omzet van handelaars met 40% dalen tegenover een jaar eerder (CCI France), en de stakingsperiode van het personeel van Air France en Transavia liep tot 26 december. INSEE verwacht aanhoudende somberheid begin 2027.",
-   "gl": "De depositorente van de ECB bedraagt sinds 23 december 2,75% en haar economen zien de inflatie in de eurozone op 3,1% in 2027. Nieuwe mijnclaims in de Golf van 23 tot 25 december vielen in de kerstsluiting van de markten, dus het effect op Brent, laatst op ongeveer 84,90 euro per vat, wordt pas zichtbaar wanneer de handel op 28 december herneemt."
+   "fr": "Frankrijk keurde op 18 december definitief zijn begrotingen voor 2027 goed. De CGT heeft een stakingsaanzegging in zorg en welzijn van 1 tot 7 januari, Solidaires een voor de overheidsdiensten tot 31 maart, en koopkrachtprotesten hernemen in januari plaatselijk. INSEE verwacht begin 2027 aanhoudende somberheid.",
+   "gl": "De depositorente van de ECB bedraagt sinds 23 december 2,75% en haar economen zien de inflatie in de eurozone op 3,1% in 2027. Nieuwe Iraanse mijnclaims van 25 tot 27 december vielen in de kerstpauze van de markten, dus het effect op Brent, laatst ongeveer 84,90 euro per vat, wordt zichtbaar wanneer de handel op 28 december herneemt."
   },
   "fr": {
    "econ": "Statbel a chiffré l'inflation de décembre à 5,15 %, tirée par l'énergie (+34,97 %), tandis que l'inflation sous-jacente a reculé à 2,38 % ; l'indice santé lissé a dépassé l'indice-pivot. La BNB prévoit 0,8 % de croissance en 2026 et 0,9 % en 2027, et le taux de dépôt de la BCE est de 2,75 % depuis le 23 décembre.",
-   "labour": "Statbel a compté 1 045 faillites et 2 786 emplois perdus en novembre, le pire mois de novembre pour les pertes d'emplois depuis 2012. Le baromètre PME de l'UNIZO est tombé de -2,5 à -11,8, et 17 % des petites entreprises prévoient de réduire leur personnel. Au 1er janvier, les salaires de la commission paritaire 200 sont indexés de 4,35 %, la part au-delà de 4 000 euros bruts de 2 %.",
-   "geo": "Les Gardiens de la révolution affirment que quatre pétroliers de plus ont heurté des mines autour d'Ormuz le 25 décembre, après 12 navires revendiqués par la marine iranienne les 23 et 24 décembre ; le ministre des Affaires étrangères Araghchi affirme qu'aucune véritable négociation de cessez-le-feu n'est en cours. En Belgique, le MR a confirmé le 25 décembre une cyberattaque avec des courriels envoyés aux membres depuis une adresse du parti, après les vols de données chez bpost, au SPF Finances et chez Basware ; Safeonweb conseille de vérifier toute demande inhabituelle par un autre canal.",
+   "labour": "Statbel a compté 10 719 faillites sur les onze premiers mois de 2026 (+1,5 %), et l'UNIZO s'attend à un record d'environ 11 800 sur l'année, seuls 8 % des petites entreprises prévoyant d'embaucher. Le 1er janvier, les salaires de la commission paritaire 200 sont indexés de 4,35 %, la part au-delà de 4 000 euros bruts de 2 %.",
+   "geo": "Les Gardiens de la révolution affirment que deux pétroliers de plus ont explosé à l'ouest d'Ormuz le 26 décembre et l'armée a signalé des pétroliers en feu le 27 décembre, autant d'affirmations iraniennes non vérifiées. En Belgique, HelloFresh a signalé le 26 décembre une intrusion assistée par IA dans les données clients, après bpost, le SPF Finances, Basware et le MR ; Safeonweb conseille de vérifier toute demande inhabituelle par un autre canal.",
    "politics": "Le gouvernement De Wever est en affaires courantes. Bart De Wever profite de la trêve des fêtes pour explorer une relance et éviter des élections anticipées (Business AM, 24 décembre), après que le Roi a qualifié la chute d'« échec collectif » évitable. Vooruit exige des garanties claires sur le pouvoir d'achat et les soins de santé, et la commission Constitution de la Chambre se réunit le 6 janvier.",
-   "fiscal": "Les douzièmes provisoires couvrent janvier à mars. Le dépassement de l'indice-pivot augmente de 2 % en mars les salaires publics, les pensions et les allocations. La BNB avertit que, sans nouvelles mesures, le déficit passerait de 4,7 % du PIB en 2026 à 6,4 % en 2029.",
+   "fiscal": "Les douzièmes provisoires couvrent janvier à mars, et le dépassement de l'indice-pivot augmente de 2 % en mars les salaires publics, pensions et allocations. Dès le 1er janvier, les entreprises doivent coopérer à la médiation des consommateurs et payer 250 euros par dossier recevable (500 euros au-delà de 50 000 euros). La BNB prévient que le déficit passerait de 4,7 % du PIB en 2026 à 6,4 % en 2029 sans nouvelles mesures.",
    "social": "Aucune grève nationale n'est annoncée cette semaine. Le préavis chez Skeyes court jusqu'au 9 janvier. Les partenaires sociaux se revoient le 6 janvier sur les salaires.",
-   "fr": "La France a définitivement adopté ses budgets 2027 le 18 décembre. La journée de mobilisation contre la vie chère du 19 décembre a fait chuter de 40 % le chiffre d'affaires des commerçants sur un an (CCI France), et la période de grève des personnels d'Air France et de Transavia a couru jusqu'au 26 décembre. L'INSEE prévoit une morosité persistante début 2027.",
-   "gl": "Le taux de dépôt de la BCE est de 2,75 % depuis le 23 décembre et ses services prévoient une inflation de 3,1 % en 2027 dans la zone euro. Les nouvelles revendications de mines dans le Golfe du 23 au 25 décembre sont tombées pendant la pause de Noël des marchés : leur effet sur le Brent, dernier cours vers 84,90 euros le baril, apparaîtra à la reprise des échanges le 28 décembre."
+   "fr": "La France a définitivement adopté ses budgets 2027 le 18 décembre. La CGT a déposé un préavis dans la santé et l'action sociale du 1er au 7 janvier, Solidaires un préavis dans la fonction publique jusqu'au 31 mars, et des manifestations sur le pouvoir d'achat doivent reprendre localement en janvier. L'INSEE prévoit une morosité persistante début 2027.",
+   "gl": "Le taux de dépôt de la BCE est de 2,75 % depuis le 23 décembre et ses services prévoient une inflation de 3,1 % en 2027 dans la zone euro. Les nouvelles revendications iraniennes de mines du 25 au 27 décembre sont tombées pendant la pause de Noël des marchés : leur effet sur le Brent, dernier cours vers 84,90 euros le baril, se verra à la reprise des échanges le 28 décembre."
   }
  },
  "sources": [
@@ -546,8 +560,8 @@
    "u": "https://www.insee.fr/fr/statistiques/9204385?sommaire=9204521"
   },
   {
-   "t": "Arabian Post: IRGC puts Friday's Hormuz tanker mine toll at four (26 Dec 2026)",
-   "u": "https://thearabianpost.com/irgc-puts-fridays-hormuz-tanker-mine-toll-at-four/"
+   "t": "The Nation (IRNA): Iran says four oil tankers hit mines near Strait of Hormuz (27 Dec 2026)",
+   "u": "https://www.nation.com.pk/27-Dec-2026/iran-says-four-oil-tankers-hit-mines-near-strait-hormuz"
   }
  ]
 }
