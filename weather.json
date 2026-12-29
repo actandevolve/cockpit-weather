@@ -1,11 +1,11 @@
 {
  "v": 5,
- "asof": "2026-12-28T11:36:00Z",
+ "asof": "2026-12-29T05:40:00Z",
  "region": "BE",
  "headline": {
-  "en": "Storm warning on geopolitics, politics and fiscal security: Iran says more tankers hit mines near Hormuz while Brent eases to about €84.80 a barrel on US talk offers, and the government stays in caretaker mode with inflation at 5.15%.",
-  "nl": "Stormwaarschuwing voor geopolitiek, politiek en fiscale zekerheid: Iran meldt nieuwe tankers op mijnen bij Hormuz terwijl Brent zakt tot ongeveer 84,80 euro per vat door Amerikaanse gespreksvoorstellen, en de regering blijft in lopende zaken met een inflatie van 5,15%.",
-  "fr": "Alerte tempête sur la géopolitique, la politique et la sécurité fiscale : l'Iran signale de nouveaux pétroliers minés près d'Ormuz tandis que le Brent recule vers 84,80 euros le baril sur fond d'offre de pourparlers américaine, et le gouvernement reste en affaires courantes avec une inflation de 5,15 %."
+  "en": "Storm warning on geopolitics, politics and fiscal security: two more tankers were struck near Hormuz and US strikes hit Havana's port, Brent holds near €84.80 a barrel, and De Wever is trying to win Vooruit back with a revised budget including 22% VAT on luxury goods.",
+  "nl": "Stormwaarschuwing voor geopolitiek, politiek en fiscale zekerheid: opnieuw werden twee tankers geraakt bij Hormuz en Amerikaanse aanvallen troffen de haven van Havana, Brent blijft rond 84,80 euro per vat, en De Wever probeert Vooruit terug te winnen met een herziene begroting met 22% btw op luxegoederen.",
+  "fr": "Alerte tempête sur la géopolitique, la politique et la sécurité fiscale : deux nouveaux pétroliers ont été touchés près d'Ormuz et des frappes américaines ont visé le port de La Havane, le Brent se maintient vers 84,80 euros le baril, et De Wever tente de ramener Vooruit avec un budget revu incluant une TVA de 22 % sur les produits de luxe."
  },
  "climate": {
   "geo": {
@@ -16,9 +16,9 @@
     "fr": "Après les vols chez bpost (292 000 cartes d'identité), au SPF Finances (environ 600 000 personnes), dans le programme de fidélité de Carrefour, chez Argenta, Basware et au MR, HelloFresh a indiqué le 26 décembre que des pirates ont utilisé l'IA pour accéder à des données clients, si bien que l'hameçonnage crédible et les fausses demandes de paiement continuent d'augmenter."
    },
    "gl": {
-    "en": "Iran's military says four tankers caught fire after hitting mines near the Strait of Hormuz on 26 December and a tanker was hit off Khasab on 27 December; Brent slipped about 0.1% to around €84.80 a barrel on 28 December as Washington pushes for direct talks, which Tehran ties to seven conditions.",
-    "nl": "Het Iraanse leger zegt dat op 26 december vier tankers in brand vlogen na een mijnontploffing bij de Straat van Hormuz en op 27 december werd een tanker bij Khasab geraakt; Brent zakte op 28 december met ongeveer 0,1% tot rond 84,80 euro per vat omdat Washington aandringt op rechtstreekse gesprekken, die Teheran aan zeven voorwaarden koppelt.",
-    "fr": "L'armée iranienne affirme que quatre pétroliers ont pris feu après avoir heurté des mines près du détroit d'Ormuz le 26 décembre et un pétrolier a été touché au large de Khasab le 27 décembre ; le Brent a cédé environ 0,1 % à quelque 84,80 euros le baril le 28 décembre, Washington poussant à des pourparlers directs que Téhéran lie à sept conditions."
+    "en": "Two tankers were struck near Oman in the Strait of Hormuz on 28 December and Iran refuses talks unless US sanctions and the naval blockade end; US strikes on the port of Havana that day added tension, and Brent stood at about €84.80 a barrel early on 29 December.",
+    "nl": "Op 28 december werden twee tankers geraakt bij Oman in de Straat van Hormuz en Iran weigert gesprekken zolang de Amerikaanse sancties en zeeblokkade niet verdwijnen; Amerikaanse aanvallen op de haven van Havana die dag verhoogden de spanning, en Brent noteerde vroeg op 29 december rond 84,80 euro per vat.",
+    "fr": "Deux pétroliers ont été touchés près d'Oman dans le détroit d'Ormuz le 28 décembre et l'Iran refuse toute discussion tant que les sanctions et le blocus naval américains ne sont pas levés ; des frappes américaines sur le port de La Havane le même jour ont ajouté à la tension, et le Brent cotait environ 84,80 euros le baril tôt le 29 décembre."
    }
   },
   "social": {
@@ -37,23 +37,23 @@
     "fr": "L'inflation est montée à 5,15 % en décembre, avec une énergie plus chère de 34,97 % et une inflation sous-jacente de 2,38 %, et l'indice santé lissé a dépassé l'indice-pivot (Statbel, 23 décembre) ; la BNB prévoit une croissance de 0,8 % en 2026 et de 0,9 % en 2027, et la confiance des chefs d'entreprise était de -12,4 en décembre."
    },
    "gl": {
-    "en": "The ECB deposit rate has been 2.75% since 23 December, and ECB staff see euro area inflation at 3.1% in 2027 and growth at 1.4%; oil eased slightly on 28 December but stays well above last year's level.",
-    "nl": "De depositorente van de ECB bedraagt sinds 23 december 2,75%, en de ECB-economen zien de inflatie in de eurozone op 3,1% in 2027 en de groei op 1,4%; olie werd op 28 december iets goedkoper maar blijft ruim boven het niveau van vorig jaar.",
-    "fr": "Le taux de dépôt de la BCE est de 2,75 % depuis le 23 décembre, et les services de la BCE prévoient une inflation de 3,1 % en 2027 dans la zone euro et une croissance de 1,4 % ; le pétrole a légèrement reculé le 28 décembre mais reste nettement au-dessus de son niveau de l'an dernier."
+    "en": "The ECB deposit rate has been 2.75% since 23 December, and ECB staff see euro area inflation at 3.1% in 2027 and growth at 1.4%; Brent is up more than 48% this year and held near €84.80 a barrel on 29 December.",
+    "nl": "De depositorente van de ECB bedraagt sinds 23 december 2,75%, en de ECB-economen zien de inflatie in de eurozone op 3,1% in 2027 en de groei op 1,4%; Brent staat dit jaar meer dan 48% hoger en bleef op 29 december rond 84,80 euro per vat.",
+    "fr": "Le taux de dépôt de la BCE est de 2,75 % depuis le 23 décembre, et les services de la BCE prévoient une inflation de 3,1 % en 2027 dans la zone euro et une croissance de 1,4 % ; le Brent a pris plus de 48 % cette année et se maintenait vers 84,80 euros le baril le 29 décembre."
    }
   },
   "fiscal": {
    "lv": 3,
    "be": {
-    "en": "The government is in caretaker mode with provisional twelfths for January to March, and De Wever is sounding out a restart, reportedly including a VAT rise from 21% to 22%; from 1 January companies must take part in consumer mediation, paying €250 per admissible case, and the NBB sees the deficit rising from 4.7% of GDP in 2026 to 6.4% in 2029 without new measures.",
-    "nl": "De regering is in lopende zaken met voorlopige twaalfden voor januari tot maart, en De Wever tast een doorstart af, naar verluidt met een btw-verhoging van 21% naar 22%; vanaf 1 januari moeten bedrijven meewerken aan consumentenbemiddeling en 250 euro per ontvankelijk dossier betalen, en de NBB ziet het tekort zonder nieuwe maatregelen stijgen van 4,7% van het bbp in 2026 naar 6,4% in 2029.",
-    "fr": "Le gouvernement est en affaires courantes avec des douzièmes provisoires de janvier à mars, et De Wever sonde une relance, qui inclurait selon la presse une hausse de la TVA de 21 % à 22 % ; dès le 1er janvier, les entreprises doivent participer à la médiation des consommateurs et payer 250 euros par dossier recevable, et la BNB voit le déficit passer de 4,7 % du PIB en 2026 à 6,4 % en 2029 sans nouvelles mesures."
+    "en": "The government is in caretaker mode with provisional twelfths for January to March; on 28 December De Wever sent Vooruit a revised budget that softens the indexation measures and raises VAT on luxury goods from 21% to 22%, with funding still unclear, while the NBB sees the deficit rising from 4.7% of GDP in 2026 to 6.4% in 2029 without new measures.",
+    "nl": "De regering is in lopende zaken met voorlopige twaalfden voor januari tot maart; op 28 december bezorgde De Wever Vooruit een herziene begroting die de indexmaatregelen verzacht en de btw op luxegoederen van 21% naar 22% optrekt, met een nog onduidelijke financiering, terwijl de NBB het tekort zonder nieuwe maatregelen ziet stijgen van 4,7% van het bbp in 2026 naar 6,4% in 2029.",
+    "fr": "Le gouvernement est en affaires courantes avec des douzièmes provisoires de janvier à mars ; le 28 décembre, De Wever a soumis à Vooruit un budget revu qui adoucit les mesures sur l'indexation et porte la TVA sur les produits de luxe de 21 % à 22 %, sans financement encore clair, tandis que la BNB voit le déficit passer de 4,7 % du PIB en 2026 à 6,4 % en 2029 sans nouvelles mesures."
    }
   },
   "fr": {
-   "en": "France adopted its 2027 budgets on 18 December; the CGT has a health and social care strike notice for 1 to 7 January and Solidaires one for the civil service until 31 March, while INSEE (16 December) expects persistent gloom in early 2027.",
-   "nl": "Frankrijk keurde op 18 december zijn begrotingen voor 2027 goed; de CGT heeft een stakingsaanzegging in de zorg en welzijn van 1 tot 7 januari en Solidaires een voor de overheidsdiensten tot 31 maart, terwijl INSEE (16 december) begin 2027 aanhoudende somberheid verwacht.",
-   "fr": "La France a adopté ses budgets 2027 le 18 décembre ; la CGT a déposé un préavis de grève dans la santé et l'action sociale du 1er au 7 janvier et Solidaires un préavis dans la fonction publique jusqu'au 31 mars, tandis que l'INSEE (16 décembre) prévoit une morosité persistante début 2027."
+   "en": "France adopted its 2027 budgets on 18 December and on 28 December Bercy asked four economists for reform proposals by February to cut the deficit from 5.4% of GDP in 2026 to 5% in 2027, while INSEE (16 December) expects persistent gloom in early 2027.",
+   "nl": "Frankrijk keurde op 18 december zijn begrotingen voor 2027 goed en op 28 december vroeg Bercy vier economisten om tegen februari hervormingsvoorstellen om het tekort te verlagen van 5,4% van het bbp in 2026 naar 5% in 2027, terwijl INSEE (16 december) begin 2027 aanhoudende somberheid verwacht.",
+   "fr": "La France a adopté ses budgets 2027 le 18 décembre et, le 28 décembre, Bercy a confié à quatre économistes une mission de propositions de réformes d'ici février pour ramener le déficit de 5,4 % du PIB en 2026 à 5 % en 2027, tandis que l'INSEE (16 décembre) prévoit une morosité persistante début 2027."
   }
  },
  "themes": {
@@ -129,9 +129,9 @@
     "other": 0
    },
    "brief": {
-    "en": "Iran reports more tankers mined near Hormuz; Brent near €84.80; Belgian data-breach wave continues.",
-    "nl": "Iran meldt nieuwe tankers op mijnen bij Hormuz; Brent rond 84,80 euro; Belgische golf van datalekken houdt aan.",
-    "fr": "L'Iran signale de nouveaux pétroliers minés près d'Ormuz ; Brent vers 84,80 euros ; vague de fuites de données en Belgique."
+    "en": "Two more tankers struck near Hormuz; US strikes on Havana's port; Brent near €84.80.",
+    "nl": "Opnieuw twee tankers geraakt bij Hormuz; Amerikaanse aanvallen op haven van Havana; Brent rond 84,80 euro.",
+    "fr": "Deux nouveaux pétroliers touchés près d'Ormuz ; frappes américaines sur le port de La Havane ; Brent vers 84,80 euros."
    },
    "thr": {
     "en": "New tanker attacks could push fuel and gas prices up again at short notice, while stolen ID, tax, invoice and customer data, now combined with AI, feed credible phishing, fake invoices and requests for new bank details.",
@@ -158,14 +158,14 @@
     "other": 0
    },
    "brief": {
-    "en": "De Wever sounds out a restart via Jambon and MR; VAT rise to 22% reportedly discussed; elections still possible.",
-    "nl": "De Wever tast via Jambon en MR een doorstart af; btw naar 22% zou besproken zijn; verkiezingen blijven mogelijk.",
-    "fr": "De Wever sonde une relance via Jambon et le MR ; TVA à 22 % évoquée ; élections toujours possibles."
+    "en": "De Wever sends Vooruit a revised budget: softer indexation measures, VAT on luxury goods to 22%.",
+    "nl": "De Wever bezorgt Vooruit een herziene begroting: zachtere indexmaatregelen, btw op luxegoederen naar 22%.",
+    "fr": "De Wever soumet à Vooruit un budget revu : indexation moins touchée, TVA sur le luxe à 22 %."
    },
    "thr": {
-    "en": "Whether a restart or elections follow, caretaker rule could last for months, keeping public orders frozen and 2027 tax and wage rules open, with a €25 billion correction still needed.",
-    "nl": "Of er nu een doorstart of verkiezingen komen, de periode van lopende zaken zou maanden kunnen duren, waardoor overheidsopdrachten bevroren blijven en de fiscale en loonregels voor 2027 open blijven, terwijl nog altijd een correctie van 25 miljard euro nodig is.",
-    "fr": "Qu'il y ait relance ou élections, les affaires courantes pourraient durer des mois, gelant les commandes publiques et laissant ouvertes les règles fiscales et salariales de 2027, alors qu'une correction de 25 milliards d'euros reste nécessaire."
+    "en": "Whether the coalition restarts or elections follow, caretaker rule could last for weeks, keeping public orders frozen and 2027 tax, VAT and wage rules open, with a €25 billion correction still needed.",
+    "nl": "Of de coalitie nu herstart of er verkiezingen komen, lopende zaken kunnen nog weken duren, waardoor overheidsopdrachten bevroren blijven en de regels voor belastingen, btw en lonen in 2027 open blijven, met nog een correctie van 25 miljard euro nodig.",
+    "fr": "Que la coalition redémarre ou que des élections suivent, les affaires courantes pourraient durer encore des semaines, gelant les marchés publics et laissant ouvertes les règles 2027 sur les impôts, la TVA et les salaires, avec une correction de 25 milliards d'euros toujours nécessaire."
    },
    "opp": {
     "en": "Uncertainty on taxes and pensions could raise demand for clear advice, and firms ready with two scenarios could act first once the outcome is known.",
@@ -245,9 +245,9 @@
     "other": 0
    },
    "brief": {
-    "en": "CGT health strike notice for 1-7 January, civil-service notice until March; INSEE sees early-2027 gloom.",
-    "nl": "CGT-stakingsaanzegging in de zorg van 1 tot 7 januari, bij de overheid tot maart; INSEE ziet somber begin 2027.",
-    "fr": "Préavis CGT dans la santé du 1er au 7 janvier, dans la fonction publique jusqu'en mars ; l'INSEE voit un début 2027 morose."
+    "en": "Bercy seeks reform ideas by February to cut the deficit to 5% in 2027; INSEE sees early-2027 gloom.",
+    "nl": "Bercy zoekt tegen februari hervormingen om het tekort in 2027 naar 5% te brengen; INSEE ziet somber begin 2027.",
+    "fr": "Bercy cherche des réformes d'ici février pour ramener le déficit à 5 % en 2027 ; l'INSEE prévoit un début 2027 morose."
    },
    "thr": {
     "en": "Strike days in French care and public services, and new cost-of-living protests, could slow French clients' decisions and payments.",
@@ -282,9 +282,9 @@
    "s": -1,
    "fn": "fleet",
    "ch": {
-    "en": "Statbel counts 795 bankruptcies in transport and storage in the first eleven months, a record, and with Iran reporting more tankers mined near Hormuz, Brent still traded around €84.80 a barrel on 28 December.",
-    "nl": "Statbel telt in de eerste elf maanden 795 faillissementen in vervoer en opslag, een record, en terwijl Iran nieuwe tankers op mijnen meldt bij Hormuz, noteerde Brent op 28 december nog rond 84,80 euro per vat.",
-    "fr": "Statbel compte 795 faillites dans le transport et l'entreposage sur les onze premiers mois, un record, et alors que l'Iran signale de nouveaux pétroliers minés près d'Ormuz, le Brent s'échangeait encore vers 84,80 euros le baril le 28 décembre."
+    "en": "Statbel counts 795 bankruptcies in transport and storage in the first eleven months, a record, and after two more tankers were struck near Hormuz on 28 December, Brent stood at about €84.80 a barrel on 29 December.",
+    "nl": "Statbel telt in de eerste elf maanden 795 faillissementen in vervoer en opslag, een record, en nadat op 28 december opnieuw twee tankers werden geraakt bij Hormuz, noteerde Brent op 29 december rond 84,80 euro per vat.",
+    "fr": "Statbel compte 795 faillites dans le transport et l'entreposage sur les onze premiers mois, un record, et après deux nouveaux pétroliers touchés près d'Ormuz le 28 décembre, le Brent cotait environ 84,80 euros le baril le 29 décembre."
    },
    "op": {
     "en": "A clear fuel and index clause in rates, backed by route data, could turn cost increases into a fair, accepted price.",
@@ -340,11 +340,11 @@
   "industry": {
    "lv": 3,
    "s": -1,
-   "fn": "chg",
+   "fn": "cont",
    "ch": {
-    "en": "Manufacturing confidence slipped to -16.8 in December (NBB) after capacity utilisation of 73.1% in October, and the NBB notes that gas and electricity prices have climbed substantially since the summer.",
-    "nl": "Het vertrouwen in de industrie zakte tot -16,8 in december (NBB) na een bezettingsgraad van 73,1% in oktober, en de NBB stelt dat gas- en elektriciteitsprijzen sinds de zomer fors gestegen zijn.",
-    "fr": "La confiance dans l'industrie manufacturière a glissé à -16,8 en décembre (BNB) après un taux d'utilisation des capacités de 73,1 % en octobre, et la BNB relève une nette hausse des prix du gaz et de l'électricité depuis l'été."
+    "en": "Manufacturing confidence slipped to -16.8 in December (NBB), and on 24 December military intelligence warned defence firms such as FN Herstal of an imminent risk of arson or drone sabotage.",
+    "nl": "Het vertrouwen in de verwerkende nijverheid zakte in december naar -16,8 (NBB), en op 24 december waarschuwde de militaire inlichtingendienst defensiebedrijven zoals FN Herstal voor een acuut risico op sabotage met brandstichting of drones.",
+    "fr": "La confiance dans l'industrie manufacturière a reculé à -16,8 en décembre (BNB), et le 24 décembre le renseignement militaire a averti des entreprises de défense comme FN Herstal d'un risque imminent de sabotage par incendie ou drone."
    },
    "op": {
     "en": "Efficient energy use and capacity that could be steered towards defence, data-centre or grid work could become a real edge when demand returns.",
@@ -399,20 +399,6 @@
   }
  },
  "local": [
-  {
-   "rg": "wal",
-   "lv": 1,
-   "sec": [
-    "transport",
-    "hospitality",
-    "prof"
-   ],
-   "x": {
-    "en": "Police unions slowed traffic to Charleroi airport with a filter roadblock on 28 December, under a notice until 3 January; travellers could plan extra time.",
-    "nl": "Politievakbonden vertraagden op 28 december het verkeer naar de luchthaven van Charleroi met een filterblokkade, onder een aanzegging tot 3 januari; reizigers zouden extra tijd kunnen voorzien.",
-    "fr": "Les syndicats policiers ont ralenti l'accès à l'aéroport de Charleroi par un barrage filtrant le 28 décembre, sous préavis jusqu'au 3 janvier ; les voyageurs pourraient prévoir plus de temps."
-   }
-  },
   {
    "rg": "bru",
    "lv": 1,
@@ -486,10 +472,6 @@
    "u": "https://www.lalibre.be/dernieres-depeches/2026/12/20/le-programme-de-fidelite-de-carrefour-belgique-cible-dune-attaque-informatique-5MC37OV7A5EADDYOJAVWFJ2KRA/"
   },
   {
-   "t": "Archynewsy (Nieuwsblad, BRUZZ, Business AM): De Wever explored government revival over the holidays (28 Dec 2026)",
-   "u": "https://archynewsy.com/wever-reportedly-explored-secret-government-revival-holidays"
-  },
-  {
    "t": "Brussels Morning: soldiers join police for New Year security in Brussels (24 Dec 2026)",
    "u": "https://brusselsmorning.com/belgium-army-joins-684-callout-new-year-security-in-brussels-2026/107979/"
   },
@@ -498,12 +480,16 @@
    "u": "https://www.brusselstimes.com/2465095/wet-snow-brushes-the-high-fens-ahead-of-new-year"
   },
   {
-   "t": "Paris Match Belgique (Belga): police unions set up filter roadblock at Charleroi airport (28 Dec 2026)",
-   "u": "https://www.parismatch.be/actualites/2026/12/28/greve-a-laeroport-de-charleroi-les-syndicats-policiers-forment-un-barrage-filtrant-F6EI5DNIBFHYPP7WXLLZHMYWDQ/"
-  },
-  {
    "t": "Yahoo (Reuters): French-speaking region's government hit by major cybersecurity incident (28 Dec 2026)",
    "u": "https://www.yahoo.com/news/articles/belgiums-french-speaking-regions-government-073551259.html"
+  },
+  {
+   "t": "TV5MONDE (L'Echo, Le Soir): military intelligence warns defence firms of imminent sabotage threat (24 Dec 2026)",
+   "u": "https://information.tv5monde.com/international/belgique-les-renseignements-militaires-avertissent-des-entreprises-du-secteur-de-la-defense-de-menaces-imminentes-2850299"
+  },
+  {
+   "t": "Boursorama (AFP): Bercy gives four economists a new public-finance mission (28 Dec 2026)",
+   "u": "https://www.boursorama.com/actualite-economique/actualites/finances-publiques-bercy-confie-une-nouvelle-mission-a-quatre-economistes-7bed7d7bed420fd4b2189c4105c4d62c"
   }
  ],
  "levels": {
@@ -520,32 +506,32 @@
   "en": {
    "econ": "Statbel put December inflation at 5.15%, driven by energy (+34.97%), while core inflation eased to 2.38%; the smoothed health index passed the pivot index. The NBB sees growth at 0.8% in 2026 and 0.9% in 2027, and the ECB deposit rate has been 2.75% since 23 December.",
    "labour": "Statbel counted 10,719 bankruptcies in the first eleven months of 2026 (+1.5%), and UNIZO expects a record of about 11,800 for the year, with only 8% of small firms planning to hire. On 1 January pay on joint committee 200 is indexed by 4.35%, with the part above €4,000 gross indexed at 2%.",
-   "geo": "Iran's military says four tankers caught fire after hitting mines near Hormuz on 26 December, and UKMTO reported a tanker hit by a projectile off Khasab on 27 December; the claims are not independently confirmed. At home, HelloFresh reported on 26 December an AI-assisted breach of customer data, after bpost, FPS Finance, Carrefour, Argenta, Basware and the MR, and the French Community reported a major cyber incident on 27 December; Safeonweb advises checking unusual requests through a separate channel.",
-   "politics": "The De Wever government is in caretaker mode. De Wever is using the holiday truce to explore a restart and avoid early elections; according to Nieuwsblad and BRUZZ, Jan Jambon sounded out MR chairman Georges-Louis Bouchez, including on raising VAT from 21% to 22% to meet Vooruit's demands. Bouchez says he is open to restarting the same coalition, and the Chamber's Constitution committee meets on 6 January.",
+   "geo": "Two tankers were struck near Hormuz on 28 December and Iran refuses talks without sanctions relief, while US strikes on Havana's port added a new flashpoint. Brent holds near €84.80 a barrel. At home, the wave of data thefts and the warning to defence firms about sabotage keep security high on the agenda.",
+   "politics": "The government is in caretaker mode since its fall on 12 December. On 28 December De Wever sent Vooruit a revised budget table that softens the indexation measures and raises VAT on luxury goods to 22%; Vooruit has not formally rejected it. New elections remain possible.",
    "fiscal": "Provisional twelfths cover January to March, and passing the pivot index raises public wages, pensions and benefits by 2% in March. From 1 January companies must cooperate in consumer mediation and pay €250 per admissible case (€500 above €50,000). The NBB warns the deficit would widen from 4.7% of GDP in 2026 to 6.4% in 2029 without new measures.",
    "social": "No national strike affecting companies is announced this week; prison staff hold national actions on 28 and 29 December. The Skeyes air-traffic notice runs until 9 January. Social partners meet again on 6 January on wages.",
-   "fr": "France definitively adopted its 2027 budgets on 18 December. The CGT has a health and social care strike notice for 1 to 7 January, Solidaires a civil-service notice until 31 March, and cost-of-living protests are set to resume locally in January. INSEE expects persistent gloom in early 2027.",
-   "gl": "The ECB deposit rate has been 2.75% since 23 December and its staff see euro area inflation at 3.1% in 2027. Brent slipped about 0.1% to around €84.80 a barrel on 28 December, as hopes of direct US-Iran talks, rising US stocks and an expected 2027 surplus offset new tanker attacks."
+   "fr": "France adopted its 2027 budgets on 18 December. On 28 December Bercy asked four economists for reform ideas by February to bring the deficit to 5% of GDP in 2027. INSEE expects persistent gloom in early 2027.",
+   "gl": "Hormuz attacks and US strikes on Havana keep oil near €84.80 a barrel, up more than 48% this year. The ECB raised its deposit rate to 2.75% in December."
   },
   "nl": {
    "econ": "Statbel zette de inflatie in december op 5,15%, gedreven door energie (+34,97%), terwijl de kerninflatie daalde tot 2,38%; de afgevlakte gezondheidsindex overschreed de spilindex. De NBB ziet 0,8% groei in 2026 en 0,9% in 2027, en de ECB-depositorente bedraagt sinds 23 december 2,75%.",
    "labour": "Statbel telde 10.719 faillissementen in de eerste elf maanden van 2026 (+1,5%), en UNIZO verwacht voor het jaar een record van ongeveer 11.800, met slechts 8% van de kleine bedrijven die willen aanwerven. Op 1 januari worden de lonen in paritair comité 200 met 4,35% geïndexeerd, het deel boven 4.000 euro bruto met 2%.",
-   "geo": "Het Iraanse leger zegt dat op 26 december vier tankers in brand vlogen na een mijnontploffing bij Hormuz, en UKMTO meldde op 27 december een tanker die bij Khasab door een projectiel werd geraakt; de claims zijn niet onafhankelijk bevestigd. In eigen land meldde HelloFresh op 26 december een datalek met hulp van AI, na bpost, de FOD Financiën, Carrefour, Argenta, Basware en MR, en de Franse Gemeenschap meldde op 27 december een groot cyberincident; Safeonweb raadt aan ongewone vragen via een ander kanaal te controleren.",
-   "politics": "De regering-De Wever is in lopende zaken. De Wever benut het kerstreces om een doorstart af te tasten en vervroegde verkiezingen te vermijden; volgens Het Nieuwsblad en BRUZZ polste Jan Jambon MR-voorzitter Georges-Louis Bouchez, ook over een btw-verhoging van 21% naar 22% om Vooruit tegemoet te komen. Bouchez staat open voor een doorstart van dezelfde coalitie, en de Kamercommissie Grondwet vergadert op 6 januari.",
+   "geo": "Op 28 december werden twee tankers geraakt bij Hormuz en Iran weigert gesprekken zonder opheffing van sancties, terwijl Amerikaanse aanvallen op de haven van Havana een nieuwe brandhaard toevoegden. Brent blijft rond 84,80 euro per vat. In eigen land houden de golf van datadiefstallen en de waarschuwing aan defensiebedrijven voor sabotage veiligheid hoog op de agenda.",
+   "politics": "De regering is in lopende zaken sinds haar val op 12 december. Op 28 december bezorgde De Wever Vooruit een herziene begrotingstabel die de indexmaatregelen verzacht en de btw op luxegoederen optrekt naar 22%; Vooruit heeft die nog niet formeel afgewezen. Nieuwe verkiezingen blijven mogelijk.",
    "fiscal": "Voorlopige twaalfden dekken januari tot maart, en door de overschreden spilindex stijgen ambtenarenlonen, pensioenen en uitkeringen in maart met 2%. Vanaf 1 januari moeten bedrijven meewerken aan consumentenbemiddeling en 250 euro per ontvankelijk dossier betalen (500 euro boven 50.000 euro). De NBB waarschuwt dat het tekort zonder nieuwe maatregelen oploopt van 4,7% van het bbp in 2026 naar 6,4% in 2029.",
    "social": "Er is deze week geen nationale staking aangekondigd die bedrijven raakt; het gevangenispersoneel voert op 28 en 29 december nationale acties. De stakingsaanzegging bij Skeyes loopt tot 9 januari. De sociale partners overleggen op 6 januari opnieuw over de lonen.",
-   "fr": "Frankrijk keurde op 18 december definitief zijn begrotingen voor 2027 goed. De CGT heeft een stakingsaanzegging in zorg en welzijn van 1 tot 7 januari, Solidaires een voor de overheidsdiensten tot 31 maart, en koopkrachtprotesten hernemen in januari plaatselijk. INSEE verwacht begin 2027 aanhoudende somberheid.",
-   "gl": "De depositorente van de ECB bedraagt sinds 23 december 2,75% en haar economen zien de inflatie in de eurozone op 3,1% in 2027. Brent zakte op 28 december met ongeveer 0,1% tot rond 84,80 euro per vat, omdat hoop op rechtstreekse gesprekken tussen de VS en Iran, stijgende Amerikaanse voorraden en een verwacht overschot in 2027 de nieuwe aanvallen op tankers compenseerden."
+   "fr": "Frankrijk keurde op 18 december zijn begrotingen voor 2027 goed. Op 28 december vroeg Bercy vier economisten om tegen februari hervormingsideeën om het tekort in 2027 naar 5% van het bbp te brengen. INSEE verwacht begin 2027 aanhoudende somberheid.",
+   "gl": "Aanvallen bij Hormuz en Amerikaanse aanvallen op Havana houden olie rond 84,80 euro per vat, meer dan 48% hoger dan begin dit jaar. De ECB trok haar depositorente in december op tot 2,75%."
   },
   "fr": {
    "econ": "Statbel a chiffré l'inflation de décembre à 5,15 %, tirée par l'énergie (+34,97 %), tandis que l'inflation sous-jacente a reculé à 2,38 % ; l'indice santé lissé a dépassé l'indice-pivot. La BNB prévoit 0,8 % de croissance en 2026 et 0,9 % en 2027, et le taux de dépôt de la BCE est de 2,75 % depuis le 23 décembre.",
    "labour": "Statbel a compté 10 719 faillites sur les onze premiers mois de 2026 (+1,5 %), et l'UNIZO s'attend à un record d'environ 11 800 sur l'année, seuls 8 % des petites entreprises prévoyant d'embaucher. Le 1er janvier, les salaires de la commission paritaire 200 sont indexés de 4,35 %, la part au-delà de 4 000 euros bruts de 2 %.",
-   "geo": "L'armée iranienne affirme que quatre pétroliers ont pris feu après avoir heurté des mines près d'Ormuz le 26 décembre, et l'UKMTO a signalé un pétrolier touché par un projectile au large de Khasab le 27 décembre ; ces affirmations ne sont pas confirmées de source indépendante. En Belgique, HelloFresh a signalé le 26 décembre une fuite de données clients assistée par l'IA, après bpost, le SPF Finances, Carrefour, Argenta, Basware et le MR, et la Fédération Wallonie-Bruxelles a annoncé un incident informatique majeur le 27 décembre ; Safeonweb conseille de vérifier toute demande inhabituelle par un autre canal.",
-   "politics": "Le gouvernement De Wever est en affaires courantes. Bart De Wever profite de la trêve des fêtes pour explorer une relance et éviter des élections anticipées ; selon Het Nieuwsblad et BRUZZ, Jan Jambon a sondé le président du MR Georges-Louis Bouchez, notamment sur une hausse de la TVA de 21 % à 22 % pour répondre aux exigences de Vooruit. Bouchez se dit ouvert à une relance de la même coalition, et la commission Constitution de la Chambre se réunit le 6 janvier.",
+   "geo": "Deux pétroliers ont été touchés près d'Ormuz le 28 décembre et l'Iran refuse de négocier sans levée des sanctions, tandis que les frappes américaines sur le port de La Havane ajoutent un nouveau foyer de tension. Le Brent se maintient vers 84,80 euros le baril. En Belgique, la vague de vols de données et l'alerte aux entreprises de défense sur des risques de sabotage maintiennent la sécurité en tête de l'agenda.",
+   "politics": "Le gouvernement est en affaires courantes depuis sa chute le 12 décembre. Le 28 décembre, De Wever a soumis à Vooruit un tableau budgétaire revu qui adoucit les mesures sur l'indexation et porte la TVA sur les produits de luxe à 22 % ; Vooruit ne l'a pas encore formellement rejeté. De nouvelles élections restent possibles.",
    "fiscal": "Les douzièmes provisoires couvrent janvier à mars, et le dépassement de l'indice-pivot augmente de 2 % en mars les salaires publics, pensions et allocations. Dès le 1er janvier, les entreprises doivent coopérer à la médiation des consommateurs et payer 250 euros par dossier recevable (500 euros au-delà de 50 000 euros). La BNB prévient que le déficit passerait de 4,7 % du PIB en 2026 à 6,4 % en 2029 sans nouvelles mesures.",
    "social": "Aucune grève nationale touchant les entreprises n'est annoncée cette semaine ; le personnel pénitentiaire mène des actions nationales les 28 et 29 décembre. Le préavis chez Skeyes court jusqu'au 9 janvier. Les partenaires sociaux se revoient le 6 janvier sur les salaires.",
-   "fr": "La France a définitivement adopté ses budgets 2027 le 18 décembre. La CGT a déposé un préavis dans la santé et l'action sociale du 1er au 7 janvier, Solidaires un préavis dans la fonction publique jusqu'au 31 mars, et des manifestations sur le pouvoir d'achat doivent reprendre localement en janvier. L'INSEE prévoit une morosité persistante début 2027.",
-   "gl": "Le taux de dépôt de la BCE est de 2,75 % depuis le 23 décembre et ses services prévoient une inflation de 3,1 % en 2027 dans la zone euro. Le Brent a cédé environ 0,1 % à quelque 84,80 euros le baril le 28 décembre, l'espoir de pourparlers directs entre les États-Unis et l'Iran, la hausse des stocks américains et un excédent attendu en 2027 compensant les nouvelles attaques de pétroliers."
+   "fr": "La France a adopté ses budgets 2027 le 18 décembre. Le 28 décembre, Bercy a demandé à quatre économistes des pistes de réformes d'ici février pour ramener le déficit à 5 % du PIB en 2027. L'INSEE prévoit une morosité persistante début 2027.",
+   "gl": "Les attaques près d'Ormuz et les frappes américaines sur La Havane maintiennent le pétrole vers 84,80 euros le baril, en hausse de plus de 48 % cette année. La BCE a relevé son taux de dépôt à 2,75 % en décembre."
   }
  },
  "sources": [
@@ -574,20 +560,20 @@
    "u": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
   },
   {
-   "t": "ECB: euro reference rate, 1 EUR = 1.0695 USD (24 Dec 2026)",
-   "u": "https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf"
+   "t": "ECB: euro reference rate, 1 EUR = 1.0677 USD (28 Dec 2026)",
+   "u": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
   },
   {
    "t": "INSEE: Note de conjoncture, Embellie passagère, morosité persistante (16 Dec 2026)",
    "u": "https://www.insee.fr/fr/statistiques/9204385?sommaire=9204521"
   },
   {
-   "t": "Business Recorder (Reuters): Brent futures edge lower as hopes of US-Iran talks offset tanker attacks (28 Dec 2026)",
-   "u": "https://www.brecorder.com/news/40455589/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks"
+   "t": "Business Recorder (Reuters): Oil edges up as Hormuz attacks stoke supply concern (29 Dec 2026)",
+   "u": "https://www.brecorder.com/news/40455779/oil-edges-up-as-hormuz-attacks-stoke-supply-concern"
   },
   {
-   "t": "L'Avenir (Belga): prison strike Monday and Tuesday, minimum service requisitioned (28 Dec 2026)",
-   "u": "https://www.lavenir.net/actu/belgique/2026/12/28/greve-dans-les-prisons-ce-lundi-une-trentaine-de-requisitions-parmi-le-personnel-pour-assurer-le-service-minimum-4YQF6RNP7BCQHOMYTKGACSZDIM/"
+   "t": "L'Avenir (Belga): De Wever tries to relaunch Arizona with a new proposal to Vooruit (28 Dec 2026)",
+   "u": "https://www.lavenir.net/actu/belgique/politique/2026/12/28/chute-du-gouvernement-bart-de-wever-tente-de-relancer-larizona-et-soumet-une-nouvelle-proposition-a-vooruit-WIYDJRPLXJGV5LOOV7O7ASSO3M/"
   }
  ]
 }
