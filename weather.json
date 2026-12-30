@@ -1,24 +1,24 @@
 {
  "v": 5,
- "asof": "2026-12-30T05:43:54Z",
+ "asof": "2026-12-30T11:41:52Z",
  "region": "BE",
  "headline": {
-  "en": "Storm warning on politics, fiscal security and geopolitics: after Vooruit's no to De Wever's budget, the MR is preparing for early elections, Nagelmackers confirmed a cyberattack and another tanker was hit near Hormuz on 30 December.",
-  "nl": "Stormwaarschuwing voor politiek, fiscale zekerheid en geopolitiek: na het nee van Vooruit aan de begroting van De Wever bereidt de MR zich voor op vervroegde verkiezingen, Nagelmackers bevestigde een cyberaanval en op 30 december werd opnieuw een tanker geraakt bij Hormuz.",
-  "fr": "Alerte tempête sur la politique, la sécurité fiscale et la géopolitique : après le non de Vooruit au budget de De Wever, le MR se prépare à des élections anticipées, Nagelmackers a confirmé une cyberattaque et un nouveau pétrolier a été touché près d'Ormuz le 30 décembre."
+  "en": "Storm warning on politics, fiscal security and geopolitics: no budget deal after Vooruit's no, Nagelmackers' online banking is still partly down, Beobank paused instant payments and new attacks near Hormuz hit a Qatari LNG carrier.",
+  "nl": "Stormwaarschuwing voor politiek, fiscale zekerheid en geopolitiek: geen begrotingsakkoord na het nee van Vooruit, het onlinebankieren van Nagelmackers ligt nog deels plat, Beobank pauzeerde instantbetalingen en nieuwe aanvallen bij Hormuz troffen een Qatarese lng-tanker.",
+  "fr": "Alerte tempête sur la politique, la sécurité fiscale et la géopolitique : pas d'accord budgétaire après le non de Vooruit, la banque en ligne de Nagelmackers reste en partie coupée, Beobank a suspendu les paiements instantanés et de nouvelles attaques près d'Ormuz ont touché un méthanier qatari."
  },
  "climate": {
   "geo": {
    "lv": 3,
    "be": {
-    "en": "Nagelmackers confirmed on 29 December a cyberattack on two servers and keeps online and mobile banking off while cards still work; Degroof Petercam went offline as a precaution and NIBC, with about 70,000 Belgian savers, had login problems, after earlier data thefts at bpost and FPS Finance.",
-    "nl": "Nagelmackers bevestigde op 29 december een cyberaanval op twee servers en houdt internet- en mobiel bankieren uit terwijl kaarten blijven werken; Degroof Petercam ging uit voorzorg offline en NIBC, met ongeveer 70.000 Belgische spaarders, had aanmeldproblemen, na eerdere datadiefstallen bij bpost en de FOD Financiën.",
-    "fr": "Nagelmackers a confirmé le 29 décembre une cyberattaque sur deux serveurs et garde la banque en ligne et mobile coupée, les cartes restant utilisables ; Degroof Petercam s'est mise hors ligne par précaution et NIBC, qui compte environ 70 000 épargnants belges, a connu des problèmes de connexion, après les vols de données chez bpost et au SPF Finances."
+    "en": "On 30 December Nagelmackers' online and mobile banking was still partly down, with cards working and no client data leak found so far; Degroof Petercam remains offline as a precaution, Beobank paused instant payments and Delen and Van Breda limited online services.",
+    "nl": "Op 30 december lag het internet- en mobiel bankieren van Nagelmackers nog deels plat, terwijl kaarten werken en tot nu toe geen lek van klantgegevens werd vastgesteld; Degroof Petercam blijft uit voorzorg offline, Beobank pauzeerde instantbetalingen en Delen en Van Breda beperkten hun onlinediensten.",
+    "fr": "Le 30 décembre, la banque en ligne et mobile de Nagelmackers restait en partie coupée, les cartes fonctionnant et aucune fuite de données clients n'ayant été constatée à ce stade ; Degroof Petercam reste hors ligne par précaution, Beobank a suspendu les paiements instantanés et Delen et Van Breda ont limité leurs services en ligne."
    },
    "gl": {
-    "en": "At least nine ships have been attacked around Hormuz since 24 December, and early on 30 December another tanker was hit and caught fire; Iran refuses talks until US sanctions and the naval blockade end, and Brent stood near €84.40 a barrel on 29 December.",
-    "nl": "Sinds 24 december werden rond Hormuz minstens negen schepen aangevallen, en vroeg op 30 december werd opnieuw een tanker geraakt die in brand vloog; Iran weigert gesprekken zolang de Amerikaanse sancties en zeeblokkade niet verdwijnen, en Brent noteerde op 29 december rond 84,40 euro per vat.",
-    "fr": "Au moins neuf navires ont été attaqués autour d'Ormuz depuis le 24 décembre et, tôt le 30 décembre, un nouveau pétrolier a été touché et a pris feu ; l'Iran refuse toute discussion tant que les sanctions et le blocus naval américains ne sont pas levés, et le Brent cotait environ 84,40 euros le baril le 29 décembre."
+    "en": "Attacks around Hormuz continued on 30 December, damaging a Qatari LNG carrier, and the Houthis told shipping to cancel voyages to seven Saudi ports; Iran refuses talks until US sanctions and the naval blockade end, while Brent eased to about €82.90 a barrel.",
+    "nl": "De aanvallen rond Hormuz gingen op 30 december door en beschadigden een Qatarese lng-tanker, en de Houthi's droegen de scheepvaart op reizen naar zeven Saudische havens te annuleren; Iran weigert gesprekken zolang de Amerikaanse sancties en zeeblokkade niet verdwijnen, terwijl Brent zakte tot ongeveer 82,90 euro per vat.",
+    "fr": "Les attaques autour d'Ormuz se sont poursuivies le 30 décembre, endommageant un méthanier qatari, et les Houthis ont enjoint aux navires d'annuler les escales dans sept ports saoudiens ; l'Iran refuse toute discussion tant que les sanctions et le blocus naval américains ne sont pas levés, tandis que le Brent a reculé vers 82,90 euros le baril."
    }
   },
   "social": {
@@ -37,9 +37,9 @@
     "fr": "L'inflation est montée à 5,15 % en décembre, avec une énergie plus chère de 34,97 % et une inflation sous-jacente de 2,38 %, et l'indice santé lissé a dépassé l'indice-pivot (Statbel, 23 décembre) ; la BNB prévoit une croissance de 0,8 % en 2026 et de 0,9 % en 2027, et la confiance des chefs d'entreprise était de -12,4 en décembre."
    },
    "gl": {
-    "en": "The ECB deposit rate has been 2.75% since 23 December, and ECB staff see euro area inflation at 3.1% in 2027 and growth at 1.4%; Brent is up more than 48% this year and held near €84.40 a barrel on 29 December.",
-    "nl": "De depositorente van de ECB bedraagt sinds 23 december 2,75%, en de ECB-economen zien de inflatie in de eurozone op 3,1% in 2027 en de groei op 1,4%; Brent staat dit jaar meer dan 48% hoger en bleef op 29 december rond 84,40 euro per vat.",
-    "fr": "Le taux de dépôt de la BCE est de 2,75 % depuis le 23 décembre, et les services de la BCE prévoient une inflation de 3,1 % en 2027 dans la zone euro et une croissance de 1,4 % ; le Brent a pris plus de 48 % cette année et se maintenait vers 84,40 euros le baril le 29 décembre."
+    "en": "The ECB deposit rate has been 2.75% since 23 December, and ECB staff see euro area inflation at 3.1% in 2027 and growth at 1.4%; Brent is up more than 48% this year and held near €82.90 a barrel on 30 December. European gas fell below €64 per MWh on 30 December, its lowest since August but still more than double last year.",
+    "nl": "De depositorente van de ECB bedraagt sinds 23 december 2,75%, en de ECB-economen zien de inflatie in de eurozone op 3,1% in 2027 en de groei op 1,4%; Brent staat dit jaar meer dan 48% hoger en bleef op 30 december rond 82,90 euro per vat. Europees gas zakte op 30 december onder 64 euro per MWh, het laagste peil sinds augustus maar nog altijd meer dan het dubbele van vorig jaar.",
+    "fr": "Le taux de dépôt de la BCE est de 2,75 % depuis le 23 décembre, et les services de la BCE prévoient une inflation de 3,1 % en 2027 dans la zone euro et une croissance de 1,4 % ; le Brent a pris plus de 48 % cette année et se maintenait vers 82,90 euros le baril le 30 décembre. Le gaz européen est passé sous 64 euros le MWh le 30 décembre, au plus bas depuis août mais toujours plus du double de l'an dernier."
    }
   },
   "fiscal": {
@@ -129,9 +129,9 @@
     "other": 0
    },
    "brief": {
-    "en": "Nagelmackers confirms cyberattack, online banking off; another tanker hit near Hormuz; Brent near €84.40.",
-    "nl": "Nagelmackers bevestigt cyberaanval, onlinebankieren uit; opnieuw tanker geraakt bij Hormuz; Brent rond 84,40 euro.",
-    "fr": "Nagelmackers confirme une cyberattaque, banque en ligne coupée ; nouveau pétrolier touché près d'Ormuz ; Brent vers 84,40 euros."
+    "en": "Nagelmackers still partly offline, Beobank pauses instant payments; Hormuz attacks hit a Qatari LNG carrier.",
+    "nl": "Nagelmackers nog deels offline, Beobank pauzeert instantbetalingen; aanvallen bij Hormuz treffen Qatarese lng-tanker.",
+    "fr": "Nagelmackers encore en partie hors ligne, Beobank suspend les paiements instantanés ; un méthanier qatari touché près d'Ormuz."
    },
    "thr": {
     "en": "Bank outages could delay incoming and outgoing payments at short notice, while stolen ID, tax and customer data feed credible phishing, fake invoices and requests for new bank details, and new tanker attacks could lift fuel prices again.",
@@ -282,9 +282,9 @@
    "s": -1,
    "fn": "fleet",
    "ch": {
-    "en": "Statbel counts a record 795 bankruptcies in transport and storage in eleven months, Brent held near €84.40 a barrel on 29 December, and from 1 January the flight tax on trips over 500 km rises from €5 to €7 while Ryanair cuts seats in Belgium.",
-    "nl": "Statbel telt in elf maanden een record van 795 faillissementen in vervoer en opslag, Brent bleef op 29 december rond 84,40 euro per vat, en vanaf 1 januari stijgt de vliegtaks op reizen boven 500 km van 5 naar 7 euro terwijl Ryanair stoelen in België schrapt.",
-    "fr": "Statbel compte un record de 795 faillites dans le transport et l'entreposage en onze mois, le Brent se maintenait vers 84,40 euros le baril le 29 décembre, et dès le 1er janvier la taxe d'embarquement au-delà de 500 km passe de 5 à 7 euros tandis que Ryanair réduit ses sièges en Belgique."
+    "en": "Statbel counts a record 795 bankruptcies in transport and storage in eleven months, Brent held near €82.90 a barrel on 30 December, and from 1 January the flight tax on trips over 500 km rises from €5 to €7 while Ryanair cuts seats in Belgium.",
+    "nl": "Statbel telt in elf maanden een record van 795 faillissementen in vervoer en opslag, Brent bleef op 30 december rond 82,90 euro per vat, en vanaf 1 januari stijgt de vliegtaks op reizen boven 500 km van 5 naar 7 euro terwijl Ryanair stoelen in België schrapt.",
+    "fr": "Statbel compte un record de 795 faillites dans le transport et l'entreposage en onze mois, le Brent se maintenait vers 82,90 euros le baril le 30 décembre, et dès le 1er janvier la taxe d'embarquement au-delà de 500 km passe de 5 à 7 euros tandis que Ryanair réduit ses sièges en Belgique."
    },
    "op": {
     "en": "A clear fuel and index clause in rates, backed by route data, could turn cost increases into a fair, accepted price.",
@@ -416,6 +416,14 @@
  ],
  "sector_sources": [
   {
+   "t": "ITdaily: Nagelmackers cyber incident still not resolved, no client data leaked (30 Dec 2026)",
+   "u": "https://itdaily.fr/nouvelles/securite/cyberincident-nagelmackers-banque-en-ligne/"
+  },
+  {
+   "t": "ITdaily: Nagelmackers and Degroof Petercam offline, Beobank pauses instant payments (29 Dec 2026)",
+   "u": "https://itdaily.com/news/security/nagelmackers-degroof-petercam-offline/"
+  },
+  {
    "t": "La Libre (Belga): HelloFresh hit by cyberattack, hackers used AI (26 Dec 2026)",
    "u": "https://www.lalibre.be/economie/entreprises-startup/2026/12/26/hellofresh-a-son-tour-victime-dune-cyberattaque-les-pirates-ont-utilise-lintelligence-artificielle-LYQMQZQ4G5D3TEBXOZGTOHXM7Y/"
   },
@@ -440,16 +448,8 @@
    "u": "https://www.boursorama.com/actualite-economique/actualites/finances-publiques-bercy-confie-une-nouvelle-mission-a-quatre-economistes-7bed7d7bed420fd4b2189c4105c4d62c"
   },
   {
-   "t": "Business AM: cyberattack hits Nagelmackers, online and mobile banking temporarily off (29 Dec 2026)",
-   "u": "https://businessam.be/cyberaanval-treft-nagelmackers-mobiel-en-internetbankieren-tijdelijk-uitgeschakeld/"
-  },
-  {
    "t": "Business AM: Belgian flight tax rises to €7 from 1 January for flights over 500 km (29 Dec 2026)",
    "u": "https://businessam.be/belgische-vliegtaks-stijgt-vanaf-1-januari-naar-7-euro-voor-vluchten-langer-dan-500-kilometer/"
-  },
-  {
-   "t": "Business AM: MR says it is ready to run lists in Flanders too if early elections come (29 Dec 2026)",
-   "u": "https://businessam.be/mr-zegt-klaar-te-zijn-om-bij-vervroegde-verkiezingen-ook-in-vlaanderen-kieslijsten-in-te-dienen/"
   }
  ],
  "levels": {
@@ -466,32 +466,32 @@
   "en": {
    "econ": "Statbel put December inflation at 5.15%, driven by energy (+34.97%), while core inflation eased to 2.38%; the smoothed health index passed the pivot index. The NBB sees growth at 0.8% in 2026 and 0.9% in 2027, and the ECB deposit rate has been 2.75% since 23 December.",
    "labour": "Statbel counted 10,719 bankruptcies in the first eleven months of 2026 (+1.5%), and UNIZO expects a record of about 11,800 for the year, with only 8% of small firms planning to hire. On 1 January pay on joint committee 200 is indexed by 4.35%, with the part above €4,000 gross indexed at 2%.",
-   "geo": "At least nine ships have been attacked around Hormuz since 24 December and another tanker was hit early on 30 December; Iran refuses talks without sanctions relief. Brent held near €84.40 a barrel on 29 December. At home, Nagelmackers confirmed a cyberattack on two servers and keeps online banking off, Degroof Petercam went offline as a precaution, and earlier data thefts keep phishing risk high.",
+   "geo": "Attacks around Hormuz continued on 30 December: a Qatari LNG carrier was damaged and the Houthis told ships to cancel voyages to seven Saudi ports, while Iran refuses talks without sanctions relief. Brent eased to about €82.90 a barrel. At home, Nagelmackers' online banking is still partly down with no client data leak found so far, Degroof Petercam stays offline, Beobank paused instant payments and earlier data thefts keep phishing risk high.",
    "politics": "The government is in caretaker mode since its fall on 12 December. On 29 December Vooruit rejected De Wever's revised budget (VAT from 21% to 22%, softer indexation cuts) as still too hard on purchasing power and care, and the MR said it is ready for early elections. Elections first need a declaration on revising the constitution; the Chamber committee on it meets on 6 January.",
    "fiscal": "Provisional twelfths cover January to March, and passing the pivot index raises public wages, pensions and benefits by 2% in March. On 1 January the flight tax on trips over 500 km rises from €5 to €7 and companies must join consumer mediation, paying €250 per admissible case (€500 above €50,000). The NBB warns the deficit would widen from 4.7% of GDP in 2026 to 6.4% in 2029 without new measures.",
    "social": "No national strike affecting companies is announced for the coming days or early January. The Skeyes air-traffic notice runs until 9 January without a set strike day. Social partners meet again on 6 January on wages.",
    "fr": "France adopted its 2027 budgets on 18 December. On 28 December Bercy asked four economists for reform ideas by February to bring the deficit to 5% of GDP in 2027. INSEE expects persistent gloom in early 2027.",
-   "gl": "Fresh tanker attacks around Hormuz and US strikes on Havana keep oil near €84.40 a barrel, up more than 48% this year. The ECB raised its deposit rate to 2.75% in December."
+   "gl": "Fresh tanker attacks around Hormuz and US strikes on Havana keep oil near €82.90 a barrel, up more than 48% this year. The ECB raised its deposit rate to 2.75% in December."
   },
   "nl": {
    "econ": "Statbel zette de inflatie in december op 5,15%, gedreven door energie (+34,97%), terwijl de kerninflatie daalde tot 2,38%; de afgevlakte gezondheidsindex overschreed de spilindex. De NBB ziet 0,8% groei in 2026 en 0,9% in 2027, en de ECB-depositorente bedraagt sinds 23 december 2,75%.",
    "labour": "Statbel telde 10.719 faillissementen in de eerste elf maanden van 2026 (+1,5%), en UNIZO verwacht voor het jaar een record van ongeveer 11.800, met slechts 8% van de kleine bedrijven die willen aanwerven. Op 1 januari worden de lonen in paritair comité 200 met 4,35% geïndexeerd, het deel boven 4.000 euro bruto met 2%.",
-   "geo": "Sinds 24 december werden rond Hormuz minstens negen schepen aangevallen en vroeg op 30 december werd opnieuw een tanker geraakt; Iran weigert gesprekken zonder opheffing van sancties. Brent bleef op 29 december rond 84,40 euro per vat. In eigen land bevestigde Nagelmackers een cyberaanval op twee servers en houdt het onlinebankieren uit, ging Degroof Petercam uit voorzorg offline, en houden eerdere datadiefstallen het phishingrisico hoog.",
+   "geo": "De aanvallen rond Hormuz gingen op 30 december door: een Qatarese lng-tanker raakte beschadigd en de Houthi's droegen schepen op reizen naar zeven Saudische havens te annuleren, terwijl Iran gesprekken zonder opheffing van sancties weigert. Brent zakte tot ongeveer 82,90 euro per vat. In eigen land ligt het onlinebankieren van Nagelmackers nog deels plat zonder vastgesteld lek van klantgegevens, blijft Degroof Petercam offline, pauzeerde Beobank instantbetalingen en houden eerdere datadiefstallen het phishingrisico hoog.",
    "politics": "De regering is in lopende zaken sinds haar val op 12 december. Op 29 december wees Vooruit de herziene begroting van De Wever (btw van 21% naar 22%, zachtere indexingrepen) af als nog te hard voor koopkracht en zorg, en de MR zei klaar te zijn voor vervroegde verkiezingen. Verkiezingen vereisen eerst een verklaring tot herziening van de grondwet; de Kamercommissie daarover vergadert op 6 januari.",
    "fiscal": "Voorlopige twaalfden dekken januari tot maart, en door de overschreden spilindex stijgen ambtenarenlonen, pensioenen en uitkeringen in maart met 2%. Op 1 januari stijgt de vliegtaks op reizen boven 500 km van 5 naar 7 euro en moeten bedrijven meewerken aan consumentenbemiddeling, aan 250 euro per ontvankelijk dossier (500 euro boven 50.000 euro). De NBB waarschuwt dat het tekort zonder nieuwe maatregelen oploopt van 4,7% van het bbp in 2026 naar 6,4% in 2029.",
    "social": "Er is geen nationale staking aangekondigd die bedrijven raakt, niet de komende dagen en niet begin januari. De stakingsaanzegging bij Skeyes loopt tot 9 januari, zonder vastgelegde stakingsdag. De sociale partners overleggen op 6 januari opnieuw over de lonen.",
    "fr": "Frankrijk keurde op 18 december zijn begrotingen voor 2027 goed. Op 28 december vroeg Bercy vier economisten om tegen februari hervormingsideeën om het tekort in 2027 naar 5% van het bbp te brengen. INSEE verwacht begin 2027 aanhoudende somberheid.",
-   "gl": "Nieuwe aanvallen op tankers rond Hormuz en Amerikaanse aanvallen op Havana houden olie rond 84,40 euro per vat, meer dan 48% hoger dan begin dit jaar. De ECB trok haar depositorente in december op tot 2,75%."
+   "gl": "Nieuwe aanvallen op tankers rond Hormuz en Amerikaanse aanvallen op Havana houden olie rond 82,90 euro per vat, meer dan 48% hoger dan begin dit jaar. De ECB trok haar depositorente in december op tot 2,75%."
   },
   "fr": {
    "econ": "Statbel a chiffré l'inflation de décembre à 5,15 %, tirée par l'énergie (+34,97 %), tandis que l'inflation sous-jacente a reculé à 2,38 % ; l'indice santé lissé a dépassé l'indice-pivot. La BNB prévoit 0,8 % de croissance en 2026 et 0,9 % en 2027, et le taux de dépôt de la BCE est de 2,75 % depuis le 23 décembre.",
    "labour": "Statbel a compté 10 719 faillites sur les onze premiers mois de 2026 (+1,5 %), et l'UNIZO s'attend à un record d'environ 11 800 sur l'année, seuls 8 % des petites entreprises prévoyant d'embaucher. Le 1er janvier, les salaires de la commission paritaire 200 sont indexés de 4,35 %, la part au-delà de 4 000 euros bruts de 2 %.",
-   "geo": "Au moins neuf navires ont été attaqués autour d'Ormuz depuis le 24 décembre et un nouveau pétrolier a été touché tôt le 30 décembre ; l'Iran refuse de négocier sans levée des sanctions. Le Brent se maintenait vers 84,40 euros le baril le 29 décembre. En Belgique, Nagelmackers a confirmé une cyberattaque sur deux serveurs et garde la banque en ligne coupée, Degroof Petercam s'est mise hors ligne par précaution, et les vols de données antérieurs maintiennent un risque élevé d'hameçonnage.",
+   "geo": "Les attaques autour d'Ormuz se sont poursuivies le 30 décembre : un méthanier qatari a été endommagé et les Houthis ont enjoint aux navires d'annuler les escales dans sept ports saoudiens, tandis que l'Iran refuse de négocier sans levée des sanctions. Le Brent a reculé vers 82,90 euros le baril. En Belgique, la banque en ligne de Nagelmackers reste en partie coupée sans fuite de données clients constatée, Degroof Petercam reste hors ligne, Beobank a suspendu les paiements instantanés et les vols de données antérieurs maintiennent un risque élevé d'hameçonnage.",
    "politics": "Le gouvernement est en affaires courantes depuis sa chute le 12 décembre. Le 29 décembre, Vooruit a rejeté le budget revu de De Wever (TVA de 21 % à 22 %, indexation moins touchée), jugé encore trop dur pour le pouvoir d'achat et les soins, et le MR s'est dit prêt pour des élections anticipées. Des élections supposent d'abord une déclaration de révision de la Constitution ; la commission de la Chambre s'y penche le 6 janvier.",
    "fiscal": "Les douzièmes provisoires couvrent janvier à mars, et le dépassement de l'indice-pivot augmente de 2 % en mars les salaires publics, pensions et allocations. Le 1er janvier, la taxe d'embarquement au-delà de 500 km passe de 5 à 7 euros et les entreprises doivent coopérer à la médiation des consommateurs, à 250 euros par dossier recevable (500 euros au-delà de 50 000 euros). La BNB prévient que le déficit passerait de 4,7 % du PIB en 2026 à 6,4 % en 2029 sans nouvelles mesures.",
    "social": "Aucune grève nationale touchant les entreprises n'est annoncée pour les prochains jours ni pour début janvier. Le préavis chez Skeyes court jusqu'au 9 janvier, sans journée de grève fixée. Les partenaires sociaux se revoient le 6 janvier sur les salaires.",
    "fr": "La France a adopté ses budgets 2027 le 18 décembre. Le 28 décembre, Bercy a demandé à quatre économistes des pistes de réformes d'ici février pour ramener le déficit à 5 % du PIB en 2027. L'INSEE prévoit une morosité persistante début 2027.",
-   "gl": "De nouvelles attaques de pétroliers autour d'Ormuz et les frappes américaines sur La Havane maintiennent le pétrole vers 84,40 euros le baril, en hausse de plus de 48 % cette année. La BCE a relevé son taux de dépôt à 2,75 % en décembre."
+   "gl": "De nouvelles attaques de pétroliers autour d'Ormuz et les frappes américaines sur La Havane maintiennent le pétrole vers 82,90 euros le baril, en hausse de plus de 48 % cette année. La BCE a relevé son taux de dépôt à 2,75 % en décembre."
   }
  },
  "sources": [
@@ -521,7 +521,7 @@
   },
   {
    "t": "ECB: euro reference rate, 1 EUR = 1.0662 USD (29 Dec 2026)",
-   "u": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html"
+   "u": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
   },
   {
    "t": "INSEE: Note de conjoncture, Embellie passagère, morosité persistante (16 Dec 2026)",
@@ -532,8 +532,8 @@
    "u": "https://www.lalibre.be/belgique/politique-belge/2026/12/29/chute-du-gouvernement-vooruit-rejette-la-nouvelle-proposition-de-budget-de-de-wever-ERSBGZJPUVHWFKPELOKIIVUCD4/"
   },
   {
-   "t": "OilPrice: oil prices rise as fresh tanker attacks rock the Strait of Hormuz (29 Dec 2026)",
-   "u": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html"
+   "t": "Eastern Herald: Brent crude on US stock build and Houthi threats (30 Dec 2026)",
+   "u": "https://easternherald.com/market/brent-crude-oil-price-december-30-2026-us-crude-build-houthi-saudi/"
   }
  ]
 }
