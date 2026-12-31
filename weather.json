@@ -1,24 +1,24 @@
 {
  "v": 5,
- "asof": "2026-12-31T05:42:28Z",
+ "asof": "2026-12-31T11:42:48Z",
  "region": "BE",
  "headline": {
-  "en": "Storm warning on politics, fiscal security and geopolitics: Vooruit steers towards elections, Nagelmackers' online banking is still partly down and Houthi strikes on Saudi Arabia lifted oil again on 31 December.",
-  "nl": "Stormwaarschuwing voor politiek, fiscale zekerheid en geopolitiek: Vooruit stuurt aan op verkiezingen, het onlinebankieren van Nagelmackers ligt nog deels plat en Houthi-aanvallen op Saudi-Arabië dreven de olieprijs op 31 december weer op.",
-  "fr": "Alerte tempête sur la politique, la sécurité fiscale et la géopolitique : Vooruit met le cap sur des élections, la banque en ligne de Nagelmackers reste en partie coupée et des frappes houthies sur l'Arabie saoudite ont refait grimper le pétrole le 31 décembre."
+  "en": "Storm warning on geopolitics, politics and fiscal security: oil jumped more than 5% on 31 December as Washington weighs new strikes on Iran, while Belgium enters 2027 with a caretaker government heading for elections.",
+  "nl": "Stormwaarschuwing voor geopolitiek, politiek en fiscale zekerheid: olie steeg op 31 december meer dan 5% nu Washington nieuwe aanvallen op Iran overweegt, terwijl België 2027 ingaat met een regering in lopende zaken die op verkiezingen afstevent.",
+  "fr": "Alerte tempête sur la géopolitique, la politique et la sécurité fiscale : le pétrole a bondi de plus de 5 % le 31 décembre car Washington envisage de nouvelles frappes sur l'Iran, et la Belgique entre en 2027 avec un gouvernement en affaires courantes en route vers des élections."
  },
  "climate": {
   "geo": {
    "lv": 3,
    "be": {
-    "en": "Nagelmackers' online and mobile banking was still partly down on 30 December, with cards and cash working and no client data leak found so far, while Degroof Petercam stayed offline for a second day; the caretaker government gave the Centre for Cybersecurity Belgium an extra €5 million.",
-    "nl": "Het internet- en mobiel bankieren van Nagelmackers lag op 30 december nog deels plat, terwijl kaarten en cash werken en tot nu toe geen lek van klantgegevens werd vastgesteld, en Degroof Petercam bleef een tweede dag offline; de regering in lopende zaken gaf het Centrum voor Cybersecurity België 5 miljoen euro extra.",
-    "fr": "La banque en ligne et mobile de Nagelmackers restait en partie coupée le 30 décembre, les cartes et le cash fonctionnant et aucune fuite de données clients n'ayant été constatée à ce stade, tandis que Degroof Petercam restait hors ligne un deuxième jour ; le gouvernement en affaires courantes a accordé 5 millions d'euros supplémentaires au Centre pour la Cybersécurité Belgique."
+    "en": "After the Nagelmackers and Degroof Petercam outages, travel firms Connections and TUI fly said on 30 December that customer names, e-mail addresses and trip details leaked via their itinerary software supplier Wetu; the Centre for Cybersecurity Belgium gets an extra €5 million.",
+    "nl": "Na de storingen bij Nagelmackers en Degroof Petercam meldden reisbedrijven Connections en TUI fly op 30 december dat namen, e-mailadressen en reisgegevens van klanten gelekt zijn via hun softwareleverancier voor reisschema's Wetu; het Centrum voor Cybersecurity België krijgt 5 miljoen euro extra.",
+    "fr": "Après les pannes chez Nagelmackers et Degroof Petercam, les voyagistes Connections et TUI fly ont indiqué le 30 décembre que des noms, adresses e-mail et détails de voyage de clients ont fuité via leur fournisseur de logiciels d'itinéraires Wetu ; le Centre pour la Cybersécurité Belgique reçoit 5 millions d'euros de plus."
    },
    "gl": {
-    "en": "The Houthis said they hit four sites in Saudi Arabia late on 30 December and threatened a Riyadh office tower, while Iran reported a sixth tanker hitting a mine near Hormuz; Brent rose to about €82 a barrel on 31 December.",
-    "nl": "De Houthi's zeggen dat ze laat op 30 december vier doelen in Saudi-Arabië troffen en bedreigden een kantoortoren in Riyad, terwijl Iran meldde dat een zesde tanker bij Hormuz op een mijn liep; Brent steeg op 31 december tot ongeveer 82 euro per vat.",
-    "fr": "Les Houthis disent avoir frappé quatre sites en Arabie saoudite tard le 30 décembre et ont menacé une tour de bureaux à Riyad, tandis que l'Iran a signalé un sixième pétrolier ayant heurté une mine près d'Ormuz ; le Brent est remonté vers 82 euros le baril le 31 décembre."
+    "en": "Brent jumped about 5.6% to roughly €83.50 a barrel on the morning of 31 December after reports that President Trump is weighing new major strikes on Iran, while the Houthis claim strikes on Saudi sites and attacks on ships near Hormuz continue.",
+    "nl": "Brent sprong op de ochtend van 31 december ongeveer 5,6% hoger tot zo'n 83,50 euro per vat na berichten dat president Trump nieuwe grote aanvallen op Iran overweegt, terwijl de Houthi's aanvallen op Saudische doelen claimen en de aanvallen op schepen bij Hormuz doorgaan.",
+    "fr": "Le Brent a bondi d'environ 5,6 % vers 83,50 euros le baril le matin du 31 décembre, après des informations selon lesquelles le président Trump envisage de nouvelles frappes majeures sur l'Iran, tandis que les Houthis revendiquent des frappes sur des sites saoudiens et que les attaques de navires près d'Ormuz se poursuivent."
    }
   },
   "social": {
@@ -37,9 +37,9 @@
     "fr": "L'inflation est montée à 5,15 % en décembre, avec une énergie plus chère de 34,97 % et une inflation sous-jacente de 2,38 %, et l'indice santé lissé a dépassé l'indice-pivot (Statbel, 23 décembre) ; la BNB prévoit une croissance de 0,8 % en 2026 et de 0,9 % en 2027, et la confiance des chefs d'entreprise était de -12,4 en décembre."
    },
    "gl": {
-    "en": "The ECB deposit rate has been 2.75% since 23 December, and ECB staff see euro area inflation at 3.1% in 2027 and growth at 1.4%; Brent ends the year about 44% higher, near €82 a barrel on 31 December. European gas fell below €64 per MWh on 30 December, its lowest since August but still more than double last year.",
-    "nl": "De depositorente van de ECB bedraagt sinds 23 december 2,75%, en de ECB-economen zien de inflatie in de eurozone op 3,1% in 2027 en de groei op 1,4%; Brent sluit het jaar zo'n 44% hoger af, rond 82 euro per vat op 31 december. Europees gas zakte op 30 december onder 64 euro per MWh, het laagste peil sinds augustus maar nog altijd meer dan het dubbele van vorig jaar.",
-    "fr": "Le taux de dépôt de la BCE est de 2,75 % depuis le 23 décembre, et les services de la BCE prévoient une inflation de 3,1 % en 2027 dans la zone euro et une croissance de 1,4 % ; le Brent termine l'année en hausse d'environ 44 %, vers 82 euros le baril le 31 décembre. Le gaz européen est passé sous 64 euros le MWh le 30 décembre, au plus bas depuis août mais toujours plus du double de l'an dernier."
+    "en": "The ECB deposit rate has been 2.75% since 23 December, and ECB staff see euro area inflation at 3.1% in 2027 and growth at 1.4%; Brent ends 2026 more than 40% higher, near €83.50 a barrel on 31 December, while Belgium's maximum diesel price falls to €2.027 a litre on 1 January, its lowest since July (FPS Economy).",
+    "nl": "De depositorente van de ECB bedraagt sinds 23 december 2,75%, en de ECB-economen zien de inflatie in de eurozone op 3,1% in 2027 en de groei op 1,4%; Brent sluit 2026 meer dan 40% hoger af, rond 83,50 euro per vat op 31 december, terwijl de Belgische maximumprijs voor diesel op 1 januari zakt tot 2,027 euro per liter, het laagste peil sinds juli (FOD Economie).",
+    "fr": "Le taux de dépôt de la BCE est de 2,75 % depuis le 23 décembre, et les services de la BCE prévoient une inflation de 3,1 % en 2027 dans la zone euro et une croissance de 1,4 % ; le Brent termine 2026 en hausse de plus de 40 %, vers 83,50 euros le baril le 31 décembre, tandis que le prix maximum du diesel en Belgique descend à 2,027 euros le litre le 1er janvier, au plus bas depuis juillet (SPF Économie)."
    }
   },
   "fiscal": {
@@ -129,19 +129,19 @@
     "other": 0
    },
    "brief": {
-    "en": "Nagelmackers still partly offline, Degroof Petercam closed; Houthi strikes on Saudi Arabia lift oil again.",
-    "nl": "Nagelmackers nog deels offline, Degroof Petercam dicht; Houthi-aanvallen op Saudi-Arabië drijven olie weer op.",
-    "fr": "Nagelmackers encore en partie hors ligne, Degroof Petercam fermé ; les frappes houthies relancent le pétrole."
+    "en": "Oil up 5.6% on US strike fears over Iran; Connections and TUI fly customer data leaked via supplier.",
+    "nl": "Olie 5,6% hoger door vrees voor VS-aanvallen op Iran; klantgegevens Connections en TUI fly gelekt via leverancier.",
+    "fr": "Pétrole en hausse de 5,6 % sur la crainte de frappes américaines en Iran ; données Connections et TUI fly fuitées via un fournisseur."
    },
    "thr": {
-    "en": "Bank outages could delay incoming and outgoing payments at short notice, while stolen ID, tax and customer data feed credible phishing, fake invoices and requests for new bank details, and new attacks on Gulf oil sites could lift fuel prices again.",
-    "nl": "Storingen bij banken kunnen inkomende en uitgaande betalingen plots vertragen, terwijl gestolen identiteits-, belasting- en klantgegevens geloofwaardige phishing, valse facturen en vragen om nieuwe bankgegevens voeden, en nieuwe aanvallen op olie-installaties in de Golf de brandstofprijzen opnieuw kunnen opdrijven.",
-    "fr": "Des pannes bancaires pourraient retarder soudainement les paiements entrants et sortants, tandis que les données volées d'identité, fiscales et de clients alimentent un hameçonnage crédible, de fausses factures et des demandes de changement de coordonnées bancaires, et de nouvelles attaques contre des sites pétroliers du Golfe pourraient refaire grimper les carburants."
+    "en": "A new US-Iran escalation could push fuel and energy costs up again within days, while customer data leaked through software suppliers feeds credible phishing, fake invoices and requests for new bank details.",
+    "nl": "Een nieuwe escalatie tussen de VS en Iran kan brandstof- en energiekosten binnen enkele dagen opnieuw opdrijven, terwijl klantgegevens die via softwareleveranciers lekken geloofwaardige phishing, valse facturen en vragen om nieuwe bankgegevens voeden.",
+    "fr": "Une nouvelle escalade entre les États-Unis et l'Iran pourrait refaire grimper carburants et énergie en quelques jours, tandis que les données clients fuitées via des fournisseurs de logiciels alimentent un hameçonnage crédible, de fausses factures et des demandes de changement de coordonnées bancaires."
    },
    "opp": {
-    "en": "A company with a fixed check for changed bank details and a tested fallback for payments, deliveries and client contact could keep working during an outage and turn reliability into trust.",
-    "nl": "Een bedrijf met een vaste controle bij gewijzigde bankgegevens en een geteste noodoplossing voor betalingen, leveringen en klantcontact zou tijdens een storing kunnen blijven werken en betrouwbaarheid omzetten in vertrouwen.",
-    "fr": "Une entreprise dotée d'un contrôle systématique des coordonnées bancaires modifiées et d'une solution de repli testée pour les paiements, les livraisons et le contact client pourrait continuer à travailler pendant une panne et transformer sa fiabilité en confiance."
+    "en": "A company that knows which suppliers hold its customer data, checks changed bank details by phone and has a tested fallback for payments could keep working during an incident and turn reliability into trust.",
+    "nl": "Een bedrijf dat weet welke leveranciers zijn klantgegevens bewaren, gewijzigde bankgegevens telefonisch controleert en een geteste noodoplossing voor betalingen heeft, zou tijdens een incident kunnen blijven werken en betrouwbaarheid omzetten in vertrouwen.",
+    "fr": "Une entreprise qui sait quels fournisseurs détiennent ses données clients, vérifie par téléphone les coordonnées bancaires modifiées et dispose d'une solution de repli testée pour les paiements pourrait continuer à travailler pendant un incident et transformer sa fiabilité en confiance."
    }
   },
   "politics": {
@@ -282,9 +282,9 @@
    "s": -1,
    "fn": "fleet",
    "ch": {
-    "en": "Statbel counts a record 795 bankruptcies in transport and storage in eleven months, Brent rose back to about €82 a barrel on 31 December after Houthi strikes on Saudi Arabia, and from 1 January the flight tax on trips over 500 km rises from €5 to €7 while Ryanair cuts seats in Belgium.",
-    "nl": "Statbel telt in elf maanden een record van 795 faillissementen in vervoer en opslag, Brent steeg op 31 december na Houthi-aanvallen op Saudi-Arabië terug tot ongeveer 82 euro per vat, en vanaf 1 januari stijgt de vliegtaks op reizen boven 500 km van 5 naar 7 euro terwijl Ryanair stoelen in België schrapt.",
-    "fr": "Statbel compte un record de 795 faillites dans le transport et l'entreposage en onze mois, le Brent est remonté vers 82 euros le baril le 31 décembre après des frappes houthies sur l'Arabie saoudite, et dès le 1er janvier la taxe d'embarquement au-delà de 500 km passe de 5 à 7 euros tandis que Ryanair réduit ses sièges en Belgique."
+    "en": "Statbel counts a record 795 bankruptcies in transport and storage in eleven months, and Brent jumped to about €83.50 a barrel on 31 December on fears of new US strikes on Iran, although the maximum diesel price falls to €2.027 a litre on 1 January.",
+    "nl": "Statbel telt in elf maanden een record van 795 faillissementen in vervoer en opslag, en Brent sprong op 31 december naar ongeveer 83,50 euro per vat uit vrees voor nieuwe VS-aanvallen op Iran, al zakt de maximumprijs voor diesel op 1 januari tot 2,027 euro per liter.",
+    "fr": "Statbel compte un record de 795 faillites dans le transport et l'entreposage en onze mois, et le Brent a bondi vers 83,50 euros le baril le 31 décembre par crainte de nouvelles frappes américaines sur l'Iran, même si le prix maximum du diesel descend à 2,027 euros le litre le 1er janvier."
    },
    "op": {
     "en": "A clear fuel and index clause in rates, backed by route data, could turn cost increases into a fair, accepted price.",
@@ -387,9 +387,9 @@
    "s": 0,
    "fn": "strat",
    "ch": {
-    "en": "Inflation rose to 5.15% in December and the 4.35% indexation for joint committee 200 starts on 1 January, while UNIZO expects a record of about 11,800 bankruptcies in 2026 and only 18% of entrepreneurs can pass on cost increases.",
-    "nl": "De inflatie steeg in december naar 5,15% en de indexering van 4,35% in paritair comité 200 start op 1 januari, terwijl UNIZO een record van ongeveer 11.800 faillissementen in 2026 verwacht en slechts 18% van de ondernemers kostenstijgingen kan doorrekenen.",
-    "fr": "L'inflation est montée à 5,15 % en décembre et l'indexation de 4,35 % de la commission paritaire 200 démarre le 1er janvier, tandis que l'UNIZO s'attend à un record d'environ 11 800 faillites en 2026 et que seuls 18 % des entrepreneurs peuvent répercuter les hausses de coûts."
+    "en": "Inflation rose to 5.15% in December and the 4.35% indexation for joint committee 200 starts on 1 January, while UNIZO expects a record of about 11,800 bankruptcies in 2026 and the Connections and TUI fly leak shows how customer data can escape through a software supplier.",
+    "nl": "De inflatie steeg in december naar 5,15% en de indexering van 4,35% in paritair comité 200 start op 1 januari, terwijl UNIZO een record van ongeveer 11.800 faillissementen in 2026 verwacht en het lek bij Connections en TUI fly toont hoe klantgegevens via een softwareleverancier kunnen ontsnappen.",
+    "fr": "L'inflation est montée à 5,15 % en décembre et l'indexation de 4,35 % de la commission paritaire 200 démarre le 1er janvier, tandis que l'UNIZO s'attend à un record d'environ 11 800 faillites en 2026 et que la fuite chez Connections et TUI fly montre comment des données clients peuvent s'échapper via un fournisseur de logiciels."
    },
    "op": {
     "en": "A company that plans in two scenarios and adjusts prices early could move first once the political outcome is clear.",
@@ -429,12 +429,16 @@
  ],
  "sector_sources": [
   {
-   "t": "ITdaily: Nagelmackers cyber incident still not resolved, no client data leaked (30 Dec 2026)",
-   "u": "https://itdaily.fr/nouvelles/securite/cyberincident-nagelmackers-banque-en-ligne/"
+   "t": "La Libre (Belga, FPS Economy): diesel at its lowest since July on Friday, €2.027 a litre (31 Dec 2026)",
+   "u": "https://www.lalibre.be/dernieres-depeches/2026/12/31/le-prix-du-diesel-atteindra-vendredi-son-plus-bas-niveau-depuis-juillet-R3ZKMDSR7JEOPJ5VN3DCFQ3G6Q/"
   },
   {
-   "t": "Reuters (The Star): Belgian and Dutch banks continue to limit services due to cyber threats (30 Dec 2026)",
-   "u": "https://www.thestar.com.my/tech/tech-news/2026/12/30/belgian-and-dutch-banks-continue-to-limit-services-due-to-cyber-threats"
+   "t": "Aviation24.be: TUI and Connections hit by data breach at supplier Wetu (30 Dec 2026)",
+   "u": "https://www.aviation24.be/airlines/tui-aviation/tui-fly-belgium/tui-airline-and-travel-organisation-connections-reportedly-affected-by-data-breach/"
+  },
+  {
+   "t": "ITdaily: Nagelmackers cyber incident still not resolved, no client data leaked (30 Dec 2026)",
+   "u": "https://itdaily.fr/nouvelles/securite/cyberincident-nagelmackers-banque-en-ligne/"
   },
   {
    "t": "La Libre (Belga): Belgium adds €5 million for the Centre for Cybersecurity (30 Dec 2026)",
@@ -487,32 +491,32 @@
   "en": {
    "econ": "Statbel put December inflation at 5.15%, driven by energy (+34.97%), while core inflation eased to 2.38%; the smoothed health index passed the pivot index. The NBB sees growth at 0.8% in 2026 and 0.9% in 2027, and the ECB deposit rate has been 2.75% since 23 December.",
    "labour": "Statbel counted 10,719 bankruptcies in the first eleven months of 2026 (+1.5%), and UNIZO expects a record of about 11,800 for the year, with only 8% of small firms planning to hire. On 1 January pay on joint committee 200 is indexed by 4.35%, with the part above €4,000 gross indexed at 2%.",
-   "geo": "Late on 30 December the Houthis said they struck four sites in Saudi Arabia, after a tanker was hit at the Jazan refinery, and on 31 December they threatened a Riyadh office tower; Iran reported a sixth tanker hitting a mine near Hormuz. Brent rose to about €82 a barrel. At home, Nagelmackers' online banking is still partly down with no client data leak found, Degroof Petercam stayed offline for a second day and the CCB gets €5 million extra.",
+   "geo": "Brent rose about 5.6% on the morning of 31 December after US reports that President Trump is weighing new major strikes on Iran; Iran says it is ready, and the Houthis claim strikes on Saudi sites and told shippers to avoid seven Saudi ports. At home, Connections and TUI fly customer data leaked via supplier Wetu after the Nagelmackers and Degroof Petercam outages, and the CCB gets €5 million extra.",
    "politics": "The government is in caretaker mode since its fall on 12 December. On 29 December Vooruit rejected De Wever's revised budget (VAT from 21% to 22%, softer indexation cuts), and observers now see the party heading for elections, while the MR says it is ready for them. Elections first need a declaration on revising the constitution; the Chamber committee on it meets on 6 January.",
    "fiscal": "Provisional twelfths cover January to March, and passing the pivot index raises public wages, pensions and benefits by 2% in March. On 1 January the flight tax on trips over 500 km rises from €5 to €7 and companies must join consumer mediation, paying €250 per admissible case (€500 above €50,000). The NBB warns the deficit would widen from 4.7% of GDP in 2026 to 6.4% in 2029 without new measures.",
    "social": "No national strike affecting companies is announced for the coming days or early January. The Skeyes air-traffic notice runs until 9 January without a set strike day. Social partners meet again on 6 January on wages.",
    "fr": "France adopted its 2027 budgets on 18 December. On 28 December Bercy asked four economists for reform ideas by February to bring the deficit to 5% of GDP in 2027. INSEE expects persistent gloom in early 2027.",
-   "gl": "Houthi strikes on Saudi oil sites and mines near Hormuz pushed Brent back to about €82 a barrel on 31 December, about 44% higher over the year. The ECB raised its deposit rate to 2.75% in December."
+   "gl": "Fears of new US strikes on Iran pushed Brent up about 5.6% to roughly €83.50 a barrel on 31 December, closing a year with a rise of more than 40%. The ECB raised its deposit rate to 2.75% in December."
   },
   "nl": {
    "econ": "Statbel zette de inflatie in december op 5,15%, gedreven door energie (+34,97%), terwijl de kerninflatie daalde tot 2,38%; de afgevlakte gezondheidsindex overschreed de spilindex. De NBB ziet 0,8% groei in 2026 en 0,9% in 2027, en de ECB-depositorente bedraagt sinds 23 december 2,75%.",
    "labour": "Statbel telde 10.719 faillissementen in de eerste elf maanden van 2026 (+1,5%), en UNIZO verwacht voor het jaar een record van ongeveer 11.800, met slechts 8% van de kleine bedrijven die willen aanwerven. Op 1 januari worden de lonen in paritair comité 200 met 4,35% geïndexeerd, het deel boven 4.000 euro bruto met 2%.",
-   "geo": "Laat op 30 december zeiden de Houthi's vier doelen in Saudi-Arabië te hebben getroffen, nadat een tanker bij de raffinaderij van Jazan was geraakt, en op 31 december bedreigden ze een kantoortoren in Riyad; Iran meldde dat een zesde tanker bij Hormuz op een mijn liep. Brent steeg tot ongeveer 82 euro per vat. In eigen land ligt het onlinebankieren van Nagelmackers nog deels plat zonder vastgesteld datalek, bleef Degroof Petercam een tweede dag offline en krijgt het CCB 5 miljoen euro extra.",
+   "geo": "Brent steeg op de ochtend van 31 december ongeveer 5,6% na Amerikaanse berichten dat president Trump nieuwe grote aanvallen op Iran overweegt; Iran zegt klaar te zijn, en de Houthi's claimen aanvallen op Saudische doelen en vroegen rederijen zeven Saudische havens te mijden. In eigen land lekten klantgegevens van Connections en TUI fly via leverancier Wetu na de storingen bij Nagelmackers en Degroof Petercam, en het CCB krijgt 5 miljoen euro extra.",
    "politics": "De regering is in lopende zaken sinds haar val op 12 december. Op 29 december wees Vooruit de herziene begroting van De Wever (btw van 21% naar 22%, zachtere indexingrepen) af, en waarnemers zien de partij nu aansturen op verkiezingen, waarvoor ook de MR zich klaar verklaart. Verkiezingen vereisen eerst een verklaring tot herziening van de grondwet; de Kamercommissie daarover vergadert op 6 januari.",
    "fiscal": "Voorlopige twaalfden dekken januari tot maart, en door de overschreden spilindex stijgen ambtenarenlonen, pensioenen en uitkeringen in maart met 2%. Op 1 januari stijgt de vliegtaks op reizen boven 500 km van 5 naar 7 euro en moeten bedrijven meewerken aan consumentenbemiddeling, aan 250 euro per ontvankelijk dossier (500 euro boven 50.000 euro). De NBB waarschuwt dat het tekort zonder nieuwe maatregelen oploopt van 4,7% van het bbp in 2026 naar 6,4% in 2029.",
    "social": "Er is geen nationale staking aangekondigd die bedrijven raakt, niet de komende dagen en niet begin januari. De stakingsaanzegging bij Skeyes loopt tot 9 januari, zonder vastgelegde stakingsdag. De sociale partners overleggen op 6 januari opnieuw over de lonen.",
    "fr": "Frankrijk keurde op 18 december zijn begrotingen voor 2027 goed. Op 28 december vroeg Bercy vier economisten om tegen februari hervormingsideeën om het tekort in 2027 naar 5% van het bbp te brengen. INSEE verwacht begin 2027 aanhoudende somberheid.",
-   "gl": "Houthi-aanvallen op Saudische olie-installaties en mijnen bij Hormuz duwden Brent op 31 december terug naar ongeveer 82 euro per vat, zo'n 44% hoger over het jaar. De ECB trok haar depositorente in december op tot 2,75%."
+   "gl": "De vrees voor nieuwe VS-aanvallen op Iran duwde Brent op 31 december ongeveer 5,6% hoger tot zo'n 83,50 euro per vat, na een jaar met een stijging van meer dan 40%. De ECB trok haar depositorente in december op tot 2,75%."
   },
   "fr": {
    "econ": "Statbel a chiffré l'inflation de décembre à 5,15 %, tirée par l'énergie (+34,97 %), tandis que l'inflation sous-jacente a reculé à 2,38 % ; l'indice santé lissé a dépassé l'indice-pivot. La BNB prévoit 0,8 % de croissance en 2026 et 0,9 % en 2027, et le taux de dépôt de la BCE est de 2,75 % depuis le 23 décembre.",
    "labour": "Statbel a compté 10 719 faillites sur les onze premiers mois de 2026 (+1,5 %), et l'UNIZO s'attend à un record d'environ 11 800 sur l'année, seuls 8 % des petites entreprises prévoyant d'embaucher. Le 1er janvier, les salaires de la commission paritaire 200 sont indexés de 4,35 %, la part au-delà de 4 000 euros bruts de 2 %.",
-   "geo": "Tard le 30 décembre, les Houthis ont dit avoir frappé quatre sites en Arabie saoudite, après qu'un pétrolier a été touché à la raffinerie de Jazan, et le 31 décembre ils ont menacé une tour de bureaux à Riyad ; l'Iran a signalé un sixième pétrolier ayant heurté une mine près d'Ormuz. Le Brent est remonté vers 82 euros le baril. En Belgique, la banque en ligne de Nagelmackers reste en partie coupée sans fuite de données constatée, Degroof Petercam est resté hors ligne un deuxième jour et le CCB reçoit 5 millions d'euros de plus.",
+   "geo": "Le Brent a gagné environ 5,6 % le matin du 31 décembre après des informations américaines selon lesquelles le président Trump envisage de nouvelles frappes majeures sur l'Iran ; l'Iran se dit prêt, et les Houthis revendiquent des frappes sur des sites saoudiens et ont demandé aux armateurs d'éviter sept ports saoudiens. En Belgique, des données clients de Connections et TUI fly ont fuité via le fournisseur Wetu après les pannes chez Nagelmackers et Degroof Petercam, et le CCB reçoit 5 millions d'euros de plus.",
    "politics": "Le gouvernement est en affaires courantes depuis sa chute le 12 décembre. Le 29 décembre, Vooruit a rejeté le budget revu de De Wever (TVA de 21 % à 22 %, indexation moins touchée), et les observateurs voient désormais le parti se diriger vers des élections, auxquelles le MR se dit prêt. Des élections supposent d'abord une déclaration de révision de la Constitution ; la commission de la Chambre s'y penche le 6 janvier.",
    "fiscal": "Les douzièmes provisoires couvrent janvier à mars, et le dépassement de l'indice-pivot augmente de 2 % en mars les salaires publics, pensions et allocations. Le 1er janvier, la taxe d'embarquement au-delà de 500 km passe de 5 à 7 euros et les entreprises doivent coopérer à la médiation des consommateurs, à 250 euros par dossier recevable (500 euros au-delà de 50 000 euros). La BNB prévient que le déficit passerait de 4,7 % du PIB en 2026 à 6,4 % en 2029 sans nouvelles mesures.",
    "social": "Aucune grève nationale touchant les entreprises n'est annoncée pour les prochains jours ni pour début janvier. Le préavis chez Skeyes court jusqu'au 9 janvier, sans journée de grève fixée. Les partenaires sociaux se revoient le 6 janvier sur les salaires.",
    "fr": "La France a adopté ses budgets 2027 le 18 décembre. Le 28 décembre, Bercy a demandé à quatre économistes des pistes de réformes d'ici février pour ramener le déficit à 5 % du PIB en 2027. L'INSEE prévoit une morosité persistante début 2027.",
-   "gl": "Les frappes houthies sur des sites pétroliers saoudiens et les mines près d'Ormuz ont ramené le Brent vers 82 euros le baril le 31 décembre, en hausse d'environ 44 % sur l'année. La BCE a relevé son taux de dépôt à 2,75 % en décembre."
+   "gl": "La crainte de nouvelles frappes américaines sur l'Iran a fait gagner au Brent environ 5,6 %, vers 83,50 euros le baril le 31 décembre, au terme d'une année en hausse de plus de 40 %. La BCE a relevé son taux de dépôt à 2,75 % en décembre."
   }
  },
  "sources": [
@@ -553,8 +557,8 @@
    "u": "https://www.lalibre.be/belgique/politique-belge/2026/12/29/chute-du-gouvernement-vooruit-rejette-la-nouvelle-proposition-de-budget-de-de-wever-ERSBGZJPUVHWFKPELOKIIVUCD4/"
   },
   {
-   "t": "The National: oil rises after Houthi threat to Riyadh tower on final trading day of 2026 (31 Dec 2026)",
-   "u": "https://www.thenationalnews.com/business/energy/2026/12/31/oil-rises-2-after-houthi-threat-to-riyadh-tower-on-final-trading-day-of-2026/"
+   "t": "DH (Belga): oil up more than 5% on fears of US strikes on Iran (31 Dec 2026)",
+   "u": "https://www.dhnet.be/dernieres-depeches/2026/12/31/le-petrole-prend-plus-de-5-avec-des-craintes-dattaques-etats-uniennes-contre-liran-HC3H6K56WVA35GMW7URTNECSCE/"
   }
  ]
 }
