@@ -1,24 +1,24 @@
 {
  "v": 5,
- "asof": "2027-01-02T05:36:55Z",
+ "asof": "2027-01-02T11:37:05Z",
  "region": "BE",
  "headline": {
-  "en": "Storm warning on geopolitics, politics and fiscal security: the US and Israel launched a new wave of strikes on Iran overnight, with oil expected to jump when markets reopen, while Belgium starts 2027 with a caretaker government and no budget.",
-  "nl": "Stormwaarschuwing voor geopolitiek, politiek en fiscale zekerheid: de VS en Israël begonnen vannacht een nieuwe golf aanvallen op Iran en de olieprijs zou bij de heropening van de markten sterk kunnen stijgen, terwijl België 2027 begint met een regering in lopende zaken en zonder begroting.",
-  "fr": "Alerte tempête sur la géopolitique, la politique et la sécurité fiscale : les États-Unis et Israël ont lancé cette nuit une nouvelle vague de frappes sur l'Iran et le pétrole pourrait bondir à la réouverture des marchés, tandis que la Belgique commence 2027 avec un gouvernement en affaires courantes et sans budget."
+  "en": "Storm warning on geopolitics, politics and fiscal security: Iran barred tankers from Gulf oil terminals and Qatar halted its LNG ports after new US-Israeli strikes, while Belgium starts 2027 with a caretaker government and no budget.",
+  "nl": "Stormwaarschuwing voor geopolitiek, politiek en fiscale zekerheid: Iran verbiedt tankers aan te meren aan olieterminals in de Golf en Qatar legt zijn LNG-havens stil na nieuwe Amerikaans-Israëlische aanvallen, terwijl België 2027 begint met een regering in lopende zaken en zonder begroting.",
+  "fr": "Alerte tempête sur la géopolitique, la politique et la sécurité fiscale : l'Iran interdit aux pétroliers d'accoster aux terminaux du Golfe et le Qatar arrête ses ports de GNL après de nouvelles frappes américano-israéliennes, tandis que la Belgique commence 2027 avec un gouvernement en affaires courantes et sans budget."
  },
  "climate": {
   "geo": {
    "lv": 3,
    "be": {
-    "en": "Iran's parliament security chief said on 2 January that 'all US-Israeli tangible and intangible assets' are now targets, which raises the risk of cyberattacks on European firms; in Belgium, travel firms Connections and TUI fly reported on 30 December a customer-data leak via their software supplier Wetu.",
-    "nl": "Het hoofd van de veiligheidscommissie van het Iraanse parlement zei op 2 januari dat 'alle tastbare en ontastbare Amerikaans-Israëlische belangen' nu doelwit zijn, wat het risico op cyberaanvallen op Europese bedrijven verhoogt; in België meldden reisbedrijven Connections en TUI fly op 30 december een lek van klantgegevens via hun softwareleverancier Wetu.",
-    "fr": "Le chef de la commission de sécurité du parlement iranien a déclaré le 2 janvier que « tous les intérêts américano-israéliens, matériels et immatériels » sont désormais des cibles, ce qui accroît le risque de cyberattaques contre des entreprises européennes ; en Belgique, les voyagistes Connections et TUI fly ont signalé le 30 décembre une fuite de données clients via leur fournisseur de logiciels Wetu."
+    "en": "Iran has threatened all US-Israeli 'tangible and intangible' assets, which raises the risk of cyberattacks on European firms; on 1 January logistics group Kühne+Nagel reported that hackers had accessed data, after the Wetu supplier leak hit Belgian travel firms Connections and TUI fly on 30 December.",
+    "nl": "Iran bedreigt alle 'tastbare en ontastbare' Amerikaans-Israëlische belangen, wat het risico op cyberaanvallen op Europese bedrijven verhoogt; op 1 januari meldde logistieke groep Kühne+Nagel dat hackers toegang kregen tot gegevens, nadat het lek bij leverancier Wetu op 30 december de Belgische reisbedrijven Connections en TUI fly trof.",
+    "fr": "L'Iran menace tous les intérêts américano-israéliens « matériels et immatériels », ce qui accroît le risque de cyberattaques contre des entreprises européennes ; le 1er janvier, le groupe logistique Kühne+Nagel a signalé un accès illicite à des données, après la fuite chez le fournisseur Wetu qui a touché le 30 décembre les voyagistes belges Connections et TUI fly."
    },
    "gl": {
-    "en": "The US and Israel launched a new, possibly multi-day wave of strikes on Iran around 22:00 UTC on 1 January, and Iran fired missiles at Israel while the UAE reported a threat; Brent had closed 2026 at about €85.30 a barrel and analysts see it heading towards about €90 when trading resumes.",
-    "nl": "De VS en Israël begonnen op 1 januari rond 23 uur Belgische tijd een nieuwe, mogelijk meerdaagse golf aanvallen op Iran, waarna Iran raketten afvuurde op Israël en de VAE een dreiging meldden; Brent sloot 2026 af op ongeveer 85,30 euro per vat en analisten zien de prijs richting ongeveer 90 euro gaan wanneer de handel hervat.",
-    "fr": "Les États-Unis et Israël ont lancé le 1er janvier vers 23 heures (heure belge) une nouvelle vague de frappes sur l'Iran, qui pourrait durer plusieurs jours ; l'Iran a tiré des missiles sur Israël et les Émirats ont signalé une menace ; le Brent a clôturé 2026 vers 85,30 euros le baril et des analystes le voient monter vers 90 euros à la reprise des échanges."
+    "en": "After new US-Israeli strikes, Iran fired missiles at Israel and at US bases in Gulf states, barred tankers from Gulf and Gulf of Oman oil terminals from 2 January 13:30 GMT, and QatarEnergy suspended Ras Laffan and Mesaieed; Brent closed 2026 at about €85.30 a barrel and analysts see it nearing €90 when trading resumes.",
+    "nl": "Na nieuwe Amerikaans-Israëlische aanvallen vuurde Iran raketten af op Israël en op Amerikaanse basissen in Golfstaten, verbood het tankers vanaf 2 januari 14.30 uur Belgische tijd aan te meren aan olieterminals in de Golf en de Golf van Oman, en legde QatarEnergy Ras Laffan en Mesaieed stil; Brent sloot 2026 af op ongeveer 85,30 euro per vat en analisten zien de prijs richting 90 euro gaan wanneer de handel hervat.",
+    "fr": "Après de nouvelles frappes américano-israéliennes, l'Iran a tiré des missiles sur Israël et sur des bases américaines dans le Golfe, interdit aux pétroliers d'accoster aux terminaux du Golfe et de la mer d'Oman à partir du 2 janvier à 14 h 30 (heure belge), et QatarEnergy a suspendu Ras Laffan et Mesaieed ; le Brent a clôturé 2026 vers 85,30 euros le baril et des analystes le voient approcher 90 euros à la reprise des échanges."
    }
   },
   "social": {
@@ -37,9 +37,9 @@
     "fr": "L'inflation est montée à 5,15 % en décembre, avec une énergie plus chère de 34,97 % et une inflation sous-jacente de 2,38 %, et l'indice santé lissé a dépassé l'indice-pivot (Statbel, 23 décembre) ; la BNB prévoit une croissance de 0,8 % en 2026 et de 0,9 % en 2027, et la confiance des chefs d'entreprise était de -12,4 en décembre."
    },
    "gl": {
-    "en": "The ECB deposit rate has been 2.75% since 23 December, and ECB staff see euro area inflation at 3.1% in 2027; Brent closed 2026 at about €85.30 a barrel, up more than 40% over the year, and the new strikes on Iran could push it towards about €90 when markets reopen.",
-    "nl": "De depositorente van de ECB bedraagt sinds 23 december 2,75%, en de ECB-economen zien de inflatie in de eurozone op 3,1% in 2027; Brent sloot 2026 af op ongeveer 85,30 euro per vat, meer dan 40% hoger over het jaar, en de nieuwe aanvallen op Iran zouden de prijs bij de heropening van de markten richting ongeveer 90 euro kunnen duwen.",
-    "fr": "Le taux de dépôt de la BCE est de 2,75 % depuis le 23 décembre, et les services de la BCE prévoient une inflation de 3,1 % en 2027 dans la zone euro ; le Brent a clôturé 2026 vers 85,30 euros le baril, en hausse de plus de 40 % sur l'année, et les nouvelles frappes sur l'Iran pourraient le pousser vers 90 euros à la réouverture des marchés."
+    "en": "The ECB deposit rate has been 2.75% since 23 December and ECB staff see euro area inflation at 3.1% in 2027; Brent closed 2026 at about €85.30 a barrel, up more than 40% over the year, and the halt of Qatari LNG ports could also push European gas prices up when markets reopen.",
+    "nl": "De depositorente van de ECB bedraagt sinds 23 december 2,75% en de ECB-economen zien de inflatie in de eurozone op 3,1% in 2027; Brent sloot 2026 af op ongeveer 85,30 euro per vat, meer dan 40% hoger over het jaar, en de stillegging van de Qatarese LNG-havens zou bij de heropening van de markten ook de Europese gasprijs kunnen opdrijven.",
+    "fr": "Le taux de dépôt de la BCE est de 2,75 % depuis le 23 décembre et les services de la BCE prévoient une inflation de 3,1 % en 2027 dans la zone euro ; le Brent a clôturé 2026 vers 85,30 euros le baril, en hausse de plus de 40 % sur l'année, et l'arrêt des ports gaziers qataris pourrait aussi faire grimper le prix du gaz européen à la réouverture des marchés."
    }
   },
   "fiscal": {
@@ -76,9 +76,9 @@
     "fr": "Inflation de 5,15 % en décembre et indice-pivot dépassé (Statbel) ; taux de dépôt BCE à 2,75 %."
    },
    "thr": {
-    "en": "Dearer credit, energy prices 35% above last year and a new oil spike after the Iran strikes could squeeze cash over the winter, especially when clients pay late.",
-    "nl": "Duurder krediet, energieprijzen die 35% hoger liggen dan vorig jaar en een nieuwe olieprijspiek na de aanvallen op Iran zouden de kas deze winter kunnen knellen, zeker als klanten laat betalen.",
-    "fr": "Un crédit plus cher, des prix de l'énergie 35 % plus élevés qu'il y a un an et un nouveau pic pétrolier après les frappes sur l'Iran pourraient peser sur la trésorerie cet hiver, surtout si les clients paient tard."
+    "en": "Dearer credit, energy prices 35% above last year and a new oil and gas spike after the Gulf terminal ban could squeeze cash over the winter, especially when clients pay late.",
+    "nl": "Duurder krediet, energieprijzen die 35% hoger liggen dan vorig jaar en een nieuwe olie- en gasprijspiek na het verbod op de Golfterminals zouden de kas deze winter kunnen knellen, zeker als klanten laat betalen.",
+    "fr": "Un crédit plus cher, des prix de l'énergie 35 % plus élevés qu'il y a un an et un nouveau pic du pétrole et du gaz après l'interdiction des terminaux du Golfe pourraient peser sur la trésorerie cet hiver, surtout si les clients paient tard."
    },
    "opp": {
     "en": "A clear indexation clause in quotes and close follow-up of receivables could protect margins, and a firm with a solid cash buffer could win orders that weaker rivals cannot take.",
@@ -129,14 +129,14 @@
     "other": 0
    },
    "brief": {
-    "en": "US and Israel launched new strikes on Iran overnight; Iran hit back at Israel and threatens Gulf energy.",
-    "nl": "VS en Israël voerden vannacht nieuwe aanvallen uit op Iran; Iran sloeg terug en bedreigt Golfenergie.",
-    "fr": "Les États-Unis et Israël ont de nouveau frappé l'Iran cette nuit ; l'Iran riposte et menace l'énergie du Golfe."
+    "en": "Iran bars tankers from Gulf oil terminals; Qatar halts LNG ports after new US-Israeli strikes.",
+    "nl": "Iran verbiedt tankers aan Golfterminals; Qatar legt LNG-havens stil na nieuwe aanvallen op Iran.",
+    "fr": "L'Iran interdit les pétroliers aux terminaux du Golfe ; le Qatar arrête ses ports de GNL."
    },
    "thr": {
-    "en": "Fuel, energy and freight costs could rise again within days if Gulf oil and gas or Hormuz shipping are hit, while Iranian retaliation could include cyberattacks and phishing that exploit customer data already leaked through software suppliers.",
-    "nl": "Brandstof-, energie- en vrachtkosten zouden binnen enkele dagen opnieuw kunnen stijgen als olie en gas uit de Golf of de scheepvaart door Hormuz geraakt worden, terwijl Iraanse vergelding ook cyberaanvallen en phishing kan omvatten die klantgegevens misbruiken die al via softwareleveranciers gelekt zijn.",
-    "fr": "Les coûts du carburant, de l'énergie et du fret pourraient remonter en quelques jours si le pétrole et le gaz du Golfe ou la navigation à Ormuz sont touchés, et les représailles iraniennes pourraient inclure des cyberattaques et un hameçonnage exploitant des données clients déjà fuitées via des fournisseurs de logiciels."
+    "en": "Fuel, gas, electricity and freight costs could jump within days now that Gulf oil terminals and Qatari LNG are blocked, while Iranian retaliation could include cyberattacks and phishing that exploit data already leaked through suppliers.",
+    "nl": "Brandstof-, gas-, stroom- en vrachtkosten zouden binnen enkele dagen sterk kunnen stijgen nu olieterminals in de Golf en Qatarees LNG geblokkeerd zijn, terwijl Iraanse vergelding ook cyberaanvallen en phishing kan omvatten die gegevens misbruiken die al via leveranciers gelekt zijn.",
+    "fr": "Les coûts du carburant, du gaz, de l'électricité et du fret pourraient bondir en quelques jours maintenant que les terminaux pétroliers du Golfe et le GNL qatari sont bloqués, et les représailles iraniennes pourraient inclure des cyberattaques et un hameçonnage exploitant des données déjà fuitées via des fournisseurs."
    },
    "opp": {
     "en": "A company that checks changed bank details by phone, has tested backups and knows its energy exposure could keep working through an incident and turn reliability into a selling point.",
@@ -282,9 +282,9 @@
    "s": -1,
    "fn": "fleet",
    "ch": {
-    "en": "Statbel counts a record 795 bankruptcies in transport and storage in eleven months, Brent closed 2026 at about €85.30 a barrel and could climb further after the new strikes on Iran, and many road-transport wages are indexed by about 4.18% in January.",
-    "nl": "Statbel telt in elf maanden een record van 795 faillissementen in vervoer en opslag, Brent sloot 2026 af op ongeveer 85,30 euro per vat en zou na de nieuwe aanvallen op Iran verder kunnen stijgen, en veel lonen in het wegvervoer worden in januari met ongeveer 4,18% geïndexeerd.",
-    "fr": "Statbel compte un record de 795 faillites dans le transport et l'entreposage en onze mois, le Brent a clôturé 2026 vers 85,30 euros le baril et pourrait encore monter après les nouvelles frappes sur l'Iran, et de nombreux salaires du transport routier sont indexés d'environ 4,18 % en janvier."
+    "en": "Statbel counts a record 795 bankruptcies in transport and storage in eleven months, Brent closed 2026 at about €85.30 a barrel and could climb after Iran's ban on Gulf tanker loading, and Kühne+Nagel reported a data breach on 1 January.",
+    "nl": "Statbel telt in elf maanden een record van 795 faillissementen in vervoer en opslag, Brent sloot 2026 af op ongeveer 85,30 euro per vat en zou kunnen stijgen na het Iraanse laadverbod voor tankers in de Golf, en Kühne+Nagel meldde op 1 januari een datalek.",
+    "fr": "Statbel compte un record de 795 faillites dans le transport et l'entreposage en onze mois, le Brent a clôturé 2026 vers 85,30 euros le baril et pourrait monter après l'interdiction iranienne de charger des pétroliers dans le Golfe, et Kühne+Nagel a signalé une fuite de données le 1er janvier."
    },
    "op": {
     "en": "A clear fuel and index clause in rates, backed by route data, could turn cost increases into a fair, accepted price.",
@@ -342,9 +342,9 @@
    "s": -1,
    "fn": "cont",
    "ch": {
-    "en": "Manufacturing confidence slipped to -16.8 in December (NBB), and on 24 December military intelligence warned defence firms such as FN Herstal of an imminent risk of arson or drone sabotage.",
-    "nl": "Het vertrouwen in de verwerkende nijverheid zakte in december naar -16,8 (NBB), en op 24 december waarschuwde de militaire inlichtingendienst defensiebedrijven zoals FN Herstal voor een acuut risico op sabotage met brandstichting of drones.",
-    "fr": "La confiance dans l'industrie manufacturière a reculé à -16,8 en décembre (BNB), et le 24 décembre le renseignement militaire a averti des entreprises de défense comme FN Herstal d'un risque imminent de sabotage par incendie ou drone."
+    "en": "Manufacturing confidence slipped to -16.8 in December (NBB), QatarEnergy's halt of its LNG ports on 2 January threatens gas-intensive plants, and military intelligence warned defence firms such as FN Herstal of sabotage risk on 24 December.",
+    "nl": "Het vertrouwen in de verwerkende nijverheid zakte in december naar -16,8 (NBB), de stillegging van de LNG-havens van QatarEnergy op 2 januari bedreigt gasintensieve fabrieken, en de militaire inlichtingendienst waarschuwde op 24 december defensiebedrijven zoals FN Herstal voor sabotagerisico.",
+    "fr": "La confiance dans l'industrie manufacturière a reculé à -16,8 en décembre (BNB), l'arrêt des ports de GNL de QatarEnergy le 2 janvier menace les usines gourmandes en gaz, et le renseignement militaire a averti le 24 décembre des entreprises de défense comme FN Herstal d'un risque de sabotage."
    },
    "op": {
     "en": "Efficient energy use and capacity that could be steered towards defence, data-centre or grid work could become a real edge when demand returns.",
@@ -481,10 +481,6 @@
    "u": "https://www.aviation24.be/airlines/tui-aviation/tui-fly-belgium/tui-airline-and-travel-organisation-connections-reportedly-affected-by-data-breach/"
   },
   {
-   "t": "La Libre (Belga): Belgium adds €5 million for the Centre for Cybersecurity (30 Dec 2026)",
-   "u": "https://www.lalibre.be/economie/conjoncture/2026/12/30/la-belgique-renforce-son-arsenal-contre-les-cyberattaques-nous-y-sommes-confrontes-tous-les-jours-JOXW4BBORVEALPXK3GTNVSNYYI/"
-  },
-  {
    "t": "La Libre (Belga): HelloFresh hit by cyberattack, hackers used AI (26 Dec 2026)",
    "u": "https://www.lalibre.be/economie/entreprises-startup/2026/12/26/hellofresh-a-son-tour-victime-dune-cyberattaque-les-pirates-ont-utilise-lintelligence-artificielle-LYQMQZQ4G5D3TEBXOZGTOHXM7Y/"
   },
@@ -507,6 +503,10 @@
   {
    "t": "The Brussels Times: pay rises, higher bills and e-scooters leave Brussels, what changes on 1 January 2027 (31 Dec 2026)",
    "u": "https://www.brusselstimes.com/brussels-2/2467497/pay-rises-higher-bills-and-e-scooters-leave-brussels-what-changes-in-belgium-on-1-january-2027"
+  },
+  {
+   "t": "La Libre (Belga): logistics group Kühne+Nagel hit by cyberattack (1 Jan 2027)",
+   "u": "https://lalibre.be/dernieres-depeches/2027/01/01/cyberattaques-le-transporteur-kuhnenagel-touche-par-une-cyberattaque-CTQGLLZZO5G2NMBWNCFLI5YAGM"
   }
  ],
  "levels": {
@@ -523,32 +523,32 @@
   "en": {
    "econ": "Statbel put December inflation at 5.15%, driven by energy (+34.97%), while core inflation eased to 2.38%; the smoothed health index passed the pivot index. The NBB sees growth at 0.8% in 2026 and 0.9% in 2027, and the ECB deposit rate has been 2.75% since 23 December.",
    "labour": "Statbel counted 10,719 bankruptcies in the first eleven months of 2026 (+1.5%), and UNIZO expects a record of about 11,800 for the year, with only 8% of small firms planning to hire. On 1 January pay on joint committee 200 is indexed by 4.35%, with the part above €4,000 gross indexed at 2%.",
-   "geo": "The US and Israel resumed large-scale strikes on Iran on the night of 1 to 2 January, after months of relative calm; Iran fired missiles at Israel and threatened Gulf oil and gas infrastructure, and the UK withdrew its embassy staff. Hormuz traffic was already about a third below pre-war levels. In Belgium a wave of cyberattacks hit FPS Finance, bpost, Argenta and travel firms via supplier software, so supplier and payment checks matter more than ever.",
+   "geo": "The US and Israel resumed large-scale strikes on Iran on the night of 1 to 2 January; Iran fired missiles at Israel and at US bases in the Gulf, and from 2 January 13:30 GMT barred tankers from berthing at Gulf and Gulf of Oman oil terminals. QatarEnergy then suspended its Ras Laffan and Mesaieed ports and ordered all vessels, gas carriers included, to leave. In Belgium and nearby, cyberattacks hit FPS Finance, bpost, travel firms via supplier software and, on 1 January, logistics group Kühne+Nagel, so supplier and payment checks matter more than ever.",
    "politics": "The government is in caretaker mode since its fall on 12 December. On 29 December Vooruit rejected De Wever's revised budget (VAT from 21% to 22%, softer indexation cuts), and observers now see the party heading for elections, while the MR says it is ready for them. Elections first need a declaration on revising the constitution; the Chamber committee on it meets on 6 January.",
    "fiscal": "Provisional twelfths cover January to March, and passing the pivot index raises public wages, pensions and benefits by 2% in March. On 1 January the flight tax on trips over 500 km rises from €5 to €7 and companies must join consumer mediation, paying €250 per admissible case (€500 above €50,000). The NBB warns the deficit would widen from 4.7% of GDP in 2026 to 6.4% in 2029 without new measures. From 1 January, new electric company cars are 95% deductible and employers with 50 or more staff also pay 30% of sickness benefit in months four and five.",
    "social": "No national strike affecting companies is announced for the coming days or early January. The Skeyes air-traffic notice runs until 9 January without a set strike day. Social partners meet again on 6 January on wages.",
    "fr": "France adopted its 2027 budgets on 18 December. On 28 December Bercy asked four economists for reform ideas by February to bring the deficit to 5% of GDP in 2027. INSEE expects persistent gloom in early 2027.",
-   "gl": "Brent closed 2026 at about €85.30 a barrel after a 7.1% jump on 31 December, up more than 40% over the year; after the new strikes on Iran, analysts expect a further rise towards about €90 when trading resumes on Sunday evening. The ECB raised its deposit rate to 2.75% in December."
+   "gl": "Brent closed 2026 at about €85.30 a barrel after a 7.1% jump on 31 December, up more than 40% over the year; futures reopen on 3 January and analysts expect a rise towards about €90, with more if Gulf energy sites are hit. Qatar's LNG halt adds pressure on European gas. The ECB raised its deposit rate to 2.75% in December."
   },
   "nl": {
    "econ": "Statbel zette de inflatie in december op 5,15%, gedreven door energie (+34,97%), terwijl de kerninflatie daalde tot 2,38%; de afgevlakte gezondheidsindex overschreed de spilindex. De NBB ziet 0,8% groei in 2026 en 0,9% in 2027, en de ECB-depositorente bedraagt sinds 23 december 2,75%.",
    "labour": "Statbel telde 10.719 faillissementen in de eerste elf maanden van 2026 (+1,5%), en UNIZO verwacht voor het jaar een record van ongeveer 11.800, met slechts 8% van de kleine bedrijven die willen aanwerven. Op 1 januari worden de lonen in paritair comité 200 met 4,35% geïndexeerd, het deel boven 4.000 euro bruto met 2%.",
-   "geo": "De VS en Israël hervatten in de nacht van 1 op 2 januari grootschalige aanvallen op Iran, na maanden van relatieve rust; Iran vuurde raketten af op Israël en dreigde olie- en gasinstallaties in de Golf te treffen, en het VK haalde zijn ambassadepersoneel weg. Het verkeer door Hormuz lag al ongeveer een derde onder het vooroorlogse niveau. In België trof een golf cyberaanvallen FOD Financiën, bpost, Argenta en reisbedrijven via software van leveranciers, dus controles op leveranciers en betalingen wegen zwaarder dan ooit.",
+   "geo": "De VS en Israël hervatten in de nacht van 1 op 2 januari grootschalige aanvallen op Iran; Iran vuurde raketten af op Israël en op Amerikaanse basissen in de Golf, en verbiedt tankers vanaf 2 januari 14.30 uur Belgische tijd aan te meren aan olieterminals in de Golf en de Golf van Oman. QatarEnergy legde daarop zijn havens Ras Laffan en Mesaieed stil en beval alle schepen, ook gastankers, te vertrekken. In België en omgeving troffen cyberaanvallen FOD Financiën, bpost, reisbedrijven via leverancierssoftware en op 1 januari logistieke groep Kühne+Nagel, dus controles op leveranciers en betalingen wegen zwaarder dan ooit.",
    "politics": "De regering is in lopende zaken sinds haar val op 12 december. Op 29 december wees Vooruit de herziene begroting van De Wever (btw van 21% naar 22%, zachtere indexingrepen) af, en waarnemers zien de partij nu aansturen op verkiezingen, waarvoor ook de MR zich klaar verklaart. Verkiezingen vereisen eerst een verklaring tot herziening van de grondwet; de Kamercommissie daarover vergadert op 6 januari.",
    "fiscal": "Voorlopige twaalfden dekken januari tot maart, en door de overschreden spilindex stijgen ambtenarenlonen, pensioenen en uitkeringen in maart met 2%. Op 1 januari stijgt de vliegtaks op reizen boven 500 km van 5 naar 7 euro en moeten bedrijven meewerken aan consumentenbemiddeling, aan 250 euro per ontvankelijk dossier (500 euro boven 50.000 euro). De NBB waarschuwt dat het tekort zonder nieuwe maatregelen oploopt van 4,7% van het bbp in 2026 naar 6,4% in 2029. Vanaf 1 januari zijn nieuwe elektrische bedrijfswagens voor 95% aftrekbaar en betalen werkgevers met 50 of meer werknemers ook in de vierde en vijfde ziektemaand 30% van de uitkering.",
    "social": "Er is geen nationale staking aangekondigd die bedrijven raakt, niet de komende dagen en niet begin januari. De stakingsaanzegging bij Skeyes loopt tot 9 januari, zonder vastgelegde stakingsdag. De sociale partners overleggen op 6 januari opnieuw over de lonen.",
    "fr": "Frankrijk keurde op 18 december zijn begrotingen voor 2027 goed. Op 28 december vroeg Bercy vier economisten om tegen februari hervormingsideeën om het tekort in 2027 naar 5% van het bbp te brengen. INSEE verwacht begin 2027 aanhoudende somberheid.",
-   "gl": "Brent sloot 2026 af op ongeveer 85,30 euro per vat na een sprong van 7,1% op 31 december, meer dan 40% hoger over het jaar; na de nieuwe aanvallen op Iran verwachten analisten een verdere stijging richting ongeveer 90 euro wanneer de handel zondagavond hervat. De ECB trok haar depositorente in december op tot 2,75%."
+   "gl": "Brent sloot 2026 af op ongeveer 85,30 euro per vat na een sprong van 7,1% op 31 december, meer dan 40% hoger over het jaar; de handel hervat op 3 januari en analisten verwachten een stijging richting ongeveer 90 euro, en meer als energie-installaties in de Golf geraakt worden. De Qatarese LNG-stop zet ook het Europese gas onder druk. De ECB trok haar depositorente in december op tot 2,75%."
   },
   "fr": {
    "econ": "Statbel a chiffré l'inflation de décembre à 5,15 %, tirée par l'énergie (+34,97 %), tandis que l'inflation sous-jacente a reculé à 2,38 % ; l'indice santé lissé a dépassé l'indice-pivot. La BNB prévoit 0,8 % de croissance en 2026 et 0,9 % en 2027, et le taux de dépôt de la BCE est de 2,75 % depuis le 23 décembre.",
    "labour": "Statbel a compté 10 719 faillites sur les onze premiers mois de 2026 (+1,5 %), et l'UNIZO s'attend à un record d'environ 11 800 sur l'année, seuls 8 % des petites entreprises prévoyant d'embaucher. Le 1er janvier, les salaires de la commission paritaire 200 sont indexés de 4,35 %, la part au-delà de 4 000 euros bruts de 2 %.",
-   "geo": "Les États-Unis et Israël ont repris des frappes massives sur l'Iran dans la nuit du 1er au 2 janvier, après des mois de calme relatif ; l'Iran a tiré des missiles sur Israël et menacé les installations pétrolières et gazières du Golfe, et le Royaume-Uni a retiré le personnel de son ambassade. Le trafic à Ormuz était déjà environ un tiers sous son niveau d'avant-guerre. En Belgique, une vague de cyberattaques a touché le SPF Finances, bpost, Argenta et des voyagistes via des logiciels de fournisseurs : les contrôles des fournisseurs et des paiements comptent plus que jamais.",
+   "geo": "Les États-Unis et Israël ont repris des frappes massives sur l'Iran dans la nuit du 1er au 2 janvier ; l'Iran a tiré des missiles sur Israël et sur des bases américaines dans le Golfe, et interdit aux pétroliers d'accoster aux terminaux du Golfe et de la mer d'Oman à partir du 2 janvier à 14 h 30 (heure belge). QatarEnergy a alors suspendu ses ports de Ras Laffan et Mesaieed et ordonné à tous les navires, méthaniers compris, de partir. En Belgique et alentour, des cyberattaques ont touché le SPF Finances, bpost, des voyagistes via des logiciels de fournisseurs et, le 1er janvier, le groupe logistique Kühne+Nagel : les contrôles des fournisseurs et des paiements comptent plus que jamais.",
    "politics": "Le gouvernement est en affaires courantes depuis sa chute le 12 décembre. Le 29 décembre, Vooruit a rejeté le budget revu de De Wever (TVA de 21 % à 22 %, indexation moins touchée), et les observateurs voient désormais le parti se diriger vers des élections, auxquelles le MR se dit prêt. Des élections supposent d'abord une déclaration de révision de la Constitution ; la commission de la Chambre s'y penche le 6 janvier.",
    "fiscal": "Les douzièmes provisoires couvrent janvier à mars, et le dépassement de l'indice-pivot augmente de 2 % en mars les salaires publics, pensions et allocations. Le 1er janvier, la taxe d'embarquement au-delà de 500 km passe de 5 à 7 euros et les entreprises doivent coopérer à la médiation des consommateurs, à 250 euros par dossier recevable (500 euros au-delà de 50 000 euros). La BNB prévient que le déficit passerait de 4,7 % du PIB en 2026 à 6,4 % en 2029 sans nouvelles mesures. Dès le 1er janvier, les nouvelles voitures de société électriques sont déductibles à 95 % et les employeurs de 50 travailleurs ou plus paient aussi 30 % de l'indemnité de maladie aux quatrième et cinquième mois.",
    "social": "Aucune grève nationale touchant les entreprises n'est annoncée pour les prochains jours ni pour début janvier. Le préavis chez Skeyes court jusqu'au 9 janvier, sans journée de grève fixée. Les partenaires sociaux se revoient le 6 janvier sur les salaires.",
    "fr": "La France a adopté ses budgets 2027 le 18 décembre. Le 28 décembre, Bercy a demandé à quatre économistes des pistes de réformes d'ici février pour ramener le déficit à 5 % du PIB en 2027. L'INSEE prévoit une morosité persistante début 2027.",
-   "gl": "Le Brent a clôturé 2026 vers 85,30 euros le baril après un bond de 7,1 % le 31 décembre, en hausse de plus de 40 % sur l'année ; après les nouvelles frappes sur l'Iran, des analystes attendent une nouvelle hausse vers 90 euros à la reprise des échanges dimanche soir. La BCE a relevé son taux de dépôt à 2,75 % en décembre."
+   "gl": "Le Brent a clôturé 2026 vers 85,30 euros le baril après un bond de 7,1 % le 31 décembre, en hausse de plus de 40 % sur l'année ; les échanges reprennent le 3 janvier et des analystes attendent une hausse vers 90 euros, davantage si des sites énergétiques du Golfe sont touchés. L'arrêt du GNL qatari pèse aussi sur le gaz européen. La BCE a relevé son taux de dépôt à 2,75 % en décembre."
   }
  },
  "sources": [
@@ -589,8 +589,8 @@
    "u": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
   },
   {
-   "t": "Al-Monitor: US, Israel launch new strikes against Iran, explosions heard nationwide (1 Jan 2027)",
-   "u": "https://www.al-monitor.com/originals/2027/01/us-israel-launch-new-strikes-against-iran-explosions-heard-nationwide"
+   "t": "IntelliNews: Iran bans tankers from Gulf oil terminals as Qatar clears ports (2 Jan 2027)",
+   "u": "https://www.intellinews.com/iran-bans-tankers-from-gulf-oil-terminals-as-qatar-clears-ports/"
   }
  ]
 }
